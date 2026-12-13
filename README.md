@@ -6,9 +6,13 @@
   <a href="paper/TALLY.pdf"><b>Read the paper</b></a> &nbsp; · &nbsp;
   <a href="https://doi.org/10.5281/zenodo.25139424">Zenodo</a> &nbsp; · &nbsp;
   <a href="docs/experiments.md">Experiment guide</a> &nbsp; · &nbsp;
-  <a href="https://github.com/CarlAlbertCode/TALLY/releases/latest">Download</a> &nbsp; · &nbsp;
+  <a href="https://github.com/CarlAlbertCode/TALLY/releases/tag/v1.0.0">Release v1.0.0</a> &nbsp; · &nbsp;
   <a href="#citation">Cite</a>
 </p>
+
+# TALLY: Learned Approximately, Proved Exactly
+
+A recurrent network can learn to track a state on short sequences and still lose track as small update errors accumulate. TALLY studies length generalization on finite group word problems. It recovers a finite group action from the learned transitions and verifies the compiled finite-state machine and its readout against the task.
 
 Take five objects and rotate three of them, one place at a time. Every third move puts them back where they started. In one trained network, reading the tracking state gives the right answer after 192 moves and the wrong answer after 384. **Can we still recover the right rule from the weights?**
 
@@ -32,7 +36,7 @@ The [December preprint](paper/TALLY.pdf) also asks what happens if the decoder s
 The additional studies include a small checker that runs with Python 3.9 or later and the standard library.
 
 ```bash
-git clone https://github.com/CarlAlbertCode/TALLY.git
+git clone --branch v1.0.0 https://github.com/CarlAlbertCode/TALLY.git
 cd TALLY
 python3 paper/anc/verify.py
 ```
@@ -43,6 +47,8 @@ It checks saved forecasts, complete streams, decoder histories, partial resets a
 bash scripts/setup_env.sh
 bash scripts/reproduce_one.sh
 ```
+
+The [v1.0.0 release](https://github.com/CarlAlbertCode/TALLY/releases/tag/v1.0.0) also provides the complete ZIP and SHA-256 checksums. The smaller [Zenodo source ZIP](https://doi.org/10.5281/zenodo.25139424) contains the paper sources and additional evidence. From its extracted root, run `python3 anc/verify.py`.
 
 The [experiment guide](docs/experiments.md) lists the commands for checking an existing machine, running the tests and rebuilding the tables.
 
@@ -59,7 +65,7 @@ The [experiment guide](docs/experiments.md) lists the commands for checking an e
 
 ## Citation
 
-Carlo Alberto Cacopardo. *TALLY: Learned Approximately, Proved Exactly*. Zenodo, 13 December 2026. [10.5281/zenodo.25139424](https://doi.org/10.5281/zenodo.25139424).
+Carlo Alberto Cacopardo. *TALLY: Learned Approximately, Proved Exactly*. Zenodo, 13 December 2026. Cite [10.5281/zenodo.25139424](https://doi.org/10.5281/zenodo.25139424) for the exact preprint linked to v1.0.0 or [10.5281/zenodo.25139423](https://doi.org/10.5281/zenodo.25139423) for the work across versions.
 
 ```bibtex
 @misc{cacopardo2026tally,
