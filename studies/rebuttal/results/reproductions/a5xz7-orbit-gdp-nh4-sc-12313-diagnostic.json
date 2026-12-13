@@ -1,0 +1,54 @@
+{
+  "checkpoint_sha256": "5f7fb4a7653178b814f4adf059ec2748e1bf65e5c053385d49006740d21615fd",
+  "new_reproduction": true,
+  "codebook": {
+    "state_eigenvalues": [
+      0.175607,
+      0.17319,
+      0.170207,
+      0.165288,
+      0.158244,
+      0.15739,
+      7e-05,
+      3e-06
+    ],
+    "subspace_rank": 6,
+    "invariance_leak_max": 0.05767037346959114,
+    "codebook_size": 420,
+    "margin_half_min_distance": 0.6135490536689758,
+    "closure_residual": 0.016617609187960625,
+    "member_residual": 0.11838600039482117,
+    "regenerated": true,
+    "diagnostic_character_norm": 2.9993467330932617
+  },
+  "source_sha256": "d3486bdac4b66b561791423374d09d6d1b5f0a3581e01ad29284b8b13f16f22b",
+  "structure_sha256": "b3d0ec49fc1c800dadfb6420220dd8a6b87935ac89a66997b3139a61c24bc07a",
+  "naming": {
+    "named_states": 420,
+    "states": 420,
+    "training_label_agreement": 1.0,
+    "naming_positions": 262144
+  },
+  "verification": {
+    "passed": true,
+    "reachable_pairs": 420,
+    "transitions_checked": 1680,
+    "reachable_extracted_states": 420,
+    "reachable_task_states": 420
+  },
+  "evaluation": {
+    "128": {
+      "positions": 8192,
+      "errors": 0
+    },
+    "2048": {
+      "positions": 131072,
+      "errors": 0
+    },
+    "32768": {
+      "positions": 2097152,
+      "errors": 0
+    }
+  },
+  "seconds": 3.392925977706909
+}

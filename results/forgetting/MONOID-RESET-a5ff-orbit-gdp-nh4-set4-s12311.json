@@ -1,0 +1,28 @@
+{
+  "checkpoint": "RESET-a5ff-orbit-gdp-nh4-set4-s12311.pt",
+  "task": "a5ff",
+  "seed": 12311,
+  "group_order": 60,
+  "tokens": 5,
+  "radius": 0.25,
+  "states": 117,
+  "gate": [
+    0.9962,
+    0.9908,
+    0.9923,
+    0.0254,
+    0.026
+  ],
+  "margin": 0.11401178946745032,
+  "epsilon": 0.23079143266551788,
+  "certified": false,
+  "constant_tokens": [
+    3,
+    4
+  ],
+  "permutation_tokens": [
+    0
+  ],
+  "reason": "epsilon 0.2308 is not below margin/2 0.0570",
+  "seconds_cpu": 2.2239605890008534
+}

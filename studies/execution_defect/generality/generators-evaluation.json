@@ -1,0 +1,8 @@
+{
+  "name": "generators",
+  "checkpoint_sha256": "17bc807381903adfe0d66ffec66e33dd7067ffa09c807d9e3065fd01effe4b50",
+  "frozen_certificate_sha256": "ea8ea9c65f28ace4c6947b925ecc8e98c784c16dca0c1e2470f797599c41d3de",
+  "certified": false,
+  "source_sha256": "ba922929de1ade0546d19279af18e763f44d39a35c02ba28431a4ffde067cfe9",
+  "reason": "no orbit or union of orbits spans R^r within the cap"
+}

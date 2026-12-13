@@ -1,0 +1,12 @@
+{
+  "python": "3.10.12",
+  "torch": "2.13.0+cu126",
+  "cuda_runtime": "12.6",
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "numpy": "1.26.4",
+  "scipy": "1.15.3",
+  "scikit_learn": "1.7.2",
+  "system": "Ubuntu 22.04 under WSL2",
+  "precision": "see individual protocols",
+  "timing_note": "Concurrent local work and first-use compilation; new runtimes are not a controlled speed benchmark."
+}

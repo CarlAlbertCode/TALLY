@@ -1,0 +1,84 @@
+{
+  "checkpoint": "RESET-a5r1-orbit-gdp-nh4-reset-s12313.pt",
+  "modes": "plain",
+  "plain_max_length": 131072,
+  "task": "a5r1",
+  "group_order": 60,
+  "seed": 12313,
+  "tau": 0.5,
+  "rank_floor": 0.05,
+  "max_codebook": 8192,
+  "codebook_examples": 1024,
+  "codebook_seed": 12313,
+  "chunk": 65536,
+  "fields": [
+    {
+      "state_eigenvalues": [
+        0.229897,
+        0.221919,
+        0.217402,
+        0.215308,
+        0.063805,
+        0.019012,
+        0.017958,
+        0.014692
+      ],
+      "subspace_rank": 8,
+      "invariance_leak_max": 4.90154491217254e-07,
+      "codebook_size": ">8192",
+      "regenerated": false
+    },
+    {
+      "state_eigenvalues": [
+        0.135758,
+        0.131741,
+        0.128713,
+        0.126438,
+        0.124152,
+        0.123014,
+        0.119248,
+        0.110936
+      ],
+      "subspace_rank": 8,
+      "invariance_leak_max": 5.164744152352796e-07,
+      "codebook_size": ">8192",
+      "regenerated": false
+    }
+  ],
+  "lengths": {
+    "2048": {
+      "plain": {
+        "hits": 12435,
+        "positions": 131072,
+        "tail64_hits": 151,
+        "tail64_positions": 4096,
+        "accuracy": 0.09487152099609375,
+        "tail64": 0.036865234375,
+        "seconds": 0.9276265970001987
+      }
+    },
+    "8192": {
+      "plain": {
+        "hits": 10782,
+        "positions": 262144,
+        "tail64_hits": 35,
+        "tail64_positions": 2048,
+        "accuracy": 0.04113006591796875,
+        "tail64": 0.01708984375,
+        "seconds": 0.4080929699994158
+      }
+    },
+    "131072": {
+      "plain": {
+        "hits": 33851,
+        "positions": 1048576,
+        "tail64_hits": 13,
+        "tail64_positions": 512,
+        "accuracy": 0.03228282928466797,
+        "tail64": 0.025390625,
+        "seconds": 1.068956614999479
+      }
+    }
+  },
+  "inner_segment": 0
+}

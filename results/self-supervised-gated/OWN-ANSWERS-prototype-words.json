@@ -1,0 +1,46 @@
+{
+  "DIST-a5d200-orbit-gdp-nh4-ssc-conf-s12313": {
+    "positions": 131072,
+    "own_answers_differ_from_labels": 0
+  },
+  "DIST-a5d200-orbit-gdp-nh4-ssc-late-s12312": {
+    "positions": 131072,
+    "own_answers_differ_from_labels": 0
+  },
+  "DIST-a5d200-orbit-gdp-nh4-ssc-late-s12313": {
+    "positions": 131072,
+    "own_answers_differ_from_labels": 0
+  },
+  "PROD-a5xa5-orbit-gdp-nh4-ssc-conf-s12311": {
+    "positions": 131072,
+    "own_answers_differ_from_labels": 0
+  },
+  "PROD-a5xa5-orbit-gdp-nh4-ssc-conf-s12312": {
+    "positions": 131072,
+    "own_answers_differ_from_labels": 0
+  },
+  "PROD-a5xa5-orbit-gdp-nh4-ssc-conf-s12313": {
+    "positions": 131072,
+    "own_answers_differ_from_labels": 0
+  },
+  "PROD-a5xa5-orbit-gdp-nh4-ssc-conf-s12314": {
+    "positions": 131072,
+    "own_answers_differ_from_labels": 1
+  },
+  "PROD-a5xa5-orbit-gdp-nh4-ssc-conf-s12315": {
+    "positions": 131072,
+    "own_answers_differ_from_labels": 0
+  },
+  "PROD-a5xa5-orbit-gdp-nh4-ssc-late-s12311": {
+    "positions": 131072,
+    "own_answers_differ_from_labels": 7
+  },
+  "PROD-a5xa5-orbit-gdp-nh4-ssc-late-s12313": {
+    "positions": 131072,
+    "own_answers_differ_from_labels": 0
+  },
+  "PROD-a5xa5-orbit-gdp-nh4-ssc-late-s12315": {
+    "positions": 131072,
+    "own_answers_differ_from_labels": 0
+  }
+}

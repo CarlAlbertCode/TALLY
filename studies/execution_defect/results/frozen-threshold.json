@@ -1,0 +1,28 @@
+{
+  "threshold": 1.2906876072775932,
+  "rule": "geometric mean of normalized predicted MSE at the bracketing horizons, averaged geometrically over two calibration models",
+  "calibration": [
+    {
+      "seed": 12311,
+      "bracket": [
+        4096,
+        8192
+      ],
+      "normalized_mse_bracket": [
+        0.9066193016892307,
+        1.7700026843903216
+      ]
+    },
+    {
+      "seed": 12312,
+      "bracket": [
+        4096,
+        8192
+      ],
+      "normalized_mse_bracket": [
+        0.9439799862692102,
+        1.8319891109191122
+      ]
+    }
+  ]
+}

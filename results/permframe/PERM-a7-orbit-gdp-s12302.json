@@ -1,0 +1,80 @@
+{
+  "checkpoint": "orbit-gdp-a7-lr3e-4-s12302.pt",
+  "certificate": "CERT-a7-orbit-gdp-s12302.json",
+  "task": "a7",
+  "seed": 12302,
+  "inner_segment": 131072,
+  "lengths": {
+    "128": {
+      "perm": {
+        "hits": 8183,
+        "positions": 8192,
+        "tail64_hits": 4090,
+        "tail64_positions": 4096,
+        "accuracy": 0.9989013671875,
+        "tail64": 0.99853515625,
+        "seconds": 1.2508084999999483
+      },
+      "plain": {
+        "hits": 8182,
+        "positions": 8192,
+        "tail64_hits": 4091,
+        "tail64_positions": 4096,
+        "accuracy": 0.998779296875,
+        "tail64": 0.998779296875,
+        "seconds": 0.5128842780000014
+      }
+    },
+    "8192": {
+      "perm": {
+        "hits": 523838,
+        "positions": 524288,
+        "tail64_hits": 4091,
+        "tail64_positions": 4096,
+        "accuracy": 0.9991416931152344,
+        "tail64": 0.998779296875,
+        "seconds": 0.7319615220001197
+      },
+      "plain": {
+        "hits": 211486,
+        "positions": 524288,
+        "tail64_hits": 308,
+        "tail64_positions": 4096,
+        "accuracy": 0.4033775329589844,
+        "tail64": 0.0751953125,
+        "seconds": 0.6957733489998645
+      }
+    },
+    "131072": {
+      "perm": {
+        "hits": 2095533,
+        "positions": 2097152,
+        "tail64_hits": 1022,
+        "tail64_positions": 1024,
+        "accuracy": 0.9992280006408691,
+        "tail64": 0.998046875,
+        "seconds": 1.9350274740002078
+      },
+      "plain": {
+        "hits": 65191,
+        "positions": 2097152,
+        "tail64_hits": 0,
+        "tail64_positions": 1024,
+        "accuracy": 0.031085491180419922,
+        "tail64": 0.0,
+        "seconds": 2.043996977000006
+      }
+    },
+    "1048576": {
+      "perm": {
+        "hits": 4190866,
+        "positions": 4194304,
+        "tail64_hits": 256,
+        "tail64_positions": 256,
+        "accuracy": 0.9991803169250488,
+        "tail64": 1.0,
+        "seconds": 4.360277703000065
+      }
+    }
+  }
+}

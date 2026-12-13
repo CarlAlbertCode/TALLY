@@ -1,0 +1,134 @@
+[
+  {
+    "name": "synthetic-exact",
+    "frame": "records/synthetic-exact.npz",
+    "record": "records/synthetic-exact.json",
+    "executor": "records/synthetic-exact-executor.npz"
+  },
+  {
+    "name": "a5xz7-12311-raw",
+    "frame": "records/a5xz7-12311-raw.npz",
+    "record": "records/a5xz7-12311-raw.json",
+    "executor": "records/a5xz7-12311-raw-executor.npz"
+  },
+  {
+    "name": "a5xz7-12312-raw",
+    "frame": "records/a5xz7-12312-raw.npz",
+    "record": "records/a5xz7-12312-raw.json",
+    "executor": "records/a5xz7-12312-raw-executor.npz"
+  },
+  {
+    "name": "a5xz7-12313-raw",
+    "frame": "records/a5xz7-12313-raw.npz",
+    "record": "records/a5xz7-12313-raw.json",
+    "executor": "records/a5xz7-12313-raw-executor.npz"
+  },
+  {
+    "name": "synthetic-exact-20261107151",
+    "base": "synthetic-exact",
+    "seed": 20261107151,
+    "frame": "records/controls/synthetic-exact-20261107151.npz",
+    "record": "records/controls/synthetic-exact-20261107151.json",
+    "executor": "records/controls/synthetic-exact-20261107151-executor.npz",
+    "input": "records/controls/synthetic-exact-20261107151-input.npz"
+  },
+  {
+    "name": "synthetic-exact-20261107152",
+    "base": "synthetic-exact",
+    "seed": 20261107152,
+    "frame": "records/controls/synthetic-exact-20261107152.npz",
+    "record": "records/controls/synthetic-exact-20261107152.json",
+    "executor": "records/controls/synthetic-exact-20261107152-executor.npz",
+    "input": "records/controls/synthetic-exact-20261107152-input.npz"
+  },
+  {
+    "name": "synthetic-exact-20261107153",
+    "base": "synthetic-exact",
+    "seed": 20261107153,
+    "frame": "records/controls/synthetic-exact-20261107153.npz",
+    "record": "records/controls/synthetic-exact-20261107153.json",
+    "executor": "records/controls/synthetic-exact-20261107153-executor.npz",
+    "input": "records/controls/synthetic-exact-20261107153-input.npz"
+  },
+  {
+    "name": "a5xz7-12311-raw-20261107151",
+    "base": "a5xz7-12311-raw",
+    "seed": 20261107151,
+    "frame": "records/controls/a5xz7-12311-raw-20261107151.npz",
+    "record": "records/controls/a5xz7-12311-raw-20261107151.json",
+    "executor": "records/controls/a5xz7-12311-raw-20261107151-executor.npz",
+    "input": "records/controls/a5xz7-12311-raw-20261107151-input.npz"
+  },
+  {
+    "name": "a5xz7-12311-raw-20261107152",
+    "base": "a5xz7-12311-raw",
+    "seed": 20261107152,
+    "frame": "records/controls/a5xz7-12311-raw-20261107152.npz",
+    "record": "records/controls/a5xz7-12311-raw-20261107152.json",
+    "executor": "records/controls/a5xz7-12311-raw-20261107152-executor.npz",
+    "input": "records/controls/a5xz7-12311-raw-20261107152-input.npz"
+  },
+  {
+    "name": "a5xz7-12311-raw-20261107153",
+    "base": "a5xz7-12311-raw",
+    "seed": 20261107153,
+    "frame": "records/controls/a5xz7-12311-raw-20261107153.npz",
+    "record": "records/controls/a5xz7-12311-raw-20261107153.json",
+    "executor": "records/controls/a5xz7-12311-raw-20261107153-executor.npz",
+    "input": "records/controls/a5xz7-12311-raw-20261107153-input.npz"
+  },
+  {
+    "name": "a5xz7-12312-raw-20261107151",
+    "base": "a5xz7-12312-raw",
+    "seed": 20261107151,
+    "frame": "records/controls/a5xz7-12312-raw-20261107151.npz",
+    "record": "records/controls/a5xz7-12312-raw-20261107151.json",
+    "executor": "records/controls/a5xz7-12312-raw-20261107151-executor.npz",
+    "input": "records/controls/a5xz7-12312-raw-20261107151-input.npz"
+  },
+  {
+    "name": "a5xz7-12312-raw-20261107152",
+    "base": "a5xz7-12312-raw",
+    "seed": 20261107152,
+    "frame": "records/controls/a5xz7-12312-raw-20261107152.npz",
+    "record": "records/controls/a5xz7-12312-raw-20261107152.json",
+    "executor": "records/controls/a5xz7-12312-raw-20261107152-executor.npz",
+    "input": "records/controls/a5xz7-12312-raw-20261107152-input.npz"
+  },
+  {
+    "name": "a5xz7-12312-raw-20261107153",
+    "base": "a5xz7-12312-raw",
+    "seed": 20261107153,
+    "frame": "records/controls/a5xz7-12312-raw-20261107153.npz",
+    "record": "records/controls/a5xz7-12312-raw-20261107153.json",
+    "executor": "records/controls/a5xz7-12312-raw-20261107153-executor.npz",
+    "input": "records/controls/a5xz7-12312-raw-20261107153-input.npz"
+  },
+  {
+    "name": "a5xz7-12313-raw-20261107151",
+    "base": "a5xz7-12313-raw",
+    "seed": 20261107151,
+    "frame": "records/controls/a5xz7-12313-raw-20261107151.npz",
+    "record": "records/controls/a5xz7-12313-raw-20261107151.json",
+    "executor": "records/controls/a5xz7-12313-raw-20261107151-executor.npz",
+    "input": "records/controls/a5xz7-12313-raw-20261107151-input.npz"
+  },
+  {
+    "name": "a5xz7-12313-raw-20261107152",
+    "base": "a5xz7-12313-raw",
+    "seed": 20261107152,
+    "frame": "records/controls/a5xz7-12313-raw-20261107152.npz",
+    "record": "records/controls/a5xz7-12313-raw-20261107152.json",
+    "executor": "records/controls/a5xz7-12313-raw-20261107152-executor.npz",
+    "input": "records/controls/a5xz7-12313-raw-20261107152-input.npz"
+  },
+  {
+    "name": "a5xz7-12313-raw-20261107153",
+    "base": "a5xz7-12313-raw",
+    "seed": 20261107153,
+    "frame": "records/controls/a5xz7-12313-raw-20261107153.npz",
+    "record": "records/controls/a5xz7-12313-raw-20261107153.json",
+    "executor": "records/controls/a5xz7-12313-raw-20261107153-executor.npz",
+    "input": "records/controls/a5xz7-12313-raw-20261107153-input.npz"
+  }
+]

@@ -1,0 +1,96 @@
+{
+  "checkpoint": "PB-a7-orbit-gdp-nh4-qs-lr1e-3-s12313.pt",
+  "task": "a7",
+  "seed": 12313,
+  "group_order": 2520,
+  "tokens": 5,
+  "subspace_rank": 1,
+  "rank_floor": 0.05,
+  "examples": 256,
+  "frame_kind": "axis",
+  "frame_search": {
+    "pool": 1110,
+    "axis_candidates": 1,
+    "distinct_fixed_subspaces": 0,
+    "invertible_tokens": 5,
+    "tokens": 5,
+    "axes": 1,
+    "orbits": 1
+  },
+  "certificate": {
+    "token_residual_max": 1.919589499355112e-06,
+    "half_axis_distance": Infinity,
+    "axes": 1,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  "certified": true,
+  "certified_states": 1,
+  "frame": [
+    [
+      1.0
+    ]
+  ],
+  "subspace": [
+    [
+      0.4166317239581437
+    ],
+    [
+      0.17569015921528597
+    ],
+    [
+      0.31731826580816175
+    ],
+    [
+      0.3536620041979812
+    ],
+    [
+      0.30878072989871885
+    ],
+    [
+      -0.11407366942618632
+    ],
+    [
+      -0.41567672196295896
+    ],
+    [
+      -0.5372502220778778
+    ]
+  ],
+  "token_permutations": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "token_signs": [
+    [
+      1.0
+    ],
+    [
+      1.0
+    ],
+    [
+      1.0
+    ],
+    [
+      1.0
+    ],
+    [
+      1.0
+    ]
+  ],
+  "no_op_is_identity": true,
+  "seconds_cpu": 2.3894585430025472
+}

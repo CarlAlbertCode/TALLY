@@ -1,0 +1,46 @@
+{
+  "name": "a5xz7-12313-raw-20261107152",
+  "old_frame_found": false,
+  "old_search": {
+    "pool": 584,
+    "axis_candidates": 4,
+    "distinct_fixed_subspaces": 10,
+    "invertible_tokens": 4,
+    "tokens": 4,
+    "reason": "no orbit or union of orbits spans R^r within the cap"
+  },
+  "new_frame_found": true,
+  "new_search": {
+    "pool": 584,
+    "axis_candidates": 4,
+    "distinct_fixed_subspaces": 10,
+    "invertible_tokens": 4,
+    "tokens": 4,
+    "closed_orbit_sizes": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "merged_rank_before_completion": 5,
+    "complement_seeds": 1,
+    "axes": 12,
+    "completion": "orthogonal complement"
+  },
+  "certificate": {
+    "token_residual_max": 0.010726518774614962,
+    "half_axis_distance": 0.22251827953228695,
+    "axes": 12,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  "generated_map_count": 420,
+  "structure_sha256": "3f954405071f438cd054b44651f3827a6ef89b88a18bab827f149c827abc32d8",
+  "token_order": [
+    1,
+    2,
+    0,
+    3
+  ],
+  "input_sha256": "cf36cd7a914bea49b6ac280cba2c59fe47c42eb39c5d971fb80e56c9ae7ac238"
+}

@@ -1,0 +1,5 @@
+  field 0: non_finite_transport=True  codebook_size=None  regenerated=False
+  field 1: non_finite_transport=True  codebook_size=None  regenerated=False
+  L128      regen last-64 0.0168 (acc 0.0237)   plain last-64 0.0168 (acc 0.0237)   project last-64 0.0168 (acc 0.0237)
+  L8192     regen last-64 0.0149 (acc 0.0166)   plain last-64 0.0149 (acc 0.0166)   project last-64 0.0149 (acc 0.0166)
+  L131072   regen last-64 0.0039 (acc 0.0166)   plain last-64 0.0039 (acc 0.0166)   project last-64 0.0039 (acc 0.0166)

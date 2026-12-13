@@ -1,0 +1,273 @@
+{
+  "a5d200": {
+    "standard": [
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-s12311",
+        "rank": 8,
+        "median": 2.4325562916159424,
+        "max": 2.828353094946804,
+        "carried": false
+      },
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-s12312",
+        "rank": 8,
+        "median": 0.9342138219948587,
+        "max": 2.8260746549620044,
+        "carried": false
+      },
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-s12313",
+        "rank": 1,
+        "median": 1.0474319773301488e-05,
+        "max": 0.0018932237995743506,
+        "carried": false
+      },
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-s12314",
+        "rank": 8,
+        "median": 1.717200374862429,
+        "max": 2.827988001680697,
+        "carried": false
+      },
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-s12315",
+        "rank": 8,
+        "median": 2.346389089567086,
+        "max": 2.8284202405276475,
+        "carried": false
+      }
+    ],
+    "quiet start": [
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-qs-s12311",
+        "rank": 8,
+        "median": 1.0204776821203936,
+        "max": 2.828142932113227,
+        "carried": false
+      },
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-qs-s12312",
+        "rank": 8,
+        "median": 2.3023433318345576,
+        "max": 2.8284272331347693,
+        "carried": false
+      },
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-qs-s12313",
+        "rank": 8,
+        "median": 2.4287484040901632,
+        "max": 2.826597297968225,
+        "carried": false
+      },
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-qs-s12314",
+        "rank": 8,
+        "median": 2.798599752123715,
+        "max": 2.8279899958589354,
+        "carried": false
+      },
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-qs-s12315",
+        "rank": 8,
+        "median": 2.813680456714551,
+        "max": 2.828427199374334,
+        "carried": false
+      }
+    ],
+    "state collapse": [
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-sc-s12311",
+        "rank": 3,
+        "median": 3.162117832873739e-05,
+        "max": 0.00013165471378450983,
+        "carried": true
+      },
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-sc-s12312",
+        "rank": 3,
+        "median": 5.3093168925625876e-05,
+        "max": 0.00023214194490495812,
+        "carried": true
+      },
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-sc-s12313",
+        "rank": 4,
+        "median": 1.351735629544825e-05,
+        "max": 7.986390003629167e-05,
+        "carried": false
+      },
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-sc-s12314",
+        "rank": 3,
+        "median": 6.506683505769724e-05,
+        "max": 0.0005077224472840276,
+        "carried": true
+      },
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-sc-s12315",
+        "rank": 4,
+        "median": 2.2640484805066524e-05,
+        "max": 0.00022646817003567712,
+        "carried": false
+      },
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-sc-s12316",
+        "rank": 4,
+        "median": 1.1618245019110882e-05,
+        "max": 0.00026181223077081006,
+        "carried": false
+      },
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-sc-s12317",
+        "rank": 4,
+        "median": 6.190682730011451e-06,
+        "max": 0.00010453510934487929,
+        "carried": false
+      },
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-sc-s12318",
+        "rank": 3,
+        "median": 1.54859546409004e-05,
+        "max": 9.627824768145702e-05,
+        "carried": true
+      },
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-sc-s12319",
+        "rank": 4,
+        "median": 3.286947609459812e-05,
+        "max": 0.0006400356386458173,
+        "carried": false
+      },
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-sc-s12320",
+        "rank": 3,
+        "median": 4.736256724349019e-06,
+        "max": 5.8637154881488454e-05,
+        "carried": true
+      },
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-sc-s12321",
+        "rank": 4,
+        "median": 1.305977754945002e-05,
+        "max": 0.00022186188516747096,
+        "carried": false
+      },
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-sc-s12322",
+        "rank": 4,
+        "median": 9.764002783849126e-05,
+        "max": 0.0006739406163241574,
+        "carried": false
+      },
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-sc-s12323",
+        "rank": 4,
+        "median": 6.712901123296386e-06,
+        "max": 7.036473319643009e-05,
+        "carried": false
+      },
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-sc-s12324",
+        "rank": 4,
+        "median": 4.249809893123885e-05,
+        "max": 0.00044436847684443286,
+        "carried": false
+      },
+      {
+        "checkpoint": "DIST-a5d200-orbit-gdp-nh4-sc-s12325",
+        "rank": 3,
+        "median": 2.3578452762964636e-05,
+        "max": 0.00016935491328526122,
+        "carried": true
+      }
+    ]
+  },
+  "a5xa5": {
+    "standard, width 8": [
+      {
+        "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-s12311",
+        "fitted": true,
+        "certified_states": 60
+      },
+      {
+        "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-s12312",
+        "fitted": true,
+        "certified_states": 60
+      },
+      {
+        "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-s12313",
+        "fitted": true,
+        "certified_states": 60
+      }
+    ],
+    "standard, width 16": [
+      {
+        "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-d16-s12311",
+        "fitted": true,
+        "certified_states": 60
+      },
+      {
+        "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-d16-s12312",
+        "fitted": true,
+        "certified_states": null
+      },
+      {
+        "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-d16-s12313",
+        "fitted": true,
+        "certified_states": 60
+      }
+    ],
+    "state collapse": [
+      {
+        "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-sc-s12311",
+        "fitted": true,
+        "certified_states": 3600
+      },
+      {
+        "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-sc-s12312",
+        "fitted": true,
+        "certified_states": 3600
+      },
+      {
+        "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-sc-s12313",
+        "fitted": true,
+        "certified_states": null
+      },
+      {
+        "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-sc-s12314",
+        "fitted": true,
+        "certified_states": 3600
+      },
+      {
+        "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-sc-s12315",
+        "fitted": true,
+        "certified_states": 3600
+      },
+      {
+        "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-sc-s12316",
+        "fitted": true,
+        "certified_states": 3600
+      },
+      {
+        "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-sc-s12317",
+        "fitted": true,
+        "certified_states": 3600
+      },
+      {
+        "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-sc-s12318",
+        "fitted": true,
+        "certified_states": null
+      },
+      {
+        "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-sc-s12319",
+        "fitted": true,
+        "certified_states": null
+      },
+      {
+        "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-sc-s12320",
+        "fitted": true,
+        "certified_states": 3600
+      }
+    ]
+  }
+}

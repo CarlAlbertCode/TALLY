@@ -1,0 +1,23 @@
+{
+  "checkpoint": "generators.pt",
+  "task": "a5",
+  "seed": 23401,
+  "group_order": 60,
+  "tokens": 3,
+  "subspace_rank": 7,
+  "rank_floor": 0.05,
+  "examples": 256,
+  "frame_kind": "axis",
+  "frame_search": {
+    "pool": 258,
+    "axis_candidates": 0,
+    "distinct_fixed_subspaces": 18,
+    "invertible_tokens": 3,
+    "tokens": 3,
+    "reason": "no orbit or union of orbits spans R^r within the cap",
+    "split_off_fixed_directions": 1
+  },
+  "certified": false,
+  "reason": "no orbit or union of orbits spans R^r within the cap",
+  "seconds_cpu": 0.3607446909954888
+}

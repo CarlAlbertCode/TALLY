@@ -1,0 +1,4 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+<repository>/.venv-fla/lib/python3.10/site-packages/fla/utils/_device.py:100: UserWarning: Triton is not supported on current platform, roll back to CPU.
+  _cpu_device_warning()
+  PROVED: 20,160 states x 6 tokens = 120,960 transitions; bisimulation True, one-to-one True, readout wrong on 0 states, margin 0.2762

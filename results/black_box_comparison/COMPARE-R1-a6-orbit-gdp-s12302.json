@@ -1,0 +1,170 @@
+{
+  "group": "a6",
+  "seed": 12302,
+  "order": 360,
+  "amendment": "R1: conf = 0",
+  "arms": {
+    "robust_nogate_k1b": {
+      "rule": "k1b",
+      "tokens": 30927756,
+      "rows": 34473,
+      "wall_s": 13.241589593002573,
+      "peak_rss_mb": 1962.6171875,
+      "peak_cuda_mb": 276.337890625,
+      "candidates": [
+        {
+          "rho": 0.02,
+          "K": 360,
+          "status": "ok",
+          "consistency": 1.0,
+          "missing": 0,
+          "agree": 1.0
+        },
+        {
+          "rho": 0.05,
+          "K": 360,
+          "status": "ok",
+          "consistency": 1.0,
+          "missing": 0,
+          "agree": 1.0
+        },
+        {
+          "rho": 0.1,
+          "K": 360,
+          "status": "ok",
+          "consistency": 1.0,
+          "missing": 0,
+          "agree": 1.0
+        },
+        {
+          "rho": 0.2,
+          "K": 360,
+          "status": "ok",
+          "consistency": 1.0,
+          "missing": 0,
+          "agree": 1.0
+        },
+        {
+          "rho": 0.3,
+          "K": 360,
+          "status": "ok",
+          "consistency": 1.0,
+          "missing": 0,
+          "agree": 1.0
+        }
+      ],
+      "reads_weights": false,
+      "status": "ok",
+      "rho": 0.02,
+      "K": 360,
+      "consistency": 1.0,
+      "missing": 0,
+      "agree_witness": 1.0,
+      "structure": {
+        "bijective": true,
+        "transitions_correct": 1.0,
+        "outputs_correct": 1.0,
+        "min_purity": 1.0,
+        "start_correct": true
+      },
+      "storage_bytes": 7200,
+      "2048": {
+        "errors": 0,
+        "tail_errors": 0,
+        "positions": 131072,
+        "tail_positions": 4096,
+        "agree_teacher": 0.9993362426757812,
+        "inference_s_per_seq": 5.296393737808103e-05
+      },
+      "131072": {
+        "errors": 0,
+        "tail_errors": 0,
+        "positions": 2097152,
+        "tail_positions": 1024,
+        "agree_teacher": 0.14774227142333984,
+        "inference_s_per_seq": 0.007819802624908334
+      }
+    },
+    "robust_nogate_relative": {
+      "rule": "relative",
+      "tokens": 30927756,
+      "rows": 34473,
+      "wall_s": 13.241589593002573,
+      "peak_rss_mb": 1962.6171875,
+      "peak_cuda_mb": 276.337890625,
+      "candidates": [
+        {
+          "rho": 0.02,
+          "K": 360,
+          "status": "ok",
+          "consistency": 1.0,
+          "missing": 0,
+          "agree": 1.0
+        },
+        {
+          "rho": 0.05,
+          "K": 360,
+          "status": "ok",
+          "consistency": 1.0,
+          "missing": 0,
+          "agree": 1.0
+        },
+        {
+          "rho": 0.1,
+          "K": 360,
+          "status": "ok",
+          "consistency": 1.0,
+          "missing": 0,
+          "agree": 1.0
+        },
+        {
+          "rho": 0.2,
+          "K": 360,
+          "status": "ok",
+          "consistency": 1.0,
+          "missing": 0,
+          "agree": 1.0
+        },
+        {
+          "rho": 0.3,
+          "K": 360,
+          "status": "ok",
+          "consistency": 1.0,
+          "missing": 0,
+          "agree": 1.0
+        }
+      ],
+      "reads_weights": false,
+      "status": "ok",
+      "rho": 0.02,
+      "K": 360,
+      "consistency": 1.0,
+      "missing": 0,
+      "agree_witness": 1.0,
+      "structure": {
+        "bijective": true,
+        "transitions_correct": 1.0,
+        "outputs_correct": 1.0,
+        "min_purity": 1.0,
+        "start_correct": true
+      },
+      "storage_bytes": 7200,
+      "2048": {
+        "errors": 0,
+        "tail_errors": 0,
+        "positions": 131072,
+        "tail_positions": 4096,
+        "agree_teacher": 0.9993362426757812,
+        "inference_s_per_seq": 5.035864069213858e-05
+      },
+      "131072": {
+        "errors": 0,
+        "tail_errors": 0,
+        "positions": 2097152,
+        "tail_positions": 1024,
+        "agree_teacher": 0.14774227142333984,
+        "inference_s_per_seq": 0.007811908061739814
+      }
+    }
+  }
+}

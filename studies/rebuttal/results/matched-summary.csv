@@ -1,0 +1,6 @@
+method,access,a5_a6_proved,a7_label_proved,a7_prediction_proved
+Operator recovery,Token matrices,6/6,3/3,2/3
+K-means++,Transport states,6/6,0/3,0/3
+"State clustering, leader init.",Transport states,6/6,0/3,0/3
+Clustering + successor queries,Transport states,--,3/3,2/3
+Tolerant black box,Model outputs,6/6,3/3,2/3

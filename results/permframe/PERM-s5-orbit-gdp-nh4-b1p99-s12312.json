@@ -1,0 +1,80 @@
+{
+  "checkpoint": "PB-s5-orbit-gdp-nh4-b1p99-lr1e-3-s12312.pt",
+  "certificate": "CERT-s5-orbit-gdp-nh4-b1p99-s12312.json",
+  "task": "s5",
+  "seed": 12312,
+  "inner_segment": 131072,
+  "lengths": {
+    "128": {
+      "perm": {
+        "hits": 8192,
+        "positions": 8192,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 1.4189055079999662
+      },
+      "plain": {
+        "hits": 8192,
+        "positions": 8192,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.825182322000046
+      }
+    },
+    "8192": {
+      "perm": {
+        "hits": 524288,
+        "positions": 524288,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.7687800289999132
+      },
+      "plain": {
+        "hits": 83842,
+        "positions": 524288,
+        "tail64_hits": 42,
+        "tail64_positions": 4096,
+        "accuracy": 0.15991592407226562,
+        "tail64": 0.01025390625,
+        "seconds": 0.6949182030000429
+      }
+    },
+    "131072": {
+      "perm": {
+        "hits": 2097152,
+        "positions": 2097152,
+        "tail64_hits": 1024,
+        "tail64_positions": 1024,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 2.0214587259999917
+      },
+      "plain": {
+        "hits": 37237,
+        "positions": 2097152,
+        "tail64_hits": 6,
+        "tail64_positions": 1024,
+        "accuracy": 0.017755985260009766,
+        "tail64": 0.005859375,
+        "seconds": 2.1608403720000524
+      }
+    },
+    "1048576": {
+      "perm": {
+        "hits": 4194304,
+        "positions": 4194304,
+        "tail64_hits": 256,
+        "tail64_positions": 256,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 4.525828543999978
+      }
+    }
+  }
+}

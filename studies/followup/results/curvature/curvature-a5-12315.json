@@ -1,0 +1,200 @@
+{
+  "task": "a5",
+  "seed": 12315,
+  "partition": "heldout",
+  "checkpoint": {
+    "checkpoint_sha256": "f7ab81846fdefdbe9f4a787442a03d9fe747c57515e8b7b0dafdcfec7c38452f",
+    "certificate_sha256": "c1e817cb46dd5e8dbc05d126660a11cd81368a54834e597f4be27080ab357b36",
+    "states": 60,
+    "margin": 0.3132642854662602,
+    "bisimulation_conflicts": 0,
+    "orthogonality_error": 6.828943124316711e-07
+  },
+  "selection": {
+    "enumerated_first_return_words": 6,
+    "selected_primary": 5,
+    "excluded_previously_observed_relation": [
+      1,
+      1,
+      1
+    ]
+  },
+  "construction": {
+    "rank": 4,
+    "axes": 5,
+    "finite_action_order": 60,
+    "gram_eigenvalues": [
+      0.00013661383642993297,
+      1.2499658465408912,
+      1.2499658465408925,
+      1.2499658465408927,
+      1.2499658465408927
+    ],
+    "invariant_subspace_residual": 6.133602149255254e-16,
+    "orientation_extension": false,
+    "orbit_residual": 5.844839206816624e-15,
+    "polar_change": 3.414472067735662e-07,
+    "orthogonality_residual": 5.309418899621308e-15,
+    "operator_defect": 2.05289228494166,
+    "active_operator_defect": 0.015499969573311373,
+    "complement_start_norm": 0.008284419619680152,
+    "log_reconstruction_error": 1.2212453270876722e-15
+  },
+  "source_sha256": "39f7a7977f8141f019ad22e6b6a4c37e73af7d0228d9b33a2ef321619b7f4f24",
+  "protocol_sha256": "bd5c8a169b75d14c02ae4f70f77e13bcb3cc90499e8c2a9b4a2361f628d7e320",
+  "amendment_sha256": "4b555af330962b6dc976e95ed1e9278ac13f4791efc4525d28f7a0c7da3f70b8",
+  "cap_repetitions": 4096,
+  "operators_file": "curvature-a5-12315-operators.npz",
+  "operators_sha256": "38749e9370aeeed876e36ae2554671e09fca54bf8bd96a3298cf426c9d437147",
+  "prediction_file": "curvature-a5-12315-predictions.json",
+  "prediction_sha256": "f1e150efbaf118b5a0606d7294fb0cdf1d9f0489266cd63a49214d7ddcf3d83c",
+  "observations": [
+    {
+      "directional_prediction": 181.1796838646834,
+      "magnitude_proxy": 150.180244657115,
+      "one_loop_defect": 0.0021248919709617483,
+      "second_difference_norm": 9.554961261542765e-06,
+      "loop_operator_norm": 1.0000003730671003,
+      "guaranteed_correct_endpoints": 134,
+      "guaranteed_wrong_by": null,
+      "quadratic_prediction": 172,
+      "quadratic_guaranteed_correct_endpoints": 157,
+      "quadratic_guaranteed_wrong_by": 199,
+      "third_difference_norm": 4.296561543142391e-08,
+      "word": [
+        2,
+        2,
+        2
+      ],
+      "first_wrong_endpoint": 193,
+      "tokens_to_endpoint": 579,
+      "max_endpoint_state_error": 0.9457091488014941,
+      "exact_discrete_endpoint": 0
+    },
+    {
+      "directional_prediction": 91.26517739798773,
+      "magnitude_proxy": 68.4741757345831,
+      "one_loop_defect": 0.004660396312120976,
+      "second_difference_norm": 2.6961609380064965e-05,
+      "loop_operator_norm": 1.0000005325506216,
+      "guaranteed_correct_endpoints": 72,
+      "guaranteed_wrong_by": null,
+      "quadratic_prediction": 80,
+      "quadratic_guaranteed_correct_endpoints": 77,
+      "quadratic_guaranteed_wrong_by": 83,
+      "third_difference_norm": 1.675010128217648e-07,
+      "word": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "first_wrong_endpoint": 82,
+      "tokens_to_endpoint": 492,
+      "max_endpoint_state_error": 1.9886077161848432,
+      "exact_discrete_endpoint": 0
+    },
+    {
+      "directional_prediction": 91.70566343628083,
+      "magnitude_proxy": 74.6559705810125,
+      "one_loop_defect": 0.004274497988378396,
+      "second_difference_norm": 2.3688920967323258e-05,
+      "loop_operator_norm": 1.000000532536475,
+      "guaranteed_correct_endpoints": 74,
+      "guaranteed_wrong_by": null,
+      "quadratic_prediction": 84,
+      "quadratic_guaranteed_correct_endpoints": 80,
+      "quadratic_guaranteed_wrong_by": 87,
+      "third_difference_norm": 1.4554148839415957e-07,
+      "word": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "first_wrong_endpoint": 86,
+      "tokens_to_endpoint": 516,
+      "max_endpoint_state_error": 1.9878894239171463,
+      "exact_discrete_endpoint": 0
+    },
+    {
+      "directional_prediction": 86.85476453854562,
+      "magnitude_proxy": 70.66214395908193,
+      "one_loop_defect": 0.0045160927505081706,
+      "second_difference_norm": 2.5752442863386656e-05,
+      "loop_operator_norm": 1.000000532491254,
+      "guaranteed_correct_endpoints": 71,
+      "guaranteed_wrong_by": null,
+      "quadratic_prediction": 81,
+      "quadratic_guaranteed_correct_endpoints": 78,
+      "quadratic_guaranteed_wrong_by": 85,
+      "third_difference_norm": 1.594157622325632e-07,
+      "word": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "first_wrong_endpoint": 85,
+      "tokens_to_endpoint": 510,
+      "max_endpoint_state_error": 1.9882418227962546,
+      "exact_discrete_endpoint": 0
+    },
+    {
+      "directional_prediction": 86.11204839218381,
+      "magnitude_proxy": 60.53033811712511,
+      "one_loop_defect": 0.005272014100623218,
+      "second_difference_norm": 3.1921734158331264e-05,
+      "loop_operator_norm": 1.0000005328904749,
+      "guaranteed_correct_endpoints": 68,
+      "guaranteed_wrong_by": null,
+      "quadratic_prediction": 75,
+      "quadratic_guaranteed_correct_endpoints": 72,
+      "quadratic_guaranteed_wrong_by": 78,
+      "third_difference_norm": 2.0042904734661492e-07,
+      "word": [
+        2,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "first_wrong_endpoint": 77,
+      "tokens_to_endpoint": 462,
+      "max_endpoint_state_error": 1.991641472649134,
+      "exact_discrete_endpoint": 0
+    }
+  ],
+  "censored": 0,
+  "metrics": {
+    "directional_prediction": {
+      "observed_failures": 5,
+      "finite_predictions": 5,
+      "within_factor_two": 5,
+      "median_absolute_log2_error": 0.09267417279661568,
+      "spearman": 0.8999999999999998
+    },
+    "magnitude_proxy": {
+      "observed_failures": 5,
+      "finite_predictions": 5,
+      "within_factor_two": 5,
+      "median_absolute_log2_error": 0.26652531856845735,
+      "spearman": 0.9999999999999999
+    },
+    "quadratic_prediction": {
+      "observed_failures": 5,
+      "finite_predictions": 5,
+      "within_factor_two": 5,
+      "median_absolute_log2_error": 0.0379678501990205,
+      "spearman": 0.9999999999999999
+    }
+  },
+  "seconds": 0.2593190670013428
+}

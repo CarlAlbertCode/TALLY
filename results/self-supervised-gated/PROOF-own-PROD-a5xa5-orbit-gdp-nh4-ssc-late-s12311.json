@@ -1,0 +1,21 @@
+{
+  "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-ssc-late-s12311.pt",
+  "certificate": "CERT-PROD-a5xa5-orbit-gdp-nh4-ssc-late-s12311.json",
+  "task": "a5xa5",
+  "seed": 12311,
+  "prototype_names": "own",
+  "own_answers_differ_from_labels": 7,
+  "proved": true,
+  "reachable_states": 3600,
+  "task_states_reached": 3600,
+  "tokens": 5,
+  "transitions_checked": 18000,
+  "bisimulation": true,
+  "conflicts": 0,
+  "one_to_one": true,
+  "readout_wrong_states": 0,
+  "prototypes": 3600,
+  "smallest_readout_margin": 0.24021282410526357,
+  "largest_distance_to_own_prototype": 0.047726868611304644,
+  "seconds_cpu": 3.8833657759969356
+}

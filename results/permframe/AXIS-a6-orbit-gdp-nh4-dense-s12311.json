@@ -1,0 +1,24 @@
+{
+  "checkpoint": "PB-a6-orbit-gdp-nh4-dense-lr1e-3-s12311.pt",
+  "task": "a6",
+  "seed": 12311,
+  "group_order": 360,
+  "tokens": 4,
+  "subspace_rank": 2,
+  "rank_floor": 0.05,
+  "examples": 256,
+  "frame_kind": "axis",
+  "frame_search": {
+    "pool": 584,
+    "axis_candidates": 5,
+    "distinct_fixed_subspaces": 11,
+    "axes": 9,
+    "orbits": 1
+  },
+  "certificate": {
+    "reason": "a token does not act as a bijection of the axes",
+    "half_axis_distance": 0.17052821493694692
+  },
+  "certified": false,
+  "seconds_cpu": 2.310806210999999
+}

@@ -1,0 +1,17 @@
+{
+  "task": "z6b1",
+  "arm": "orbit-gdp-nh4-axis4-sc",
+  "seed": 12311,
+  "command": [
+    "./.venv-fla/bin/python",
+    "tools/distract_train.py",
+    "z6b1",
+    "12311",
+    "1e-3",
+    "128,2048"
+  ],
+  "new_reproduction": true,
+  "start": 1793993336.8025286,
+  "returncode": 0,
+  "seconds": 225.32694959640503
+}

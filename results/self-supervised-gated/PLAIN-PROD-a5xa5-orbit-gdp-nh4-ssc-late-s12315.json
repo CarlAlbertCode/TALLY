@@ -1,0 +1,90 @@
+{
+  "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-ssc-late-s12315.pt",
+  "modes": "plain",
+  "plain_max_length": 131072,
+  "task": "a5xa5",
+  "group_order": 3600,
+  "seed": 12315,
+  "tau": 0.5,
+  "rank_floor": 0.05,
+  "max_codebook": 8192,
+  "codebook_examples": 1024,
+  "codebook_seed": 12315,
+  "chunk": 65536,
+  "fields": [
+    {
+      "state_eigenvalues": [
+        0.1437,
+        0.12692,
+        0.125717,
+        0.123976,
+        0.12249,
+        0.121176,
+        0.119545,
+        0.116477
+      ],
+      "subspace_rank": 8,
+      "invariance_leak_max": 4.857148496739683e-07,
+      "codebook_size": 3600,
+      "margin_half_min_distance": 1.2199574708938599,
+      "closure_residual": 0.07332953065633774,
+      "member_residual": 0.15976212918758392,
+      "regenerated": true,
+      "diagnostic_character_norm": 2.0008416175842285,
+      "diagnostic_codebook_label_pairs": 3600,
+      "diagnostic_labels_seen": 3600
+    },
+    {
+      "state_eigenvalues": [
+        0.538517,
+        0.074067,
+        0.073481,
+        0.070732,
+        0.06921,
+        0.066701,
+        0.063328,
+        0.043964
+      ],
+      "subspace_rank": 8,
+      "invariance_leak_max": 4.814866088054259e-07,
+      "codebook_size": ">8192",
+      "regenerated": false
+    }
+  ],
+  "lengths": {
+    "2048": {
+      "plain": {
+        "hits": 120063,
+        "positions": 131072,
+        "tail64_hits": 2333,
+        "tail64_positions": 4096,
+        "accuracy": 0.9160079956054688,
+        "tail64": 0.569580078125,
+        "seconds": 0.6236045749974437
+      }
+    },
+    "8192": {
+      "plain": {
+        "hits": 72858,
+        "positions": 262144,
+        "tail64_hits": 31,
+        "tail64_positions": 2048,
+        "accuracy": 0.27793121337890625,
+        "tail64": 0.01513671875,
+        "seconds": 0.44908266700804234
+      }
+    },
+    "131072": {
+      "plain": {
+        "hits": 24492,
+        "positions": 1048576,
+        "tail64_hits": 3,
+        "tail64_positions": 512,
+        "accuracy": 0.023357391357421875,
+        "tail64": 0.005859375,
+        "seconds": 1.2326522240036866
+      }
+    }
+  },
+  "inner_segment": 0
+}

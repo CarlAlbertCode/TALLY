@@ -1,0 +1,276 @@
+{
+  "status": "completed",
+  "arm": "crystal-gdp-nh4",
+  "task": "a5",
+  "seed": 12311,
+  "lr": "1e-3",
+  "lengths": [
+    128,
+    2048,
+    8192
+  ],
+  "commit": "59fc6bb9767df2d37828a9e55fdd9d2bf72ad7a0",
+  "git_tree_dirty": false,
+  "source_sha256": {
+    "tools/iclr_pushback_run.py": "862feaba0ceaebb142cfb2a2287f6a88a5cc5dee1eea16c6f5cc8da1154253bf",
+    "tools/wordproblem_long.py": "861b5282ff98fb3121b15bae18a875315d4e30f8cf17473b26f20180d370d7c3",
+    "tools/wordproblem_regime.py": "61bb071c99893e4f42c7123e2413975765f796bfffaa33dcd874fc345d1ead4b",
+    "zoology/train.py": "2f849aea1719a638e4135b5f48c5a1f336138320ebb97d811dde95ee41f7899d",
+    "zoology/data/word_problems.py": "84ee7e92e369367dd297483a6c0f8860426d8d46e35c3080bed877bb6caa700c",
+    "zoology/experiments/architectures.py": "c69e73b3bb57f18825591f4750b9f6f535ce6bcd736879e4a9b3049a850fc53d",
+    "zoology/mixers/tally_orbit.py": "171fcc1fa114b1d0e06f535bda726c8d00172b25b5c9594bf0bf439526a118a5",
+    "zoology/mixers/rnn_baselines.py": "bec22e43a2d813f3355b296f1da54923df0f1a16e4533718a672b3ae2e62be53",
+    "zoology/mixers/pdssm.py": "4918bdc6df94ca32b1ce3a21c927c564c45b62f10c7d0ae80436693acfb5dbae",
+    "zoology/mixers/tally_crystal.py": "b178144806d184e63902002e70420565589bf6aa213f03440774a93a4237485b",
+    "vendor/pdssm_official_8682e78.py": "76d164120d1f3aeca7a10615a8bdb7e92b42f017ae45d6516e8f78a6178c7420"
+  },
+  "selection": "unchanged minimum L128 validation loss; later ties",
+  "command": [
+    "tools/iclr_pushback_run.py",
+    "--arm",
+    "crystal-gdp-nh4",
+    "--task",
+    "a5",
+    "--seed",
+    "12311",
+    "--lr",
+    "1e-3",
+    "--snap-lengths",
+    "128:64,2048:64,8192:64,32768:16,131072:16,1048576:4",
+    "--out-dir",
+    "<results-dir>"
+  ],
+  "evaluation": {
+    "128": {
+      "hits": 8192,
+      "positions": 8192,
+      "tail64_hits": 4096,
+      "tail64_positions": 4096,
+      "accuracy": 1.0,
+      "tail64": 1.0,
+      "printed": {
+        "acc": 1.0,
+        "tail64": 1.0
+      },
+      "recount_matches_printed": true
+    },
+    "2048": {
+      "hits": 131069,
+      "positions": 131072,
+      "tail64_hits": 4096,
+      "tail64_positions": 4096,
+      "accuracy": 0.9999771118164062,
+      "tail64": 1.0,
+      "printed": {
+        "acc": 1.0,
+        "tail64": 1.0
+      },
+      "recount_matches_printed": true
+    },
+    "8192": {
+      "hits": 495004,
+      "positions": 524288,
+      "tail64_hits": 3586,
+      "tail64_positions": 4096,
+      "accuracy": 0.9441452026367188,
+      "tail64": 0.87548828125,
+      "printed": {
+        "acc": 0.9441,
+        "tail64": 0.8755
+      },
+      "recount_matches_printed": true
+    }
+  },
+  "regime": null,
+  "config": {
+    "data": {
+      "train_configs": [
+        {
+          "vocab_size": 64,
+          "num_examples": 20000,
+          "input_seq_len": 128
+        }
+      ],
+      "validation_configs": [
+        {
+          "vocab_size": 64,
+          "num_examples": 1000,
+          "input_seq_len": 128
+        }
+      ],
+      "test_configs": [],
+      "batch_size": [
+        64,
+        64,
+        32
+      ],
+      "seed": 12311,
+      "cache_dir": null,
+      "force_cache": false,
+      "num_passes": 1
+    },
+    "model": {
+      "sequence_mixer": {
+        "name": "zoology.mixers.tally_crystal.CrystalOrbitField",
+        "kwargs": {
+          "inner": {
+            "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct",
+            "kwargs": {
+              "expand_v": 1.0,
+              "num_heads": 4,
+              "num_v_heads": null,
+              "num_householder": 4,
+              "allow_neg_eigval": true,
+              "use_forget_gate": true,
+              "use_short_conv": true,
+              "conv_size": 4,
+              "pin_beta": null,
+              "reachable_beta": null,
+              "learn_init_state": false,
+              "init_state_mode": "zero",
+              "init_state_sigma": 1.0
+            }
+          },
+          "dim": 8,
+          "crystal_weight": 1.0
+        }
+      },
+      "state_mixer": {
+        "name": "zoology.mixers.mlp.MLP",
+        "kwargs": {
+          "hidden_mult": 4
+        }
+      },
+      "d_model": 64,
+      "n_layers": 2,
+      "multiplier": 1,
+      "max_position_embeddings": 0,
+      "learnable_word_embeddings": true,
+      "embedding_init_type": "default",
+      "vocab_size": 64,
+      "resid_dropout": 0.0,
+      "embed_dropout": 0.1,
+      "drop_path": 0.0,
+      "layer_norm_epsilon": 1e-05,
+      "pad_vocab_size_multiple": 1,
+      "block_type": "TransformerBlock",
+      "name": "crystal-gdp-nh4"
+    },
+    "logger": {
+      "project_name": null,
+      "entity": null
+    },
+    "max_epochs": 12,
+    "loss_type": "ce",
+    "input_type": "discrete",
+    "early_stopping_metric": null,
+    "early_stopping_threshold": 0.99,
+    "selection_metric": "validation/loss",
+    "selection_mode": "min",
+    "slice_keys": [],
+    "learning_rate": 0.001,
+    "weight_decay": 0.1,
+    "seed": 12311,
+    "launch_id": null,
+    "sweep_id": null,
+    "run_id": "PB-a5-crystal-gdp-nh4-lr1e-3-s12311"
+  },
+  "checkpoint_sha256": "499299614db330701102dc1921868e05a7190244d34e2d8c3a10374e657486ce",
+  "parameters": 171760,
+  "crystal_layers": 2,
+  "evaluation_snapped": {
+    "128": {
+      "hits": 276,
+      "positions": 8192,
+      "tail64_hits": 64,
+      "tail64_positions": 4096,
+      "accuracy": 0.03369140625,
+      "tail64": 0.015625,
+      "sequences": 64,
+      "max_crystal_error": 0.24967199563980103
+    },
+    "2048": {
+      "hits": 2280,
+      "positions": 131072,
+      "tail64_hits": 65,
+      "tail64_positions": 4096,
+      "accuracy": 0.01739501953125,
+      "tail64": 0.015869140625,
+      "sequences": 64,
+      "max_crystal_error": 0.2500162124633789
+    },
+    "8192": {
+      "hits": 8838,
+      "positions": 524288,
+      "tail64_hits": 76,
+      "tail64_positions": 4096,
+      "accuracy": 0.016857147216796875,
+      "tail64": 0.0185546875,
+      "sequences": 64,
+      "max_crystal_error": 0.2500219941139221
+    },
+    "32768": {
+      "hits": 8778,
+      "positions": 524288,
+      "tail64_hits": 15,
+      "tail64_positions": 1024,
+      "accuracy": 0.016742706298828125,
+      "tail64": 0.0146484375,
+      "sequences": 16,
+      "max_crystal_error": 0.2500259280204773
+    },
+    "131072": {
+      "hits": 34446,
+      "positions": 2097152,
+      "tail64_hits": 11,
+      "tail64_positions": 1024,
+      "accuracy": 0.016425132751464844,
+      "tail64": 0.0107421875,
+      "sequences": 16,
+      "max_crystal_error": 0.25003957748413086
+    },
+    "1048576": {
+      "hits": 69110,
+      "positions": 4194304,
+      "tail64_hits": 5,
+      "tail64_positions": 256,
+      "accuracy": 0.016477108001708984,
+      "tail64": 0.01953125,
+      "sequences": 4,
+      "max_crystal_error": 0.25004440546035767
+    }
+  },
+  "evaluation_unsnapped_long": {
+    "32768": {
+      "hits": 293738,
+      "positions": 524288,
+      "tail64_hits": 321,
+      "tail64_positions": 1024,
+      "accuracy": 0.5602607727050781,
+      "tail64": 0.3134765625,
+      "sequences": 16,
+      "max_crystal_error": 0.25000888109207153
+    },
+    "131072": {
+      "hits": 554322,
+      "positions": 2097152,
+      "tail64_hits": 99,
+      "tail64_positions": 1024,
+      "accuracy": 0.26432132720947266,
+      "tail64": 0.0966796875,
+      "sequences": 16,
+      "max_crystal_error": 0.25001394748687744
+    },
+    "1048576": {
+      "hits": 251104,
+      "positions": 4194304,
+      "tail64_hits": 0,
+      "tail64_positions": 256,
+      "accuracy": 0.05986785888671875,
+      "tail64": 0.0,
+      "sequences": 4,
+      "max_crystal_error": 0.4963681697845459
+    }
+  },
+  "elapsed_seconds": 427.3669894199993
+}

@@ -1,0 +1,3244 @@
+{
+  "comparison_cases": 12,
+  "unique_comparison_checkpoints": 9,
+  "candidates_checked": 174,
+  "candidate_task_proofs": 102,
+  "selected_task_proofs": 33,
+  "products": [
+    {
+      "checkpoint": "a5xz7-orbit-gdp-nh4-sc-12311-diagnostic.json",
+      "verification": {
+        "proved": true,
+        "reachable_states": 420,
+        "transitions_checked": 1680,
+        "one_to_one": true
+      }
+    },
+    {
+      "checkpoint": "a5xz7-orbit-gdp-nh4-sc-12312-diagnostic.json",
+      "verification": {
+        "proved": true,
+        "reachable_states": 420,
+        "transitions_checked": 1680,
+        "one_to_one": true
+      }
+    },
+    {
+      "checkpoint": "a5xz7-orbit-gdp-nh4-sc-12313-diagnostic.json",
+      "verification": {
+        "proved": true,
+        "reachable_states": 420,
+        "transitions_checked": 1680,
+        "one_to_one": true
+      }
+    }
+  ],
+  "details": [
+    {
+      "group": "a5",
+      "seed": 12301,
+      "method": "operator",
+      "candidate": "operator-22",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12301,
+      "method": "operator",
+      "candidate": "operator-29",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12301,
+      "method": "kmeans",
+      "candidate": "kmeans-1246",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 3
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 3
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12301,
+      "method": "kmeans",
+      "candidate": "kmeans-153",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 144,
+        "transitions_checked": 432,
+        "one_to_one": false
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 144,
+        "transitions_checked": 432,
+        "one_to_one": false
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12301,
+      "method": "kmeans",
+      "candidate": "kmeans-60",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12301,
+      "method": "kmeans",
+      "candidate": "kmeans-17",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 10
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 10
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12301,
+      "method": "leader",
+      "candidate": "leader-1246",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 282
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 282
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12301,
+      "method": "leader",
+      "candidate": "leader-153",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 147,
+        "transitions_checked": 441,
+        "one_to_one": false
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 147,
+        "transitions_checked": 441,
+        "one_to_one": false
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12301,
+      "method": "leader",
+      "candidate": "leader-60",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12301,
+      "method": "leader",
+      "candidate": "leader-17",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 6,
+        "token": 1
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 6,
+        "token": 1
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12301,
+      "method": "blackbox",
+      "candidate": "blackbox-0",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12301,
+      "method": "blackbox",
+      "candidate": "blackbox-1",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12301,
+      "method": "blackbox",
+      "candidate": "blackbox-2",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12301,
+      "method": "blackbox",
+      "candidate": "blackbox-3",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12301,
+      "method": "blackbox",
+      "candidate": "blackbox-4",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12301,
+      "method": "blackbox",
+      "candidate": "blackbox-5",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12301,
+      "method": "blackbox",
+      "candidate": "blackbox-6",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12301,
+      "method": "blackbox",
+      "candidate": "blackbox-7",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12302,
+      "method": "operator",
+      "candidate": "operator-22",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12302,
+      "method": "operator",
+      "candidate": "operator-29",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12302,
+      "method": "kmeans",
+      "candidate": "kmeans-2684",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 459,
+        "token": 1
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 459,
+        "token": 1
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12302,
+      "method": "kmeans",
+      "candidate": "kmeans-395",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 388,
+        "transitions_checked": 1164,
+        "one_to_one": false
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 388,
+        "transitions_checked": 1164,
+        "one_to_one": false
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12302,
+      "method": "kmeans",
+      "candidate": "kmeans-68",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 61,
+        "transitions_checked": 183,
+        "one_to_one": false
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 61,
+        "transitions_checked": 183,
+        "one_to_one": false
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12302,
+      "method": "kmeans",
+      "candidate": "kmeans-60",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12302,
+      "method": "kmeans",
+      "candidate": "kmeans-12",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12302,
+      "method": "leader",
+      "candidate": "leader-2684",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 1568,
+        "token": 1
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 1568,
+        "token": 1
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12302,
+      "method": "leader",
+      "candidate": "leader-395",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 61,
+        "transitions_checked": 183,
+        "one_to_one": false
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 61,
+        "transitions_checked": 183,
+        "one_to_one": false
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12302,
+      "method": "leader",
+      "candidate": "leader-68",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12302,
+      "method": "leader",
+      "candidate": "leader-60",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12302,
+      "method": "leader",
+      "candidate": "leader-12",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12302,
+      "method": "blackbox",
+      "candidate": "blackbox-0",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12302,
+      "method": "blackbox",
+      "candidate": "blackbox-1",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12302,
+      "method": "blackbox",
+      "candidate": "blackbox-2",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12302,
+      "method": "blackbox",
+      "candidate": "blackbox-3",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12302,
+      "method": "blackbox",
+      "candidate": "blackbox-4",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12302,
+      "method": "blackbox",
+      "candidate": "blackbox-5",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12302,
+      "method": "blackbox",
+      "candidate": "blackbox-6",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12302,
+      "method": "blackbox",
+      "candidate": "blackbox-7",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12303,
+      "method": "operator",
+      "candidate": "operator-23",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12303,
+      "method": "operator",
+      "candidate": "operator-29",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12303,
+      "method": "kmeans",
+      "candidate": "kmeans-2059",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 1610
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 1610
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12303,
+      "method": "kmeans",
+      "candidate": "kmeans-204",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 172,
+        "transitions_checked": 516,
+        "one_to_one": false
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 172,
+        "transitions_checked": 516,
+        "one_to_one": false
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12303,
+      "method": "kmeans",
+      "candidate": "kmeans-60",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12303,
+      "method": "kmeans",
+      "candidate": "kmeans-16",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 4,
+        "token": 1
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 4,
+        "token": 1
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12303,
+      "method": "leader",
+      "candidate": "leader-2059",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2059
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2059
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12303,
+      "method": "leader",
+      "candidate": "leader-204",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 169,
+        "transitions_checked": 507,
+        "one_to_one": false
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 169,
+        "transitions_checked": 507,
+        "one_to_one": false
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12303,
+      "method": "leader",
+      "candidate": "leader-60",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12303,
+      "method": "leader",
+      "candidate": "leader-16",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 8,
+        "token": 2
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 8,
+        "token": 2
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12303,
+      "method": "blackbox",
+      "candidate": "blackbox-0",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12303,
+      "method": "blackbox",
+      "candidate": "blackbox-1",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12303,
+      "method": "blackbox",
+      "candidate": "blackbox-2",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12303,
+      "method": "blackbox",
+      "candidate": "blackbox-3",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12303,
+      "method": "blackbox",
+      "candidate": "blackbox-4",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12303,
+      "method": "blackbox",
+      "candidate": "blackbox-5",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12303,
+      "method": "blackbox",
+      "candidate": "blackbox-6",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a5",
+      "seed": 12303,
+      "method": "blackbox",
+      "candidate": "blackbox-7",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 60,
+        "transitions_checked": 180,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12301,
+      "method": "operator",
+      "candidate": "operator-22",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12301,
+      "method": "operator",
+      "candidate": "operator-29",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 0,
+        "token": 1
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 0,
+        "token": 1
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12301,
+      "method": "kmeans",
+      "candidate": "kmeans-2497",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 245,
+        "token": 1
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 245,
+        "token": 1
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12301,
+      "method": "kmeans",
+      "candidate": "kmeans-370",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 364,
+        "transitions_checked": 1456,
+        "one_to_one": false
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 364,
+        "transitions_checked": 1456,
+        "one_to_one": false
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12301,
+      "method": "kmeans",
+      "candidate": "kmeans-360",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12301,
+      "method": "kmeans",
+      "candidate": "kmeans-37",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 32,
+        "token": 1
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 32,
+        "token": 1
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12301,
+      "method": "leader",
+      "candidate": "leader-2497",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 370,
+        "token": 2
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 370,
+        "token": 2
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12301,
+      "method": "leader",
+      "candidate": "leader-370",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 362,
+        "transitions_checked": 1448,
+        "one_to_one": false
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 362,
+        "transitions_checked": 1448,
+        "one_to_one": false
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12301,
+      "method": "leader",
+      "candidate": "leader-360",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12301,
+      "method": "leader",
+      "candidate": "leader-37",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 0,
+        "token": 3
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 0,
+        "token": 3
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12301,
+      "method": "blackbox",
+      "candidate": "blackbox-0",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12301,
+      "method": "blackbox",
+      "candidate": "blackbox-1",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12301,
+      "method": "blackbox",
+      "candidate": "blackbox-2",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12301,
+      "method": "blackbox",
+      "candidate": "blackbox-3",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12301,
+      "method": "blackbox",
+      "candidate": "blackbox-4",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12301,
+      "method": "blackbox",
+      "candidate": "blackbox-5",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12301,
+      "method": "blackbox",
+      "candidate": "blackbox-6",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12301,
+      "method": "blackbox",
+      "candidate": "blackbox-7",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12302,
+      "method": "operator",
+      "candidate": "operator-22",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12302,
+      "method": "operator",
+      "candidate": "operator-29",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 0,
+        "token": 1
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 0,
+        "token": 1
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12302,
+      "method": "kmeans",
+      "candidate": "kmeans-1927",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 1762
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 1762
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12302,
+      "method": "kmeans",
+      "candidate": "kmeans-362",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12302,
+      "method": "kmeans",
+      "candidate": "kmeans-360",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12302,
+      "method": "kmeans",
+      "candidate": "kmeans-38",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 2,
+        "token": 1
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 2,
+        "token": 1
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12302,
+      "method": "leader",
+      "candidate": "leader-1927",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 1927
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 1927
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12302,
+      "method": "leader",
+      "candidate": "leader-362",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 362,
+        "transitions_checked": 1448,
+        "one_to_one": false
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 362,
+        "transitions_checked": 1448,
+        "one_to_one": false
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12302,
+      "method": "leader",
+      "candidate": "leader-360",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12302,
+      "method": "leader",
+      "candidate": "leader-38",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12302,
+      "method": "blackbox",
+      "candidate": "blackbox-0",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12302,
+      "method": "blackbox",
+      "candidate": "blackbox-1",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12302,
+      "method": "blackbox",
+      "candidate": "blackbox-2",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12302,
+      "method": "blackbox",
+      "candidate": "blackbox-3",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12302,
+      "method": "blackbox",
+      "candidate": "blackbox-4",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12302,
+      "method": "blackbox",
+      "candidate": "blackbox-5",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12302,
+      "method": "blackbox",
+      "candidate": "blackbox-6",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12302,
+      "method": "blackbox",
+      "candidate": "blackbox-7",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12303,
+      "method": "operator",
+      "candidate": "operator-21",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12303,
+      "method": "operator",
+      "candidate": "operator-29",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 0,
+        "token": 1
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 0,
+        "token": 1
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12303,
+      "method": "kmeans",
+      "candidate": "kmeans-797",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 677
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 677
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12303,
+      "method": "kmeans",
+      "candidate": "kmeans-360",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12303,
+      "method": "kmeans",
+      "candidate": "kmeans-42",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 11
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 11
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12303,
+      "method": "leader",
+      "candidate": "leader-797",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 598
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 598
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12303,
+      "method": "leader",
+      "candidate": "leader-360",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12303,
+      "method": "leader",
+      "candidate": "leader-42",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12303,
+      "method": "blackbox",
+      "candidate": "blackbox-0",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12303,
+      "method": "blackbox",
+      "candidate": "blackbox-1",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12303,
+      "method": "blackbox",
+      "candidate": "blackbox-2",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12303,
+      "method": "blackbox",
+      "candidate": "blackbox-3",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12303,
+      "method": "blackbox",
+      "candidate": "blackbox-4",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12303,
+      "method": "blackbox",
+      "candidate": "blackbox-5",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12303,
+      "method": "blackbox",
+      "candidate": "blackbox-6",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a6",
+      "seed": 12303,
+      "method": "blackbox",
+      "candidate": "blackbox-7",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 360,
+        "transitions_checked": 1440,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12301,
+      "method": "operator",
+      "candidate": "operator-22",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12301,
+      "method": "operator",
+      "candidate": "operator-28",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12301,
+      "method": "kmeans",
+      "candidate": "kmeans-2536",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 1366
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 1366
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12301,
+      "method": "kmeans",
+      "candidate": "kmeans-2520",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 1848,
+        "token": 4
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 1848,
+        "token": 4
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12301,
+      "method": "kmeans",
+      "candidate": "kmeans-744",
+      "selected": true,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 374,
+        "token": 3
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 374,
+        "token": 3
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12301,
+      "method": "kmeans",
+      "candidate": "kmeans-62",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 1
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 1
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12301,
+      "method": "leader",
+      "candidate": "leader-2536",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2536
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2536
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12301,
+      "method": "leader",
+      "candidate": "leader-2520",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2520
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2520
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12301,
+      "method": "leader",
+      "candidate": "leader-744",
+      "selected": true,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 127,
+        "token": 3
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 127,
+        "token": 3
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12301,
+      "method": "leader",
+      "candidate": "leader-62",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12301,
+      "method": "blackbox",
+      "candidate": "blackbox-0",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2635
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2635
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12301,
+      "method": "blackbox",
+      "candidate": "blackbox-1",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2511
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2511
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12301,
+      "method": "blackbox",
+      "candidate": "blackbox-2",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 2521,
+        "transitions_checked": 12605,
+        "one_to_one": false
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 2521,
+        "transitions_checked": 12605,
+        "one_to_one": false
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12301,
+      "method": "blackbox",
+      "candidate": "blackbox-3",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12301,
+      "method": "blackbox",
+      "candidate": "blackbox-4",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12301,
+      "method": "blackbox",
+      "candidate": "blackbox-5",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12301,
+      "method": "blackbox",
+      "candidate": "blackbox-6",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12301,
+      "method": "blackbox",
+      "candidate": "blackbox-7",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12302,
+      "method": "operator",
+      "candidate": "operator-23",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12302,
+      "method": "operator",
+      "candidate": "operator-28",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12302,
+      "method": "kmeans",
+      "candidate": "kmeans-3344",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 1855,
+        "token": 2
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 1855,
+        "token": 2
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12302,
+      "method": "kmeans",
+      "candidate": "kmeans-2520",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 666
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 666
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12302,
+      "method": "kmeans",
+      "candidate": "kmeans-760",
+      "selected": true,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 558,
+        "token": 1
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 558,
+        "token": 1
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12302,
+      "method": "kmeans",
+      "candidate": "kmeans-64",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 48
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 48
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12302,
+      "method": "leader",
+      "candidate": "leader-3344",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 1128,
+        "token": 1
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 1128,
+        "token": 1
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12302,
+      "method": "leader",
+      "candidate": "leader-2520",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2520
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2520
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12302,
+      "method": "leader",
+      "candidate": "leader-760",
+      "selected": true,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 128,
+        "token": 3
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 128,
+        "token": 3
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12302,
+      "method": "leader",
+      "candidate": "leader-64",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12302,
+      "method": "blackbox",
+      "candidate": "blackbox-0",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2810
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2810
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12302,
+      "method": "blackbox",
+      "candidate": "blackbox-1",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 1186
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 1186
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12302,
+      "method": "blackbox",
+      "candidate": "blackbox-2",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2639
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2639
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12302,
+      "method": "blackbox",
+      "candidate": "blackbox-3",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12302,
+      "method": "blackbox",
+      "candidate": "blackbox-4",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12302,
+      "method": "blackbox",
+      "candidate": "blackbox-5",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12302,
+      "method": "blackbox",
+      "candidate": "blackbox-6",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12302,
+      "method": "blackbox",
+      "candidate": "blackbox-7",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12303,
+      "method": "operator",
+      "candidate": "operator-23",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 669
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12303,
+      "method": "operator",
+      "candidate": "operator-28",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12303,
+      "method": "kmeans",
+      "candidate": "kmeans-2894",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 2388,
+        "token": 0
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2419
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12303,
+      "method": "kmeans",
+      "candidate": "kmeans-2520",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 1148
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2334
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12303,
+      "method": "kmeans",
+      "candidate": "kmeans-610",
+      "selected": true,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 279,
+        "token": 4
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 279,
+        "token": 4
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12303,
+      "method": "kmeans",
+      "candidate": "kmeans-61",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 15
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 15
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12303,
+      "method": "leader",
+      "candidate": "leader-2894",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 2035,
+        "token": 3
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2037
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12303,
+      "method": "leader",
+      "candidate": "leader-2520",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2520
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2012
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12303,
+      "method": "leader",
+      "candidate": "leader-610",
+      "selected": true,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 0,
+        "token": 4
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 0,
+        "token": 4
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12303,
+      "method": "leader",
+      "candidate": "leader-61",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12303,
+      "method": "blackbox",
+      "candidate": "blackbox-0",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 3586
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2729
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12303,
+      "method": "blackbox",
+      "candidate": "blackbox-1",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2487
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 1342
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12303,
+      "method": "blackbox",
+      "candidate": "blackbox-2",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 2521,
+        "transitions_checked": 12605,
+        "one_to_one": false
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 1325
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12303,
+      "method": "blackbox",
+      "candidate": "blackbox-3",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 1326
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12303,
+      "method": "blackbox",
+      "candidate": "blackbox-4",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 1325
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12303,
+      "method": "blackbox",
+      "candidate": "blackbox-5",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 1324
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12303,
+      "method": "blackbox",
+      "candidate": "blackbox-6",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 1324
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12303,
+      "method": "blackbox",
+      "candidate": "blackbox-7",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 1324
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12301,
+      "method": "completion",
+      "candidate": "completion-2536",
+      "selected": false,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 2526,
+        "transitions_checked": 12630,
+        "one_to_one": false
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 2526,
+        "transitions_checked": 12630,
+        "one_to_one": false
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12301,
+      "method": "completion",
+      "candidate": "completion-2520",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12301,
+      "method": "completion",
+      "candidate": "completion-744",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 127,
+        "token": 3
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 127,
+        "token": 3
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12301,
+      "method": "completion",
+      "candidate": "completion-62",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12302,
+      "method": "completion",
+      "candidate": "completion-3344",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 57
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 57
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12302,
+      "method": "completion",
+      "candidate": "completion-2520",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12302,
+      "method": "completion",
+      "candidate": "completion-760",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 128,
+        "token": 3
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 128,
+        "token": 3
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12302,
+      "method": "completion",
+      "candidate": "completion-64",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12303,
+      "method": "completion",
+      "candidate": "completion-2894",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 57
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2037
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12303,
+      "method": "completion",
+      "candidate": "completion-2520",
+      "selected": true,
+      "task_readout": {
+        "proved": true,
+        "reachable_states": 2520,
+        "transitions_checked": 12600,
+        "one_to_one": true
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 2012
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12303,
+      "method": "completion",
+      "candidate": "completion-610",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 0,
+        "token": 4
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "transition conflict",
+        "state": 0,
+        "token": 4
+      }
+    },
+    {
+      "group": "a7",
+      "seed": 12303,
+      "method": "completion",
+      "candidate": "completion-61",
+      "selected": false,
+      "task_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      },
+      "teacher_readout": {
+        "proved": false,
+        "reason": "readout mismatch",
+        "state": 0
+      }
+    }
+  ]
+}

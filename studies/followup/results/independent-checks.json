@@ -1,0 +1,507 @@
+{
+  "relations": {
+    "direct_token_replays": 665,
+    "quadratic_remainder_checks": 266,
+    "maximum_loop_power_gap": 1.7041923427996153e-13,
+    "details": [
+      {
+        "file": "relations-a5-12311.json",
+        "direct_token_replays": 5
+      },
+      {
+        "file": "relations-a5-12312.json",
+        "direct_token_replays": 5
+      },
+      {
+        "file": "relations-a5-12313.json",
+        "direct_token_replays": 5
+      },
+      {
+        "file": "relations-s5-12311.json",
+        "direct_token_replays": 128
+      },
+      {
+        "file": "relations-s5-12312.json",
+        "direct_token_replays": 128
+      },
+      {
+        "file": "relations-s5-12313.json",
+        "direct_token_replays": 128
+      },
+      {
+        "file": "curvature-a5-12314.json",
+        "direct_token_replays": 5
+      },
+      {
+        "file": "curvature-a5-12315.json",
+        "direct_token_replays": 5
+      },
+      {
+        "file": "curvature-s5-12314.json",
+        "direct_token_replays": 128
+      },
+      {
+        "file": "curvature-s5-12315.json",
+        "direct_token_replays": 128
+      }
+    ]
+  },
+  "active": {
+    "cases": 15,
+    "unique_checkpoints": 9,
+    "hypotheses": 14,
+    "details": [
+      {
+        "group": "a5",
+        "seed": 12301,
+        "id": "aalpy-1",
+        "states": 60,
+        "task_readout": {
+          "proved": true,
+          "reachable_states": 60,
+          "transitions_checked": 180,
+          "one_to_one": true
+        },
+        "prediction_readout": {
+          "proved": true,
+          "reachable_states": 60,
+          "transitions_checked": 180,
+          "one_to_one": true
+        },
+        "native_output": {
+          "proved": true,
+          "reachable_states": 61,
+          "transitions_checked": 183,
+          "one_to_one": false
+        },
+        "posthoc_task_map_diagnostic": {
+          "consistent_task_map": true,
+          "reachable_states": 60,
+          "task_states": 60,
+          "task_readout_unnamed": 0,
+          "task_readout_wrong": 0,
+          "prediction_readout_wrong_or_missing": 0,
+          "native_edges_wrong": 0
+        }
+      },
+      {
+        "group": "a5",
+        "seed": 12302,
+        "id": "aalpy-1",
+        "states": 60,
+        "task_readout": {
+          "proved": true,
+          "reachable_states": 60,
+          "transitions_checked": 180,
+          "one_to_one": true
+        },
+        "prediction_readout": {
+          "proved": true,
+          "reachable_states": 60,
+          "transitions_checked": 180,
+          "one_to_one": true
+        },
+        "native_output": {
+          "proved": true,
+          "reachable_states": 61,
+          "transitions_checked": 183,
+          "one_to_one": false
+        },
+        "posthoc_task_map_diagnostic": {
+          "consistent_task_map": true,
+          "reachable_states": 60,
+          "task_states": 60,
+          "task_readout_unnamed": 0,
+          "task_readout_wrong": 0,
+          "prediction_readout_wrong_or_missing": 0,
+          "native_edges_wrong": 0
+        }
+      },
+      {
+        "group": "a5",
+        "seed": 12303,
+        "id": "aalpy-1",
+        "states": 60,
+        "task_readout": {
+          "proved": true,
+          "reachable_states": 60,
+          "transitions_checked": 180,
+          "one_to_one": true
+        },
+        "prediction_readout": {
+          "proved": true,
+          "reachable_states": 60,
+          "transitions_checked": 180,
+          "one_to_one": true
+        },
+        "native_output": {
+          "proved": true,
+          "reachable_states": 61,
+          "transitions_checked": 183,
+          "one_to_one": false
+        },
+        "posthoc_task_map_diagnostic": {
+          "consistent_task_map": true,
+          "reachable_states": 60,
+          "task_states": 60,
+          "task_readout_unnamed": 0,
+          "task_readout_wrong": 0,
+          "prediction_readout_wrong_or_missing": 0,
+          "native_edges_wrong": 0
+        }
+      },
+      {
+        "group": "a6",
+        "seed": 12301,
+        "id": "aalpy-1",
+        "states": 360,
+        "task_readout": {
+          "proved": true,
+          "reachable_states": 360,
+          "transitions_checked": 1440,
+          "one_to_one": true
+        },
+        "prediction_readout": {
+          "proved": true,
+          "reachable_states": 360,
+          "transitions_checked": 1440,
+          "one_to_one": true
+        },
+        "native_output": {
+          "proved": true,
+          "reachable_states": 361,
+          "transitions_checked": 1444,
+          "one_to_one": false
+        },
+        "posthoc_task_map_diagnostic": {
+          "consistent_task_map": true,
+          "reachable_states": 360,
+          "task_states": 360,
+          "task_readout_unnamed": 0,
+          "task_readout_wrong": 0,
+          "prediction_readout_wrong_or_missing": 0,
+          "native_edges_wrong": 0
+        }
+      },
+      {
+        "group": "a6",
+        "seed": 12302,
+        "id": "aalpy-1",
+        "states": 360,
+        "task_readout": {
+          "proved": true,
+          "reachable_states": 360,
+          "transitions_checked": 1440,
+          "one_to_one": true
+        },
+        "prediction_readout": {
+          "proved": true,
+          "reachable_states": 360,
+          "transitions_checked": 1440,
+          "one_to_one": true
+        },
+        "native_output": {
+          "proved": true,
+          "reachable_states": 361,
+          "transitions_checked": 1444,
+          "one_to_one": false
+        },
+        "posthoc_task_map_diagnostic": {
+          "consistent_task_map": true,
+          "reachable_states": 360,
+          "task_states": 360,
+          "task_readout_unnamed": 0,
+          "task_readout_wrong": 0,
+          "prediction_readout_wrong_or_missing": 0,
+          "native_edges_wrong": 0
+        }
+      },
+      {
+        "group": "a6",
+        "seed": 12303,
+        "id": "aalpy-1",
+        "states": 360,
+        "task_readout": {
+          "proved": true,
+          "reachable_states": 360,
+          "transitions_checked": 1440,
+          "one_to_one": true
+        },
+        "prediction_readout": {
+          "proved": true,
+          "reachable_states": 360,
+          "transitions_checked": 1440,
+          "one_to_one": true
+        },
+        "native_output": {
+          "proved": true,
+          "reachable_states": 361,
+          "transitions_checked": 1444,
+          "one_to_one": false
+        },
+        "posthoc_task_map_diagnostic": {
+          "consistent_task_map": true,
+          "reachable_states": 360,
+          "task_states": 360,
+          "task_readout_unnamed": 0,
+          "task_readout_wrong": 0,
+          "prediction_readout_wrong_or_missing": 0,
+          "native_edges_wrong": 0
+        }
+      },
+      {
+        "group": "a6",
+        "seed": 12301,
+        "id": "aalpy-1",
+        "states": 360,
+        "task_readout": {
+          "proved": true,
+          "reachable_states": 360,
+          "transitions_checked": 1440,
+          "one_to_one": true
+        },
+        "prediction_readout": {
+          "proved": true,
+          "reachable_states": 360,
+          "transitions_checked": 1440,
+          "one_to_one": true
+        },
+        "native_output": {
+          "proved": true,
+          "reachable_states": 361,
+          "transitions_checked": 1444,
+          "one_to_one": false
+        },
+        "posthoc_task_map_diagnostic": {
+          "consistent_task_map": true,
+          "reachable_states": 360,
+          "task_states": 360,
+          "task_readout_unnamed": 0,
+          "task_readout_wrong": 0,
+          "prediction_readout_wrong_or_missing": 0,
+          "native_edges_wrong": 0
+        }
+      },
+      {
+        "group": "a6",
+        "seed": 12302,
+        "id": "aalpy-1",
+        "states": 360,
+        "task_readout": {
+          "proved": true,
+          "reachable_states": 360,
+          "transitions_checked": 1440,
+          "one_to_one": true
+        },
+        "prediction_readout": {
+          "proved": true,
+          "reachable_states": 360,
+          "transitions_checked": 1440,
+          "one_to_one": true
+        },
+        "native_output": {
+          "proved": true,
+          "reachable_states": 361,
+          "transitions_checked": 1444,
+          "one_to_one": false
+        },
+        "posthoc_task_map_diagnostic": {
+          "consistent_task_map": true,
+          "reachable_states": 360,
+          "task_states": 360,
+          "task_readout_unnamed": 0,
+          "task_readout_wrong": 0,
+          "prediction_readout_wrong_or_missing": 0,
+          "native_edges_wrong": 0
+        }
+      },
+      {
+        "group": "a6",
+        "seed": 12303,
+        "id": "aalpy-1",
+        "states": 360,
+        "task_readout": {
+          "proved": true,
+          "reachable_states": 360,
+          "transitions_checked": 1440,
+          "one_to_one": true
+        },
+        "prediction_readout": {
+          "proved": true,
+          "reachable_states": 360,
+          "transitions_checked": 1440,
+          "one_to_one": true
+        },
+        "native_output": {
+          "proved": true,
+          "reachable_states": 361,
+          "transitions_checked": 1444,
+          "one_to_one": false
+        },
+        "posthoc_task_map_diagnostic": {
+          "consistent_task_map": true,
+          "reachable_states": 360,
+          "task_states": 360,
+          "task_readout_unnamed": 0,
+          "task_readout_wrong": 0,
+          "prediction_readout_wrong_or_missing": 0,
+          "native_edges_wrong": 0
+        }
+      },
+      {
+        "group": "a7",
+        "seed": 12301,
+        "id": "aalpy-1",
+        "states": 2550,
+        "task_readout": {
+          "proved": true,
+          "reachable_states": 2550,
+          "transitions_checked": 12750,
+          "one_to_one": false
+        },
+        "prediction_readout": {
+          "proved": true,
+          "reachable_states": 2550,
+          "transitions_checked": 12750,
+          "one_to_one": false
+        },
+        "native_output": {
+          "proved": false,
+          "reason": "readout mismatch",
+          "state": 140
+        },
+        "posthoc_task_map_diagnostic": {
+          "consistent_task_map": true,
+          "reachable_states": 2550,
+          "task_states": 2520,
+          "task_readout_unnamed": 0,
+          "task_readout_wrong": 0,
+          "prediction_readout_wrong_or_missing": 0,
+          "native_edges_wrong": 32
+        }
+      },
+      {
+        "group": "a7",
+        "seed": 12301,
+        "id": "aalpy-2",
+        "states": 2555,
+        "task_readout": {
+          "proved": true,
+          "reachable_states": 2555,
+          "transitions_checked": 12775,
+          "one_to_one": false
+        },
+        "prediction_readout": {
+          "proved": true,
+          "reachable_states": 2555,
+          "transitions_checked": 12775,
+          "one_to_one": false
+        },
+        "native_output": {
+          "proved": false,
+          "reason": "readout mismatch",
+          "state": 140
+        },
+        "posthoc_task_map_diagnostic": {
+          "consistent_task_map": true,
+          "reachable_states": 2555,
+          "task_states": 2520,
+          "task_readout_unnamed": 0,
+          "task_readout_wrong": 0,
+          "prediction_readout_wrong_or_missing": 0,
+          "native_edges_wrong": 33
+        }
+      },
+      {
+        "group": "a7",
+        "seed": 12302,
+        "id": "aalpy-1",
+        "states": 2570,
+        "task_readout": {
+          "proved": false,
+          "reason": "readout mismatch",
+          "state": 2558
+        },
+        "prediction_readout": {
+          "proved": false,
+          "reason": "readout mismatch",
+          "state": 1231
+        },
+        "native_output": {
+          "proved": false,
+          "reason": "readout mismatch",
+          "state": 271
+        },
+        "posthoc_task_map_diagnostic": {
+          "consistent_task_map": true,
+          "reachable_states": 2570,
+          "task_states": 2520,
+          "task_readout_unnamed": 1,
+          "task_readout_wrong": 0,
+          "prediction_readout_wrong_or_missing": 3,
+          "native_edges_wrong": 50
+        }
+      },
+      {
+        "group": "a7",
+        "seed": 12302,
+        "id": "aalpy-2",
+        "states": 2606,
+        "task_readout": {
+          "proved": false,
+          "reason": "readout mismatch",
+          "state": 2602
+        },
+        "prediction_readout": {
+          "proved": false,
+          "reason": "readout mismatch",
+          "state": 1231
+        },
+        "native_output": {
+          "proved": false,
+          "reason": "readout mismatch",
+          "state": 271
+        },
+        "posthoc_task_map_diagnostic": {
+          "consistent_task_map": true,
+          "reachable_states": 2606,
+          "task_states": 2520,
+          "task_readout_unnamed": 2,
+          "task_readout_wrong": 0,
+          "prediction_readout_wrong_or_missing": 3,
+          "native_edges_wrong": 61
+        }
+      },
+      {
+        "group": "a7",
+        "seed": 12303,
+        "id": "aalpy-1",
+        "states": 2811,
+        "task_readout": {
+          "proved": false,
+          "reason": "readout mismatch",
+          "state": 1129
+        },
+        "prediction_readout": {
+          "proved": false,
+          "reason": "readout mismatch",
+          "state": 691
+        },
+        "native_output": {
+          "proved": false,
+          "reason": "readout mismatch",
+          "state": 142
+        },
+        "posthoc_task_map_diagnostic": {
+          "consistent_task_map": true,
+          "reachable_states": 2811,
+          "task_states": 2520,
+          "task_readout_unnamed": 97,
+          "task_readout_wrong": 0,
+          "prediction_readout_wrong_or_missing": 107,
+          "native_edges_wrong": 412
+        }
+      }
+    ]
+  }
+}

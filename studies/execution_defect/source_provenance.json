@@ -1,0 +1,44 @@
+{
+  "evaluate_generality.py": {
+    "executed_source_sha256": "ba922929de1ade0546d19279af18e763f44d39a35c02ba28431a4ffde067cfe9",
+    "packaged_source_sha256": "5c2b9baf7973ebba67c70815d9c4d9e1ddd6ac59bf848812ad7a09dbe11f937f"
+  },
+  "generality.py": {
+    "executed_source_sha256": "cc014fbdd718f8f1b70274070b8b821feda1a82b67335781123eea43702aa791",
+    "packaged_source_sha256": "79802cefefc8e6db03ffa2f49c076126e808638045e9b99f66b0672f7b123b3c"
+  },
+  "CONTROL_PROTOCOL.md": {
+    "executed_source_sha256": "b101213946adabfd5bbe9dc8fcf26801d492e8224358a5130bdc74aef81f4a97",
+    "packaged_source_sha256": "b101213946adabfd5bbe9dc8fcf26801d492e8224358a5130bdc74aef81f4a97"
+  },
+  "test_mechanism.py": {
+    "executed_source_sha256": "804ca27ff8cccb02195197263a0885e944a90dd1b4ea74a7455c59e185294e6f",
+    "packaged_source_sha256": "804ca27ff8cccb02195197263a0885e944a90dd1b4ea74a7455c59e185294e6f"
+  },
+  "PROTOCOL.md": {
+    "executed_source_sha256": "a3b4593cb82430b96d01e28fefabb4669a90f9a13b2357cc0a54eb2215ce5e08",
+    "packaged_source_sha256": "a88dfe2c4ec1725868e5b9c4d0d8b8d2c0c1343b0ed600c37603865e854cac11"
+  },
+  "mechanism.py": {
+    "executed_source_sha256": "90cde3ef33c9e30e1720d8abaf04bc81379b4406063a653ecf8fb2fe3a4d30dc",
+    "packaged_source_sha256": "525e329b9a783a88df9bcfa6f5cc606a677e3cd7397f68041e4c4dd793fa6fd0"
+  },
+  "GENERALITY_PROTOCOL.md": {
+    "executed_source_sha256": "8be492e61bd88201ef24f1fc01972f278035344040e6a54da87b2ef855c2ec94",
+    "packaged_source_sha256": "8be492e61bd88201ef24f1fc01972f278035344040e6a54da87b2ef855c2ec94"
+  },
+  "intervene.py": {
+    "executed_source_sha256": "0a5d93ad9dc9e0702d19876b985d96b370ee8de6960522193dcc1753b14e6f26",
+    "packaged_source_sha256": "9836586d639ced90be46f1c91bc7031c293239e12b21fcacc2c7369177d09914"
+  },
+  "notes": {
+    "packaging_changes": "Relative repository root, output directory arguments, and report/calibration utilities. Numerical training and evaluation loops unchanged.",
+    "training_recorded_source_hashes": {
+      "canonical-train": "0e5427ae9b9f7f3a46a1457b1071532f66423aeba313c781e2a6855c3a1072d4",
+      "generators-train": "cc014fbdd718f8f1b70274070b8b821feda1a82b67335781123eea43702aa791",
+      "labels-train": "cc014fbdd718f8f1b70274070b8b821feda1a82b67335781123eea43702aa791",
+      "randomized-train": "0e5427ae9b9f7f3a46a1457b1071532f66423aeba313c781e2a6855c3a1072d4"
+    },
+    "original_pair": "Canonical and randomized runs used the pre-amendment training runner. Later arms added the factorial controls without changing the original training loop or budget."
+  }
+}

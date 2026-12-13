@@ -1,0 +1,47 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+  L128      perm last-64 1.0000 (acc 1.0000)   plain last-64 1.0000 (acc 1.0000)
+  L8192     perm last-64 0.0054 (acc 0.0716)   plain last-64 0.0059 (acc 0.0718)
+  L131072   perm last-64 0.0078 (acc 0.0208)   plain last-64 0.0078 (acc 0.0209)
+[W919 04:09:25.394742121 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 4294967296 bytes (free: 0, total: 8585216000).
+[W919 04:09:28.398534152 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 4294967296 bytes (free: 0, total: 8585216000).
+[W919 04:09:54.797262069 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 4294967296 bytes (free: 0, total: 8585216000).
+Traceback (most recent call last):
+  File "<repository>/tools/permframe_eval.py", line 132, in <module>
+    main()
+  File "<repository>/tools/permframe_eval.py", line 121, in main
+    hit += (predict(model, pr.inputs[i:i + 1].to(dev)).cpu() == pr.labels[i:i + 1]).long().sum(0)
+  File "<repository>/tools/regenerative_eval.py", line 177, in predict
+    hidden = model(x, return_embeddings=True)
+  File "<repository>/.venv-fla/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "<repository>/.venv-fla/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "<repository>/zoology/model.py", line 330, in forward
+    hidden_states = self.backbone(input_ids, position_ids=position_ids)
+  File "<repository>/.venv-fla/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "<repository>/.venv-fla/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "<repository>/zoology/model.py", line 267, in forward
+    hidden_states = self.layers_forward(hidden_states)
+  File "<repository>/zoology/model.py", line 256, in layers_forward
+    hidden_states, residual = layer(hidden_states, residual)
+  File "<repository>/.venv-fla/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "<repository>/.venv-fla/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "<repository>/zoology/model.py", line 215, in forward
+    hidden_states = self.state_mixer(hidden_states)
+  File "<repository>/.venv-fla/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "<repository>/.venv-fla/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "<repository>/zoology/mixers/mlp.py", line 22, in forward
+    y = self.fc1(x)
+  File "<repository>/.venv-fla/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "<repository>/.venv-fla/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "<repository>/.venv-fla/lib/python3.10/site-packages/torch/nn/modules/linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 4.00 GiB. GPU 0 has a total capacity of 8.00 GiB of which 0 bytes is free. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. Of the allocated memory 6.10 GiB is allocated by PyTorch, and 5.98 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

@@ -1,0 +1,572 @@
+\section{First errors on structured inputs}
+\label{app:forecast}
+
+\paragraph{From a loop to a whole word.}
+Appendix~\ref{app:endpoints} asks when a repeated relation first gives a wrong transport answer
+at a loop boundary. A word $w$ need not be a relation. If its recovered action has order $p$, then
+$w^p$ is. Write $F$ for the learned product of this return block, $E=F-I$, $P_j$ for its prefix
+product through position $j$ and $x$ for the learned state after any initial context. After $n$
+blocks, the state at phase $j$ is $P_jF^nx$. Its intended prototype $c_g$ depends on $j$ and
+the context. For a competing prototype $c_k$, the squared distance to $c_k$ minus that to $c_g$ is
+\[
+ \lVert c_k\rVert^2-\lVert c_g\rVert^2-2(c_k-c_g)^\top P_jF^nx.
+\]
+The forecast substitutes $x+nEx+\binom{n}{2}E^2x$ for $F^nx$ and finds the first integer $n$
+at which this difference is negative, over all phases and competitors. The check includes the
+initial context. A
+first order control drops the last term in the state approximation.
+
+For $n\geq 3$ the finite expansion in Appendix~\ref{app:endpoints} bounds the error in the displayed
+margin by
+\[
+ 2\lVert c_k-c_g\rVert\,\lVert P_j\rVert\,\lVert E^3x\rVert
+ \sum_{r=0}^{n-3}\binom{n-1-r}{2}\lVert F\rVert^r .
+\]
+The bounds use the Euclidean vector norm and induced matrix norm. Evaluating the bounds numerically gave a
+finite upper limit on the time to the first transport error in 289/320 periodic cases. Direct
+simulation showed no violations. In 272/320 cases the \emph{network} was already wrong within
+the prefix judged safe for the \emph{transport}. Its output boundary is different.
+
+\paragraph{Inputs and scoring.}
+All predictions were fixed before the first network query. The tests use seeds 12311--12315 on both $A_5$
+and $S_5$, all previously studied. For each group the test uses eight first return words of lengths 13--16
+and eight primitive words of lengths 3--6 with nonidentity action. Each word repeats from the start and
+also after a 31 token context. Eight uniform and eight biased random streams complete the 48 inputs.
+For the latter, token $a$ has probability proportional to $a+1$. Inputs are shared across seeds.
+Each 16,384 token query runs separately.
+The direct control simulates the transport in float64. The norm control flags the first deviation
+larger than half the distance from the correct prototype to its nearest competitor. The rotated
+control applies a fixed orthogonal transformation to the deviation before decoding. If an error is
+observed at $t$, a forecast $\hat t$ counts as close when $1/2\leq\hat t/t\leq 2$. A missing forecast
+counts as a miss.
+
+\begin{table}[ht]
+\centering
+\caption{Forecasts within a factor of two of the first wrong neural output. Each periodic row has
+80 cases. For random inputs the denominators count streams with an observed error. The polynomial
+uses a return block and does not apply to those inputs.}\label{tab:predictmore}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Input & Quadratic & Direct transport & Deviation norm\\
+\midrule
+Return word & 80/80 & 79/80 & 69/80\\
+Return word after context & 80/80 & 79/80 & 76/80\\
+Changing state & 79/80 & 78/80 & 74/80\\
+Changing state after context & 79/80 & 78/80 & 74/80\\
+\midrule
+Uniform & --- & 40/78 & 61/78\\
+Biased & --- & 40/75 & 58/75\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+One $A_5$ word appeared in an earlier study. Excluding its five cases gives 313/315 for the
+quadratic rule. On the full periodic set, first order gives 293/320 and a control that rotates
+the deviation gives 306/320. The norm control has a smaller median error factor than the quadratic
+rule (1.132 versus 1.187). A constant chosen after seeing each model's outcomes covers 262/320.
+Twenty five first errors were sensitive to query length or padding when rerun as prefixes.
+The scores refer to the full queries.
+
+\subsection{Changing direction at fixed local error}
+
+Let $A$ be the skew logarithmic defect of one token relative to its exact action $R$. Define
+$Q_\pm=R\exp(\pm A)$. Orthogonality gives
+\[
+ (Q_\pm-R)^\top(Q_\pm-R)=2I-\exp(A)-\exp(-A).
+\]
+The sign therefore leaves the length of the local error unchanged for every vector. The resulting
+products can still carry earlier errors in different directions.
+
+For seeds 12314 and 12315 of both groups, a hash selected eight inputs per model, two per
+periodic family. The first test multiplies all logarithmic defects by the same scale,
+$-1,0,0.5,1,2$. The initial state, words and downstream weights stay fixed. At the four nonzero scales,
+the quadratic and direct
+forecasts both cover 128/128 cases within a factor of two, and first order covers 121/128. At zero,
+neither the network nor the transport makes an error in 32 cases. A control that uses the \emph{observed}
+first neural error at scale one and scales it inversely with defect size also covers all 64 cases
+at half and double scale.
+
+Reversing the sign changes the first error time by factors from 0.71 to 3.29. The quadratic and
+direct forecasts both get the direction right in 28/32 comparisons, first order in 24/32 and
+the norm control in 13/32. Predicting no change already falls within a factor of two in 31/32,
+which is why direction matters here. These comparisons use the exported scale one control. It
+differs from native execution at 1,765 of 524,288 positions, moving five first errors by up to 16
+tokens.
+
+\paragraph{Different signs for different generators.}
+For each input the test tries every combination of signs on the nonidentity generators
+that occur in it, except the two constant assignments. The identity token stays fixed. The 120 cases all
+retain the correct single
+step prototype transitions. The maximum entrywise discrepancy between residual Gram matrices
+after float32 storage is $6.12\times10^{-8}$.
+
+For each input, the signs that gave the earliest and latest predicted failures were fixed before observing
+the answers. In nine cases the forecast put the later failure at least twice as far out. Eight reached
+that ratio, all on $S_5$. Over all 32 comparisons
+the median observed ratio was 1.225. The quadratic forecast gives 24 correct orderings, one tie and
+seven reversals. All nine cases where direct simulation predicted a ratio of at least two reached that ratio.
+Individual first errors are within a factor of two in 119/120 cases for the quadratic forecast,
+118 for direct simulation, 106 for first order, 103 for the norm control and 116 for the rotated
+control. Two of the 16 distinct mixed profiles also introduce errors on short validation words.
+That makes these sign choices risky as a general repair.
+
+\paragraph{Changing the backbone.}
+The two well fitted GRU presentations in Appendix~\ref{app:generality} share a seed. On their 64
+periodic cases all five predictors fall within a factor of two. A separate retrospective constant
+per checkpoint covers 61. Nineteen errors occur by position 128 despite good short random tests.
+On the 32 random cases the direct, norm and rotated controls cover 21, 26 and 26 respectively.
+The poorly fitted model with changed generators and labels gives 0/32 for the quadratic forecast,
+with neural errors at steps 2--11. It also fits the short transport task poorly. The remaining GRU
+has no recovered frame.
+
+\paragraph{Randomising the sign at every step.}
+A fixed sign can make the same small error recur on each return to a state. This test instead chooses a
+fresh sign independently at each step, with equal probabilities. Randomisation has also been used to
+reduce coherent errors in a different setting \citep{wallman2015}. Averaging $\exp(A)$ and
+$\exp(-A)$ removes the odd powers of $A$. For first and second moments $m,S$ at a fixed input,
+the updates are
+\[
+ m'=(Q_++Q_-)m/2,\qquad
+ S'=(Q_+SQ_+^\top+Q_-SQ_-^\top)/2 .
+\]
+Enumerating all 4,096 sign paths over twelve tokens agrees with these moments to within
+$1.5\times10^{-15}$. At length 512 variance accounts for 94.5--99.3\% of the predicted squared
+error pooled over each checkpoint's 48 inputs.
+
+Each input has four independent random sign streams. The controls use constant positive or negative signs,
+alternating signs and the exact action. These 1,536 executions use the transport readout alone. The
+comparison caps time to first error at 16,384 and divides it by the corresponding time for positive signs.
+In seed order 12314, 12315 on $A_5$, then 12314, 12315 on $S_5$, the median randomised ratios are
+4.36, 7.93, 7.27 and 2.18 on periodic inputs. On random inputs they are 0.53, 0.89, 0.59 and 0.25.
+Alternation also hurts on random inputs (0.15--0.86). The stopping rule required at least
+two fourfold gains on periodic inputs and no ratio below 0.5 on random inputs. The last case failed that
+rule, so the experiment stopped before the neural outputs were tested.
+
+\subsection{How quickly can a search find an error?}
+A separate test uses 64 new first return words of lengths 9--12 per group. Five checkpoints
+share each set. The search tries the words in order of predicted time to failure. Each query
+runs for twice the predicted length rounded up to a whole loop, with lengths restricted to 128--16,384
+tokens per word. The cost includes the entire query even if an earlier token gives a wrong
+answer. Each search has a budget of 262,144 positions after recovery. In the geometric means
+an unsuccessful search costs the full budget.
+
+The quadratic, linear and defect magnitude rules each found errors on all ten models. Their geometric
+mean costs were 284, 287 and 264 positions. The magnitude rule divides the initial margin by
+$\lVert Es_0\rVert$ to estimate the number of repetitions. The quadratic rule beat it on only two
+models. Random ordering of the same loops cost 608 positions. In four trials per model, matched
+length uniform, nonidentity and state prefix suites found errors in 27, 35 and 18 of 40 searches.
+The default AALpy suite found none. With the three sampling schedules extended to use the budget, all
+three succeeded in 40/40, at costs of 8,587, 6,910 and 9,126 positions. The search stopped after the first
+query with an error. These figures cover query costs alone.
+
+Repeating all 640 model and word pairs to the cap gives a separate check. The quadratic forecast
+is within a factor of two in 638 cases at loop boundaries and 636 at any token. First order gives
+616 and 600, magnitude 510 and 574. A batch check changed 15 of 81,920 predicted classes.
+Individual reruns of all 640 words changed two first error positions for each definition without
+changing either quadratic count. Five saved witnesses also show sensitivity to the query boundary.
+The complete failing queries replayed identically.
+
+
+\section{Fitting the recovered graph back into the network}
+\label{app:fit}
+The paths $a$ and $aaaa$ should agree. The same test applies whenever two paths end at the
+same state. Let $T_a(g)$ be the recovered transition from $g$ on token $a$. A breadth first search supplies a
+short word $u_g$ reaching each $g$, with the empty word at the start. For candidate matrices $Q_a$
+write $P_g$ for the product along $u_g$ and $z_g=P_gs_0$. The two fits minimise the mean squared residual
+over edges. Their residuals are
+\[
+ Q_a z_g-z_{T_a(g)}
+ \quad\text{and}\quad
+ Q_a P_g-P_{T_a(g)} .
+\]
+The first fit measures the Euclidean distance between the states reached from a particular start vector.
+The second uses the Frobenius norm to measure how closely the two paths agree over the whole space.
+Learning
+matrices from group relations has precedent in MatrixNet \citep{laird2024matrixnet}.
+Here the graph comes from an already trained network. Fitting uses its operators, initial state and
+graph. The fitting objective and the rule for choosing the optimiser use no task labels, exact reference
+matrices, neural decoder or evaluation words.
+
+\paragraph{How the solver changed.}
+The first solver scaled down an unconstrained least squares step whenever it exceeded the step
+limit. Only 145/192 development streams were entirely correct, below the 90\% threshold for
+continuing. On $A_5$ seed 12315 the proposed step had norm 0.628 against a limit of 0.05.
+In response, I changed the solver to solve the bounded linear problem directly at each of three
+Gauss--Newton steps. On those same streams the count rose
+to 184/192. On three further models it was 137/144.
+
+In this first experiment the seven checkpoints include six gated DeltaProduct models and one GRU.
+Each sees 16 periodic, 16 uniform and 16 biased streams. A control moves the operators towards an exact
+action by interpolation. It matches the root mean squared displacement of the repair on representative
+states. The original network, simple interpolation, interpolation after aligning the action to fix
+the start, installed repair and a continuous exact reference gave respectively 1, 173, 211, 321 and
+322 error free streams out of 336. The alignment control and installation test followed the first
+results. The reference runs in floating point. Later comparisons reuse some inputs and models. Their
+counts are reported separately.
+
+\paragraph{Ordinary optimisation.}
+Let $U_a$ be the polar projection of the learned operator. The fit uses $Q_a=\exp(X_a)U_a$ with $X_a$ skew
+symmetric. The two optimisers were L-BFGS-B (512 iterations, at most 2,048 function evaluations) and Adam
+with 1,000 steps at
+0.001, 0.01 or 0.05. To qualify, a candidate must keep at least 80\% of the initial minimum distance
+between representatives. No representative may move more than one quarter of that initial distance.
+Intermediate iterates may leave this region. The initial operators remain available as a fallback.
+The median log ratio of final to initial state residual on the four development models selected
+L-BFGS-B for both objectives before testing new outputs.
+
+Each correction is projected back to the original rotation plane and factored into two reflections.
+A minimum norm weight update installs the vectors in the original head. The other weights and the
+readout stay fixed. All four arms retain zero short validation errors over 1,441,792 positions in
+total. The ordinary state fit and the bounded solver agree on which entire streams succeed, though
+some token predictions differ.
+
+\begin{table}[ht]
+\centering
+\caption{Complete streams with no wrong neural output in 16,384 tokens. Each checkpoint sees 48
+streams. The two ordinary fits minimise the state and matrix residuals respectively. The four
+development models overlap the first repair experiment.}\label{tab:repair}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Cohort & Original & Bounded solver & State fit & Matrix fit\\
+\midrule
+Development, 4 models & 0/192 & 184/192 & 184/192 & 136/192\\
+Confirmation, 4 models & 10/192 & 180/192 & 180/192 & 180/192\\
+Product, 3 models & 0/144 & 123/144 & 123/144 & 123/144\\
+\midrule
+All 11 models & 10/528 & 487/528 & 487/528 & 439/528\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Development uses $A_5,S_5$ seeds 12314 and 12315. Confirmation uses seeds 12312 and 12313 on both
+groups with fresh words. Transfer uses the three $A_5\times\mathbb Z_7$ reproductions from
+Appendix~\ref{app:boundaries} and their codebook graphs. Each new task uses eight periods from length 3 to
+12 with and without a 31 token context, 16 uniform streams and 16 streams
+with token probabilities drawn from a symmetric Dirichlet distribution with unit parameters.
+Checkpoints for the same task share inputs, so the 528 cases are correlated.
+
+Pooled token accuracy is 39.5405\% originally, 99.6709\% for the bounded solver and 99.6770\% for
+the ordinary state fit. A poor development fit accounts for much of the difference with the matrix
+objective. Other settings reduce its residual. The bounded solver runs faster on the $A_5,S_5$ cases
+and slower on the products. Replaying an isolated failing prefix changes a prediction in one bounded
+and two ordinary state fit cases. All reported results use complete streams.
+
+\paragraph{How long does the state stay close?}
+Let $\epsilon=\max_{g,a}\lVert Q_a z_g-z_{T_a(g)}\rVert$ and
+$\alpha=\max(1,\max_a\lVert Q_a\rVert_2)$. Starting with $e_0=0$, the error from the current
+representative satisfies $e_{t+1}\leq\alpha e_t+\epsilon$ by the triangle inequality. Hence
+$e_L\leq\epsilon\sum_{j=0}^{L-1}\alpha^j$, which is $L\epsilon$ for orthogonal updates.
+If this is below half the minimum separation, the nearest representative recovers the correct graph
+state. Numerically at $L=16{,}384$, the condition holds in 0/11 original, 10/11 bounded, 11/11
+ordinary state and 10/11 matrix fits. The test uses floating point distances without interval bounds. The
+argument assumes exact arithmetic and covers neither rounding nor the neural decoder. Twelve deliberately
+incorrect graphs fail the independent task check. A fitted matrix alone cannot certify the graph.
+
+
+\section{Different histories with the same task state}
+\label{app:historytest}
+
+\paragraph{A failed attempt to shorten the memory.}
+Of the 41 streams on which the ordinary state fit still gave a wrong answer, 38 used biased inputs.
+The first test split the inputs into blocks and restarted the inner mixers at each block. On the four
+development checkpoints, blocks
+of 128, 32 and 8 with three tokens of context left 77, 69 and 63 of 192 streams entirely correct,
+down from 184. Of 6,632 errors with blocks of 128, 5,266 occurred in the first eight positions
+after a restart. Giving each block 128 preceding tokens instead restored the 184 successes but
+left 411 errors against 410 without restarts.
+
+A second test fitted the connection from the transport to the mixer for 100 Adam steps on short words. The
+frozen recovered graph supplied targets named by the model. On the previously examined
+$A_5$ checkpoint 12315, a coordinate change, a scalar gain and a fitted linear map with bias gave
+419, 542 and 295 errors respectively, against 405 before fitting. All four settings left seven of
+48 streams with errors. The history experiments therefore used the ordinary state fit alone.
+
+\paragraph{Constructing neutral words.}
+A neutral word starts with a 64 token walk. A shortest path in the recovered graph returns
+to the identity. Ordinary identity tokens fill the remaining positions. A check confirms
+that the resulting 80 token word preserves every graph state and every task state. The uniform version
+draws from the full input
+alphabet. The biased version uses frequencies in the prefix. One control appends 80 identities.
+Two further controls discard the prefix and run either a short representative or a fresh word of
+length 80 reaching the same state from the start.
+
+The first sample was chosen by outcome. It contains 64 errors and 64 nearby correct predictions from six
+biased streams of $A_5$ seed 12315. Uniform neutral words corrected all 64 and spoiled none of the
+controls. Biased words
+corrected 29 and spoiled 16. Repeated identities corrected none and spoiled 44. Both replacement
+controls were correct on all 128. There were still 65 wrong intermediate predictions in the 10,240
+appended positions of the uniform condition. Removing the second transport's read contribution
+instead corrected three original errors and introduced three. Removing the first or both left
+only two of 128 answers correct.
+
+\paragraph{Fresh inputs.}
+The next test uses the four development checkpoints with 48 new streams per group. These comprise eight
+periodic words with and without context, 16 uniform streams and 16 streams with a token distribution
+drawn from a symmetric Dirichlet with unit parameters. The choice of positions in both samples was fixed
+before evaluating the outputs. The first takes positions 128, 2,048, 8,192 and 16,384 in every stream. The
+second takes
+32 positions in each biased stream, eight per quarter at least 128 tokens apart, favouring long
+absences of a nonidentity generator. The second sample deliberately stresses a condition seen
+during development. Both model seeds see the same streams.
+
+\begin{table}[ht]
+\centering
+\caption{Correct neural answers on fresh inputs at the selected endpoints. The last two rows reuse
+the same prefixes after first appending 80 identities. The replacement controls discard the
+original prefix.}\label{tab:neutral}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+History & Fixed positions (768) & Stress positions (2,048)\\
+\midrule
+Original & 766 & 2,031\\
+Append 80 identities & 652 & 1,699\\
+Append a uniform neutral word & 768 & 2,048\\
+Append a biased neutral word & 765 & 2,042\\
+Replace by a fresh word & 768 & 2,048\\
+Replace by a short representative & 768 & 2,048\\
+\midrule
+Identities then identities & 580 & 1,574\\
+Identities then uniform neutral word & 768 & 2,048\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The 192 complete streams contain 2,653 neural errors in 3,145,728 positions. Only the selected positions
+were tested with extensions. The 19 errors there all occurred on $A_5$ seed 12315.
+Repeated identities introduced 100, 221, 117 and 13 new errors in checkpoint order
+($A_5$ then $S_5$, seeds 12314 and 12315). The subsequent reversal experiment uses the same
+words and positions. It tests whether a different path can undo an induced error.
+
+The first batch ran out of GPU memory before completing a single condition. Every query was then run
+separately on the full prefix without padding. Equal length alternatives have
+identical transport states at their common boundaries. Changing the total query length can change
+state values slightly or substantially, but did not change the predicted classes at those boundaries.
+
+\paragraph{Uncertainty.}
+The uncertainty estimates come from resampling streams within each task and input family. Each draw keeps
+the interventions paired and includes all positions and both model seeds for that stream. There are 96
+stream clusters on the fixed
+grid and 32 in the stress sample. With 10,000 resamples, the 95\% percentile intervals for the gain
+in percentage points from a uniform neutral word over the original prefix are $[0,0.781]$ and
+$[0,2.246]$. Both include zero. After the first 80 identities, replacing the second block of
+identities by the uniform word gains 24.479 points $[21.354,27.604]$ and 23.145 points
+$[21.436,24.756]$. These intervals describe resampling the inputs for these four models.
+They give no lower bound on recovery for new models.
+
+\paragraph{Exchanging retained states.}
+The interchange experiment \citep{geiger2021,sharma2024} uses the first eight fixed error and control
+pairs from one development stream. Each prefix produced two donor runs, one
+ending in 80 identities and the other in the uniform neutral word. The first transport stayed at its state
+at the original prefix. Either run could supply the second transport state. Independently, either run
+could supply the gated DeltaProduct and convolution memories together. All four combinations then
+received the same 128 tokens, starting with eight identities.
+
+On every prefix the first eight answers depend on the memory donor as described in
+Section~\ref{sec:later}. All later answers are correct for both donors. Native cache capture
+reproduces the logits exactly. Splitting the computation and fixing the first transport preserve
+predicted classes on the controls, although the logits can differ. The second transport may already
+have influenced the retained memory before the exchange.
+
+A shorter test on the same prefixes starts after the 80 identities. Eleven more identities give
+0/16 correct endpoints. Three copies of the first generator and eight identities give 6/16.
+Three copies of the second and eight identities give 16/16. Both cubes are neutral. The first
+cube initially corrects all 16, then ten answers become wrong again. Equal length alone cannot
+account for the difference.
+
+\paragraph{Does the whole memory contract?}
+If two executions share their inputs and the distance between their memories contracts by factors
+$c_t$, then after $L$ steps their distance is at most $\prod_{t=1}^L c_t$ times its initial value.
+If each logit is $K$ Lipschitz in that memory, a correct answer with logit margin $\gamma$ survives
+a change smaller than $\gamma/(2K)$. One part of the memory can preserve a difference indefinitely. Hold
+the lower layer
+trajectory fixed and vary only the initial second transport. The same orthogonal product acts on
+both starts and preserves their distance in exact arithmetic. Correcting an answer need not erase
+all traces of the history.
+
+\paragraph{Transfer to the GRU.}
+The test on the canonical GRU used the same 704 selected $A_5$ positions. Ordinary
+state repair gave 702 correct answers. The uniform word and canonical replay each gave 704.
+The uniform word also reversed all four additional errors induced by identities. Over the full
+48 streams, the ordinary and bounded fits still made 335 and 332 errors respectively. Both left
+46 streams entirely correct. This uses one checkpoint and previously examined inputs.
+
+
+\section{What a partial reset leaves in memory}
+\label{app:resetlater}
+Consider a counter modulo six and a bit. The three inputs advance the counter, flip the bit or
+clear the bit while leaving the counter alone. The last operation occurs with probability 0.01.
+A network can track the bit perfectly and still fail to distinguish, for example, counts zero
+and three. The failures in Appendix~\ref{app:boundaries} prompted a test of which distinctions the state kept.
+
+\paragraph{An exact representation needs care at the gate.}
+For an axiswise gate the linear part of an update is $\operatorname{diag}(g_a)Q_a$. With an
+orthogonal $Q_a$ and finite real sigmoid logits, its singular values are the gate values, strictly
+between zero and one. It is therefore invertible and cannot merge two distinct points exactly.
+It also cannot permute a finite set with positive diameter, since it strictly reduces the diameter.
+The ideal construction that keeps a counter plane and clears a separate bit coordinate uses gates
+equal to one and zero. It belongs to the closure of this family. Neither argument rules out a
+correct readout from many continuous representatives of a state, or an exact integer table obtained
+by rounding.
+
+\paragraph{Which distinctions did the early models keep?}
+A test on one development seed compares the usual prototype loss with two changes. One restricts the
+output loss on each word to the prefix through the first error. The other groups states by the
+network's predictions from the start of training. Clustering used no task labels. Once the graphs were
+fixed, the test checked which smaller tasks they could implement after naming. The baseline and prefix
+variants retained the bit and the counter modulo three. The prediction variant kept the bit and the
+counter modulo two. Eleven of twelve fixed radius checks passed for these reduced tasks.
+Every individual graph merges some distinct full task states. Relabelling those graphs alone
+cannot restore the missing distinctions.
+
+Running two graphs on the same input can combine information that neither graph keeps on its own. At
+radius 0.5 the
+product of the prefix and prediction graphs gave 564 reachable pairs and passed the full check
+after the original baseline network named the outputs. The baseline and prediction product gave
+861 pairs and seven wrong output names. No single graph or same factor pairing passed. Tabulating
+the baseline network's own outputs already gave a smaller correct machine. The product experiment
+identifies complementary information without a gain over that simpler extraction.
+
+\paragraph{A separate training test.}
+The first change uses binary gates in the forward pass and sigmoid gradients in both layers. The second
+replaces the prototype loss with a linear classifier on the first transport. A third test combines both
+changes. The classifier adds 108
+parameters during training and is removed at inference. The combined change gave a correct machine
+on the development seed. The four conditions, including the baseline, were fixed before training on two
+new seeds (33001 and 33002). Within each seed they shared the initialisation, training words, minibatches,
+schedule of 3,756 updates and validation rule.
+
+For each model the extractor groups transport vectors by the model's predictions on
+calibration words. One method applies the learned affine map to each centre. The other takes
+the most frequent observed successor. A simpler control tabulates transitions between
+adjacent predicted outputs and infers the start from predictions on the first token.
+The extractor discards the task labels from the data loader. All candidates are fixed
+before comparison with the task.
+
+\begin{table}[ht]
+\centering
+\caption{Twelve state machines passing the finite task check in two new runs per condition. Each
+column uses the same eight trained models. The extra $k$-means control is given the state count.}
+\label{tab:partiallater}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Training & Affine images & Observed successors & Output table & $k$-means ($k=12$)\\
+\midrule
+Prototype loss & 0/2 & 0/2 & 2/2 & 0/2\\
+Binary gates & 1/2 & 1/2 & 2/2 & 1/2\\
+Linear classifier & 1/2 & 1/2 & 1/2 & 0/2\\
+Both changes & 0/2 & 0/2 & 2/2 & 0/2\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The two centre methods succeed on the same two models. The combined change fails on both fresh
+seeds. Even in the successful development run the minimum centre separation was 0.8561 and the
+largest image residual was 2.0830. The separation criterion of Section~\ref{sec:forget} fails.
+The integer table passed direct verification. The checker rejected all 396 single transition changes,
+132 output substitutions and 11 wrong initial states on that example. These follow-up results
+use a different extraction protocol and leave the original failure counts unchanged.
+
+\paragraph{A direct finite state alternative.}
+The comparison uses the released Neural Finite-State Machine (NFSM) implementation \citep{brandoit2026} with
+one layer, one head of twelve states, width 128 and no convolution. On development seed 32001, both models
+used the same data stream and a cap of 3,756 updates. The free model failed the check. The
+identity anchor initially associates each observed prefix class with its own latent index and is
+released on the authors' schedule. This stronger supervision gave a verified twelve state table
+after 2,101 updates, when the stopping rule of forty perfect validation checks was met. It made
+no errors on 64 words at each of lengths 128 and 2,048. Parameter counts are 188,188 for NFSM
+and 170,072 for TALLY. The comparison matches the maximum token budget, with different stopping
+rules and compute costs.
+
+
+\section{Coupled registers and the limits of the representation}
+\label{app:registers}
+
+\paragraph{A small obstruction.}
+Why might a reset be hard even with very few states? Consider a three state task. One input cycles all three points $p_1,p_2,p_3$. A second
+fixes $p_1,p_3$ and sends $p_2$ to $p_1$. Suppose each input acts by a fixed affine map on one
+Euclidean point per state. If the cycle is nonexpansive, each side of the triangle is no longer
+than the previous one around a closed cycle. All three lengths must therefore be equal.
+Let $u=p_3-p_1$ and $v=p_2-p_1$. The linear part $A$ of the merge satisfies $Au=u$ and $Av=0$.
+Thus
+\[
+ \lVert A\rVert_2\geq\frac{\lVert A(u-v/2)\rVert}{\lVert u-v/2\rVert}=\frac{2}{\sqrt3}.
+\]
+Equality is possible with $p_1=0$, $p_3=(1,0)$, $p_2=(1/2,\sqrt3/2)$ and
+$A(x,y)=(x-y/\sqrt3,0)$. Even closed gates of the form
+$\operatorname{diag}(g)Q$ with $|g_i|\leq1$ cannot implement both inputs under these assumptions.
+The obstruction concerns exact point representations. The bit clearing task in
+Appendix~\ref{app:resetlater} has different transitions.
+
+\paragraph{An alternative finite computation.}
+One way to let stored variables affect each other is to update binary registers together
+\citep{petty2026}. Three bits start at $(1,1,1)$. Three tokens cyclically shift the registers, flip the
+first bit or add the second bit to the first modulo two. The learners have to infer which token does what.
+With $z' = B_a z+b_a$ over $\mathbb F_2$, two
+successive updates compose to $(B_2 B_1,B_2 b_1+b_2)$. An exact parallel scan is therefore
+available once the maps are known. The experiment asks if short words and one output bit per
+prefix identify the maps well enough to answer every word.
+
+Two models make a hard or soft choice among signed monomials of degree at most two on three sign
+coordinates. Multiplication of signs implements addition of bits modulo two. Each model has
+126 logits. A dense real affine control has 36 parameters and the same state dimension, but
+its rounded one coordinate selectors cannot implement the two bit sum. Training uses 1,200 Adam steps in
+batches of 64. A passive alternative fits a weighted automaton over $\mathbb F_2$ from
+a Hankel matrix $H_{u,v}=f(uv)$ of observed outputs. In a full rank square block $H$, the shifted
+block $H_a$ with entries $f(uav)$ supplies the transition $H^{-1}H_a$ in a row state convention.
+This is classical linear realisation \citep{kiefer2020}. The finite field also admits active
+learning methods \citep{george2023}. Fitting uses only observed labels. The checker compares each fixed
+candidate with the task by visiting reachable pairs.
+
+\paragraph{Observing one coordinate.}
+All words through length five give 364 distinct labelled strings including the empty word.
+The soft candidate matched every example and still failed on $(0,2,2,2,2,1)$. A partial Hankel
+calculation found eight candidates consistent with the observations. Extending the data through
+length seven gave 3,280 labelled strings. Passive identification recovered a correct machine
+using 1,093 labels. All three gradient fits failed.
+
+Changing one row at a time left the soft proposal with errors. Changing a whole token map at
+once found a verified solution from that proposal, but failed from identity and random starts.
+In a separate bounded search, ranking 32 replacements per token by the learned logits gave a
+solution in 94 evaluations. Five other rankings failed under the same budget. The successful
+machine passed all 24 transitions on eight reachable states. All 36 single changes to its matrix
+or offset bits were rejected.
+
+\paragraph{Observing equality to the initial state.}
+The same updates admit all translations since conjugating a bit flip by cyclic shifts supplies
+the other flips. If $f$ tests equality to the initial state, prefixes and suffixes translating by
+$a$ and $b$ give $H_{a,b}=\mathbf 1\{a=b\}$. The Hankel rank is at least eight and at most eight
+by the number of states. This explains why the usual four coordinates for a linear lift of
+three affine bits no longer suffice with a linear readout.
+
+The data here include all words through length eleven, or 265,720 distinct strings. The
+three neural fits and three recurrent adaptations of differentiable logic gates \citep{petersen2022}
+all failed. The neural batches exposed 134,289 distinct strings and the class weight used the full
+pool. Whole operator search and all six bounded rankings failed even with the full pool.
+Passive identification passed using 88,576 selected labels. A separate Boolean synthesis control
+with Z3 \citep{demoura2008} inspected only the 134,289 strings exposed in the batches. It used 46
+of them as final constraints, started without neural weights and found a three bit affine program
+with at most two input bits per row. All eight states and 24 transitions passed the finite check.
+The learned ranking helped in one development example. The classical controls solved both tasks.
+
+\paragraph{Why dimension depends on the update class.}
+For $k$ bits, suppose the generators give the full affine group on $N=2^k$ states. Every generator
+is a permutation, so a nonexpansive realisation by distinct fixed points preserves all pairwise
+distances by iteration. Any ordered pair of distinct bit vectors can be mapped to any other by
+an invertible linear change of difference vector followed by translation. Thus all distances must
+equal some $d>0$. The centred Gram matrix is
+$(d^2/2)(I-\mathbf1\mathbf1^\top/N)$, of rank $N-1$. This bound depends on having one point per
+task state. Under the same assumption, equality of the index in any independently updated finite
+head is an invariant equivalence relation. Transitivity on distinct pairs forces that head either
+to be constant or to distinguish all states.
+
+There is a weaker test even if several internal states can encode the same answer. Under repetition
+of a fixed word, an independent finite head of size $d_i$ eventually cycles with period at most
+$d_i$ at word boundaries. The joint period divides the least common multiple of the head periods,
+as does the eventual period of a fixed readout. A prime output period $p$ therefore requires some
+$d_i\geq p$. The same prime factor argument applies layer by layer in a feedforward stack if each
+head reads only its own previous index and the current lower layers, with no other memory, feedback
+or clock. Once the lower signal repeats every $Q$ words, apply the argument to blocks of $Q$ words.
+In the verified one bit example, word $(1,2)$ repeated from the start gives the period seven output
+$(1,1,1,0,0,1,0)$, counting the initial output. The bound concerns independent heads. The three
+registers in the experiment explicitly interact.
+

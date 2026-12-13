@@ -1,0 +1,35 @@
+{
+  "checkpoint": "PB-s5-orbit-gdp-nh4-sc-lr1e-3-s12311.pt",
+  "task": "s5",
+  "seed": 12311,
+  "group_order": 120,
+  "labels_seen": 120,
+  "smallest_prototype_gap": 0.41998183110802767,
+  "lengths": {
+    "128": {
+      "hits": 8192,
+      "positions": 8192,
+      "accuracy": 1.0,
+      "tail64": 1.0
+    },
+    "8192": {
+      "hits": 262144,
+      "positions": 262144,
+      "accuracy": 1.0,
+      "tail64": 1.0
+    },
+    "131072": {
+      "hits": 1048576,
+      "positions": 1048576,
+      "accuracy": 1.0,
+      "tail64": 1.0
+    },
+    "1048576": {
+      "hits": 2097152,
+      "positions": 2097152,
+      "accuracy": 1.0,
+      "tail64": 1.0
+    }
+  },
+  "seconds_cpu": 7.79240699399088
+}

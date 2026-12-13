@@ -1,0 +1,103 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+No logger specified, skipping...
+data=DataConfig(train_configs=[AutomatonTaskConfig(vocab_size=16, num_examples=20000, input_seq_len=128, name='automaton_task', task='z6b')], validation_configs=[AutomatonTaskConfig(vocab_size=16, num_examples=1000, input_seq_len=128, name='automaton_task', task='z6b')], test_configs=[], batch_size=(64, 64, 32), seed=12311, cache_dir=None, force_cache=False, num_passes=1) model=ModelConfig(sequence_mixer=ModuleConfig(name='zoology.mixers.tally_orbit.OrbitField', kwargs={'inner': {'name': 'zoology.mixers.delta_upgrades.GatedDeltaProduct', 'kwargs': {'expand_v': 1.0, 'num_heads': 4, 'num_v_heads': None, 'num_householder': 4, 'allow_neg_eigval': True, 'use_forget_gate': True, 'use_short_conv': True, 'conv_size': 4, 'pin_beta': None, 'reachable_beta': None, 'learn_init_state': False, 'init_state_mode': 'zero', 'init_state_sigma': 1.0}}, 'dim': 8, 'operator': 'householder2', 'beta': 2.0, 'collapse_weight': 1.0, 'reset_gate': True}), state_mixer=ModuleConfig(name='zoology.mixers.mlp.MLP', kwargs={'hidden_mult': 4}), d_model=64, n_layers=2, multiplier=1, max_position_embeddings=0, learnable_word_embeddings=True, embedding_init_type='default', vocab_size=16, resid_dropout=0.0, embed_dropout=0.1, drop_path=0.0, layer_norm_epsilon=1e-05, pad_vocab_size_multiple=1, block_type='TransformerBlock', name='orbit-gdp-nh4-reset-sc') logger=LoggerConfig(project_name=None, entity=None) max_epochs=12 loss_type='ce' input_type='discrete' early_stopping_metric=None early_stopping_threshold=0.99 selection_metric='validation/loss' selection_mode='min' slice_keys=[] learning_rate=0.001 weight_decay=0.1 seed=12311 launch_id=None sweep_id=None run_id='DIST-z6b-orbit-gdp-nh4-reset-sc-lr1e-3-s12311'
+Generating dataset...
+Generating dataset...
+
+Train Epoch 0/12: 100%|██████████| 313/313 [00:13<00:00, 24.32it/s, loss=3.15]
+Train Epoch 0/12: 100%|██████████| 313/313 [00:13<00:00, 23.10it/s, loss=3.15]
+
+Validation Epoch 0/12: 100%|██████████| 16/16 [00:00<00:00, 73.34it/s, acc=-, loss=-]
+Validation Epoch 0/12: 100%|██████████| 16/16 [00:00<00:00, 73.34it/s, validation/loss=1.57, validation/accuracy=0.276]
+Validation Epoch 0/12: 100%|██████████| 16/16 [00:00<00:00, 72.18it/s, validation/loss=1.57, validation/accuracy=0.276]
+
+Train Epoch 1/12: 100%|█████████▉| 312/313 [00:12<00:00, 25.67it/s, loss=2.97]
+Train Epoch 1/12: 100%|█████████▉| 312/313 [00:12<00:00, 25.67it/s, loss=2.85]
+Train Epoch 1/12: 100%|██████████| 313/313 [00:12<00:00, 25.67it/s, loss=2.85]
+
+Validation Epoch 1/12: 100%|██████████| 16/16 [00:00<00:00, 72.90it/s, validation/loss=1.12, validation/accuracy=0.5]
+Validation Epoch 1/12: 100%|██████████| 16/16 [00:00<00:00, 75.91it/s, validation/loss=1.12, validation/accuracy=0.5]
+
+Train Epoch 2/12: 100%|█████████▉| 312/313 [00:12<00:00, 25.54it/s, loss=2.94]
+Train Epoch 2/12: 100%|█████████▉| 312/313 [00:12<00:00, 25.54it/s, loss=2.75]
+Train Epoch 2/12: 100%|██████████| 313/313 [00:12<00:00, 25.59it/s, loss=2.75]
+
+Validation Epoch 2/12: 100%|██████████| 16/16 [00:00<00:00, 74.98it/s, acc=-, loss=-]
+Validation Epoch 2/12: 100%|██████████| 16/16 [00:00<00:00, 74.98it/s, validation/loss=1.13, validation/accuracy=0.482]
+Validation Epoch 2/12: 100%|██████████| 16/16 [00:00<00:00, 74.98it/s, validation/loss=1.13, validation/accuracy=0.482]
+
+Train Epoch 3/12: 100%|█████████▉| 312/313 [00:12<00:00, 25.08it/s, loss=2.78]
+Train Epoch 3/12: 100%|█████████▉| 312/313 [00:12<00:00, 25.08it/s, loss=2.73]
+Train Epoch 3/12: 100%|██████████| 313/313 [00:12<00:00, 25.87it/s, loss=2.73]
+
+Validation Epoch 3/12: 100%|██████████| 16/16 [00:00<00:00, 74.18it/s, acc=-, loss=-]
+Validation Epoch 3/12: 100%|██████████| 16/16 [00:00<00:00, 74.18it/s, validation/loss=0.977, validation/accuracy=0.553]
+Validation Epoch 3/12: 100%|██████████| 16/16 [00:00<00:00, 73.55it/s, validation/loss=0.977, validation/accuracy=0.553]
+
+Train Epoch 4/12: 100%|█████████▉| 312/313 [00:12<00:00, 24.98it/s, loss=2.48]
+Train Epoch 4/12: 100%|█████████▉| 312/313 [00:12<00:00, 24.98it/s, loss=2.4] 
+Train Epoch 4/12: 100%|██████████| 313/313 [00:12<00:00, 25.37it/s, loss=2.4]
+
+Validation Epoch 4/12: 100%|██████████| 16/16 [00:00<00:00, 76.27it/s, acc=-, loss=-]
+Validation Epoch 4/12: 100%|██████████| 16/16 [00:00<00:00, 76.27it/s, validation/loss=0.672, validation/accuracy=0.713]
+Validation Epoch 4/12: 100%|██████████| 16/16 [00:00<00:00, 75.73it/s, validation/loss=0.672, validation/accuracy=0.713]
+
+Train Epoch 5/12: 100%|█████████▉| 312/313 [00:12<00:00, 25.60it/s, loss=2.65]
+Train Epoch 5/12: 100%|█████████▉| 312/313 [00:12<00:00, 25.60it/s, loss=2.29]
+Train Epoch 5/12: 100%|██████████| 313/313 [00:12<00:00, 25.44it/s, loss=2.29]
+
+Validation Epoch 5/12: 100%|██████████| 16/16 [00:00<00:00, 74.03it/s, acc=-, loss=-]
+Validation Epoch 5/12: 100%|██████████| 16/16 [00:00<00:00, 74.03it/s, validation/loss=0.876, validation/accuracy=0.563]
+Validation Epoch 5/12: 100%|██████████| 16/16 [00:00<00:00, 73.31it/s, validation/loss=0.876, validation/accuracy=0.563]
+
+Train Epoch 6/12: 100%|█████████▉| 312/313 [00:12<00:00, 25.60it/s, loss=2.35]
+Train Epoch 6/12: 100%|█████████▉| 312/313 [00:12<00:00, 25.60it/s, loss=2.26]
+Train Epoch 6/12: 100%|██████████| 313/313 [00:12<00:00, 25.53it/s, loss=2.26]
+
+Validation Epoch 6/12: 100%|██████████| 16/16 [00:00<00:00, 75.39it/s, acc=-, loss=-]
+Validation Epoch 6/12: 100%|██████████| 16/16 [00:00<00:00, 75.39it/s, validation/loss=0.52, validation/accuracy=0.805]
+Validation Epoch 6/12: 100%|██████████| 16/16 [00:00<00:00, 74.48it/s, validation/loss=0.52, validation/accuracy=0.805]
+
+Train Epoch 7/12: 100%|█████████▉| 312/313 [00:12<00:00, 25.25it/s, loss=2.15]
+Train Epoch 7/12: 100%|█████████▉| 312/313 [00:12<00:00, 25.25it/s, loss=2.06]
+Train Epoch 7/12: 100%|██████████| 313/313 [00:12<00:00, 25.72it/s, loss=2.06]
+
+Validation Epoch 7/12: 100%|██████████| 16/16 [00:00<00:00, 74.86it/s, acc=-, loss=-]
+Validation Epoch 7/12: 100%|██████████| 16/16 [00:00<00:00, 74.86it/s, validation/loss=0.369, validation/accuracy=0.85]
+Validation Epoch 7/12: 100%|██████████| 16/16 [00:00<00:00, 74.06it/s, validation/loss=0.369, validation/accuracy=0.85]
+
+Train Epoch 8/12: 100%|█████████▉| 312/313 [00:12<00:00, 25.56it/s, loss=2.08]
+Train Epoch 8/12: 100%|█████████▉| 312/313 [00:12<00:00, 25.56it/s, loss=1.99]
+Train Epoch 8/12: 100%|██████████| 313/313 [00:12<00:00, 25.61it/s, loss=1.99]
+
+Validation Epoch 8/12: 100%|██████████| 16/16 [00:00<00:00, 74.12it/s, acc=-, loss=-]
+Validation Epoch 8/12: 100%|██████████| 16/16 [00:00<00:00, 74.12it/s, validation/loss=0.288, validation/accuracy=0.878]
+Validation Epoch 8/12: 100%|██████████| 16/16 [00:00<00:00, 73.15it/s, validation/loss=0.288, validation/accuracy=0.878]
+
+Train Epoch 9/12: 100%|█████████▉| 312/313 [00:12<00:00, 25.72it/s, loss=2.03]
+Train Epoch 9/12: 100%|█████████▉| 312/313 [00:12<00:00, 25.72it/s, loss=1.95]
+Train Epoch 9/12: 100%|██████████| 313/313 [00:12<00:00, 25.90it/s, loss=1.95]
+
+Validation Epoch 9/12: 100%|██████████| 16/16 [00:00<00:00, 74.79it/s, acc=-, loss=-]
+Validation Epoch 9/12: 100%|██████████| 16/16 [00:00<00:00, 74.79it/s, validation/loss=0.238, validation/accuracy=0.899]
+Validation Epoch 9/12: 100%|██████████| 16/16 [00:00<00:00, 73.48it/s, validation/loss=0.238, validation/accuracy=0.899]
+
+Train Epoch 10/12: 100%|█████████▉| 312/313 [00:12<00:00, 23.78it/s, loss=2.02]
+Train Epoch 10/12: 100%|█████████▉| 312/313 [00:12<00:00, 23.78it/s, loss=1.92]
+Train Epoch 10/12: 100%|██████████| 313/313 [00:12<00:00, 24.60it/s, loss=1.92]
+
+Validation Epoch 10/12: 100%|██████████| 16/16 [00:00<00:00, 73.51it/s, acc=-, loss=-]
+Validation Epoch 10/12: 100%|██████████| 16/16 [00:00<00:00, 73.51it/s, validation/loss=0.217, validation/accuracy=0.921]
+Validation Epoch 10/12: 100%|██████████| 16/16 [00:00<00:00, 73.41it/s, validation/loss=0.217, validation/accuracy=0.921]
+
+Train Epoch 11/12: 100%|█████████▉| 312/313 [00:12<00:00, 23.66it/s, loss=2.01]
+Train Epoch 11/12: 100%|█████████▉| 312/313 [00:13<00:00, 23.66it/s, loss=1.92]
+Train Epoch 11/12: 100%|██████████| 313/313 [00:13<00:00, 24.01it/s, loss=1.92]
+
+Validation Epoch 11/12: 100%|██████████| 16/16 [00:00<00:00, 64.78it/s, validation/loss=0.213, validation/accuracy=0.916]
+Validation Epoch 11/12: 100%|██████████| 16/16 [00:00<00:00, 65.02it/s, validation/loss=0.213, validation/accuracy=0.916]
+  saved checkpoint -> <path>
+
+### orbit-gdp-nh4-reset-sc  z6b (order 12, vocab 16)  seed 12311  trained@128  chance 0.08333
+  L128      acc 0.9347   last-64 0.8696   vs chance     11.2x
+  L2048     acc 0.2171   last-64 0.1577   vs chance      2.6x

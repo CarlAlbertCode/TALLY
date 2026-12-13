@@ -1,0 +1,80 @@
+{
+  "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-ssc-late-s12315.pt",
+  "certificate": "CERT-PROD-a5xa5-orbit-gdp-nh4-ssc-late-s12315.json",
+  "task": "a5xa5",
+  "seed": 12315,
+  "inner_segment": 131072,
+  "lengths": {
+    "128": {
+      "perm": {
+        "hits": 8192,
+        "positions": 8192,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 1.636406960999011
+      },
+      "plain": {
+        "hits": 8192,
+        "positions": 8192,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.6772392970015062
+      }
+    },
+    "8192": {
+      "perm": {
+        "hits": 72614,
+        "positions": 262144,
+        "tail64_hits": 40,
+        "tail64_positions": 2048,
+        "accuracy": 0.27700042724609375,
+        "tail64": 0.01953125,
+        "seconds": 0.5088034869986586
+      },
+      "plain": {
+        "hits": 72858,
+        "positions": 262144,
+        "tail64_hits": 31,
+        "tail64_positions": 2048,
+        "accuracy": 0.27793121337890625,
+        "tail64": 0.01513671875,
+        "seconds": 0.37423052699887194
+      }
+    },
+    "131072": {
+      "perm": {
+        "hits": 36960,
+        "positions": 1048576,
+        "tail64_hits": 10,
+        "tail64_positions": 512,
+        "accuracy": 0.035247802734375,
+        "tail64": 0.01953125,
+        "seconds": 1.2397512750030728
+      },
+      "plain": {
+        "hits": 24492,
+        "positions": 1048576,
+        "tail64_hits": 3,
+        "tail64_positions": 512,
+        "accuracy": 0.023357391357421875,
+        "tail64": 0.005859375,
+        "seconds": 1.2101890440098941
+      }
+    },
+    "1048576": {
+      "perm": {
+        "hits": 43647,
+        "positions": 2097152,
+        "tail64_hits": 17,
+        "tail64_positions": 128,
+        "accuracy": 0.020812511444091797,
+        "tail64": 0.1328125,
+        "seconds": 2.5690414310083725
+      }
+    }
+  }
+}

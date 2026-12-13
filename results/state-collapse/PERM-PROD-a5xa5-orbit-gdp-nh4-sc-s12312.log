@@ -1,0 +1,5 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+  L128      perm last-64 0.9998 (acc 0.9999)   plain last-64 0.9998 (acc 0.9999)
+  L8192     perm last-64 0.9995 (acc 0.9994)   plain last-64 0.9751 (acc 0.9928)
+  L131072   perm last-64 1.0000 (acc 0.9994)   plain last-64 0.0391 (acc 0.3270)
+  L1048576  perm last-64 1.0000 (acc 0.9993)

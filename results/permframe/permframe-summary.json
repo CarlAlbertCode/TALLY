@@ -1,0 +1,1426 @@
+{
+  "certified": {
+    "confirmation": 18,
+    "beta1p99": 17,
+    "dense": 1,
+    "historical_groups": 11,
+    "products": 4
+  },
+  "certificate_seconds": {
+    "min": 2.1386049709999497,
+    "max": 4.749408136000056,
+    "median_a5": 3.0487920319992554,
+    "median_a7": 3.417634082999939
+  },
+  "confirmation_exact_at_1m": 16,
+  "a7_faster_than_codebook": "5/5",
+  "beta1p99_exact_L128": "17/17",
+  "beta1p99_exact_L131072": "17/17",
+  "products_below_half": "4/4",
+  "rows": {
+    "a5-orbit-gdp-nh4-s12311": {
+      "certified": true,
+      "rank": 4,
+      "token_residual": 0.007764695845254252,
+      "seconds_cpu": 2.753801620999184,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.653564453125,
+        "131072": 0.001953125
+      },
+      "perm_seconds_1m": 4.1745818480000025
+    },
+    "a5-orbit-gdp-nh4-s12312": {
+      "certified": true,
+      "rank": 4,
+      "token_residual": 0.007503442882277232,
+      "seconds_cpu": 3.1063737660006154,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.735595703125,
+        "131072": 0.005859375
+      },
+      "perm_seconds_1m": 4.3695995049999965
+    },
+    "a5-orbit-gdp-nh4-s12313": {
+      "certified": true,
+      "rank": 4,
+      "token_residual": 0.0020844663526895187,
+      "seconds_cpu": 2.6766305820001435,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.99267578125,
+        "131072": 0.033203125
+      },
+      "perm_seconds_1m": 4.456847906999997
+    },
+    "a5-orbit-gdp-nh4-s12314": {
+      "certified": false,
+      "rank": 3,
+      "token_residual": null,
+      "seconds_cpu": 3.070061149999674,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "a5-orbit-gdp-nh4-s12315": {
+      "certified": true,
+      "rank": 4,
+      "token_residual": 0.008507726094657404,
+      "seconds_cpu": 3.0487920319992554,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.657958984375,
+        "131072": 0.0322265625
+      },
+      "perm_seconds_1m": 4.32051266499991
+    },
+    "s5-orbit-gdp-nh4-s12311": {
+      "certified": true,
+      "rank": 4,
+      "token_residual": 0.007364350182354595,
+      "seconds_cpu": 3.1074007639999763,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.596435546875,
+        "131072": 0.033203125
+      },
+      "perm_seconds_1m": 4.4478411869999945
+    },
+    "s5-orbit-gdp-nh4-s12312": {
+      "certified": true,
+      "rank": 4,
+      "token_residual": 0.00833336369736272,
+      "seconds_cpu": 2.824024253999596,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.263916015625,
+        "131072": 0.0126953125
+      },
+      "perm_seconds_1m": 4.448871773000008
+    },
+    "s5-orbit-gdp-nh4-s12313": {
+      "certified": true,
+      "rank": 4,
+      "token_residual": 0.016974600044884706,
+      "seconds_cpu": 3.0371231530007208,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.36474609375,
+        "131072": 0.056640625
+      },
+      "perm_seconds_1m": 4.454463697000051
+    },
+    "s5-orbit-gdp-nh4-s12314": {
+      "certified": true,
+      "rank": 4,
+      "token_residual": 0.008689366143712426,
+      "seconds_cpu": 2.9212562360007723,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.82080078125,
+        "131072": 0.0625
+      },
+      "perm_seconds_1m": 4.473024417000033
+    },
+    "s5-orbit-gdp-nh4-s12315": {
+      "certified": true,
+      "rank": 4,
+      "token_residual": 0.028828181603118713,
+      "seconds_cpu": 2.570831048999935,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.33642578125,
+        "131072": 0.025390625
+      },
+      "perm_seconds_1m": 4.428030592000027
+    },
+    "a6-orbit-gdp-nh4-s12311": {
+      "certified": true,
+      "rank": 5,
+      "token_residual": 0.0052036334732421165,
+      "seconds_cpu": 3.1412701600002038,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.959716796875,
+        "131072": 0.03515625
+      },
+      "perm_seconds_1m": 4.525396529000034
+    },
+    "a6-orbit-gdp-nh4-s12312": {
+      "certified": true,
+      "rank": 5,
+      "token_residual": 0.006614598090199249,
+      "seconds_cpu": 3.066135408000264,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.840576171875,
+        "131072": 0.1640625
+      },
+      "perm_seconds_1m": 4.543365607999988
+    },
+    "a6-orbit-gdp-nh4-s12313": {
+      "certified": true,
+      "rank": 5,
+      "token_residual": 0.0073913627221093734,
+      "seconds_cpu": 3.286213814999428,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.681884765625,
+        "131072": 0.0087890625
+      },
+      "perm_seconds_1m": 4.530617986000038
+    },
+    "a6-orbit-gdp-nh4-s12314": {
+      "certified": false,
+      "rank": 6,
+      "token_residual": null,
+      "seconds_cpu": 3.271535824000239,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "a6-orbit-gdp-nh4-s12315": {
+      "certified": true,
+      "rank": 5,
+      "token_residual": 0.006554151578761378,
+      "seconds_cpu": 4.272959783999795,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.467041015625,
+        "131072": 0.00390625
+      },
+      "perm_seconds_1m": 4.511910824999973
+    },
+    "a7-orbit-gdp-nh4-s12311": {
+      "certified": true,
+      "rank": 6,
+      "token_residual": 0.0039893941441167015,
+      "seconds_cpu": 3.2313184369995724,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.94189453125,
+        "131072": 0.06640625
+      },
+      "perm_seconds_1m": 5.0831294579999735
+    },
+    "a7-orbit-gdp-nh4-s12312": {
+      "certified": true,
+      "rank": 6,
+      "token_residual": 0.00558145444148265,
+      "seconds_cpu": 3.9102842960001,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.5791015625,
+        "131072": 0.0
+      },
+      "perm_seconds_1m": 4.8933646950000025
+    },
+    "a7-orbit-gdp-nh4-s12313": {
+      "certified": true,
+      "rank": 6,
+      "token_residual": 0.004662654142837143,
+      "seconds_cpu": 3.417634082999939,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.54443359375,
+        "131072": 0.0
+      },
+      "perm_seconds_1m": 5.0953995090000035
+    },
+    "a7-orbit-gdp-nh4-s12314": {
+      "certified": true,
+      "rank": 6,
+      "token_residual": 0.009963582865577796,
+      "seconds_cpu": 2.9269003070003237,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.223876953125,
+        "131072": 0.0
+      },
+      "perm_seconds_1m": 5.089803423000035
+    },
+    "a7-orbit-gdp-nh4-s12315": {
+      "certified": true,
+      "rank": 6,
+      "token_residual": 0.006135007236209683,
+      "seconds_cpu": 3.5126271330000236,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.4296875,
+        "131072": 0.0
+      },
+      "perm_seconds_1m": 5.123921197000072
+    },
+    "a5-orbit-gdp-nh4-b1p99-s12311": {
+      "certified": true,
+      "rank": 4,
+      "token_residual": 0.014767089680017642,
+      "seconds_cpu": 2.659830296999644,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.0166015625,
+        "131072": 0.013671875
+      },
+      "perm_seconds_1m": 4.18142920899993
+    },
+    "a5-orbit-gdp-nh4-dense-s12311": {
+      "certified": false,
+      "rank": 3,
+      "token_residual": null,
+      "seconds_cpu": 3.2044613070002015,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "a5-orbit-gdp-nh4-b1p99-s12312": {
+      "certified": true,
+      "rank": 4,
+      "token_residual": 0.013650902080397403,
+      "seconds_cpu": 2.482331033999799,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.01318359375,
+        "131072": 0.0068359375
+      },
+      "perm_seconds_1m": 4.3815844279999965
+    },
+    "a5-orbit-gdp-nh4-dense-s12312": {
+      "certified": false,
+      "rank": null,
+      "token_residual": null,
+      "seconds_cpu": null,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "a5-orbit-gdp-nh4-b1p99-s12313": {
+      "certified": true,
+      "rank": 4,
+      "token_residual": 0.014408807279782882,
+      "seconds_cpu": 2.798271657999976,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.015625,
+        "131072": 0.0126953125
+      },
+      "perm_seconds_1m": 4.478164761000016
+    },
+    "a5-orbit-gdp-nh4-dense-s12313": {
+      "certified": false,
+      "rank": 4,
+      "token_residual": null,
+      "seconds_cpu": 3.200059224999677,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "a5-orbit-gdp-nh4-b1p99-s12314": {
+      "certified": false,
+      "rank": 3,
+      "token_residual": null,
+      "seconds_cpu": 2.998651474000326,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "a5-orbit-gdp-nh4-dense-s12314": {
+      "certified": false,
+      "rank": null,
+      "token_residual": null,
+      "seconds_cpu": null,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "a5-orbit-gdp-nh4-b1p99-s12315": {
+      "certified": true,
+      "rank": 4,
+      "token_residual": 0.015115688096870701,
+      "seconds_cpu": 2.8705681760002335,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.017333984375,
+        "131072": 0.0166015625
+      },
+      "perm_seconds_1m": 4.309399968000093
+    },
+    "a5-orbit-gdp-nh4-dense-s12315": {
+      "certified": false,
+      "rank": null,
+      "token_residual": null,
+      "seconds_cpu": null,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "s5-orbit-gdp-nh4-b1p99-s12311": {
+      "certified": true,
+      "rank": 4,
+      "token_residual": 0.023840488148272956,
+      "seconds_cpu": 2.8372075560000667,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.0087890625,
+        "131072": 0.009765625
+      },
+      "perm_seconds_1m": 4.5684040500000265
+    },
+    "s5-orbit-gdp-nh4-dense-s12311": {
+      "certified": false,
+      "rank": null,
+      "token_residual": null,
+      "seconds_cpu": null,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "s5-orbit-gdp-nh4-b1p99-s12312": {
+      "certified": true,
+      "rank": 4,
+      "token_residual": 0.014560817884929913,
+      "seconds_cpu": 2.9472055460000774,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.01025390625,
+        "131072": 0.005859375
+      },
+      "perm_seconds_1m": 4.525828543999978
+    },
+    "s5-orbit-gdp-nh4-dense-s12312": {
+      "certified": false,
+      "rank": null,
+      "token_residual": null,
+      "seconds_cpu": null,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "s5-orbit-gdp-nh4-b1p99-s12313": {
+      "certified": true,
+      "rank": 4,
+      "token_residual": 0.026806959579072177,
+      "seconds_cpu": 3.080264628000805,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.005126953125,
+        "131072": 0.01171875
+      },
+      "perm_seconds_1m": 4.568404992999945
+    },
+    "s5-orbit-gdp-nh4-dense-s12313": {
+      "certified": false,
+      "rank": null,
+      "token_residual": null,
+      "seconds_cpu": null,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "s5-orbit-gdp-nh4-b1p99-s12314": {
+      "certified": false,
+      "rank": 5,
+      "token_residual": null,
+      "seconds_cpu": 2.9377870230000553,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "s5-orbit-gdp-nh4-dense-s12314": {
+      "certified": false,
+      "rank": null,
+      "token_residual": null,
+      "seconds_cpu": null,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "s5-orbit-gdp-nh4-b1p99-s12315": {
+      "certified": true,
+      "rank": 4,
+      "token_residual": 0.023708436791653416,
+      "seconds_cpu": 2.9409373549997326,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.009521484375,
+        "131072": 0.0078125
+      },
+      "perm_seconds_1m": 4.536449916000038
+    },
+    "s5-orbit-gdp-nh4-dense-s12315": {
+      "certified": true,
+      "rank": 4,
+      "token_residual": 0.6232066606446841,
+      "seconds_cpu": 4.749408136000056,
+      "perm": {
+        "128": 0.921142578125,
+        "8192": 0.914306640625,
+        "131072": 0.9521484375,
+        "1048576": 0.95703125
+      },
+      "plain": {
+        "128": 0.34423828125,
+        "8192": 0.008056640625,
+        "131072": 0.0068359375
+      },
+      "perm_seconds_1m": 4.401618404000033
+    },
+    "a6-orbit-gdp-nh4-b1p99-s12311": {
+      "certified": true,
+      "rank": 5,
+      "token_residual": 0.014005730840932705,
+      "seconds_cpu": 3.016435052999441,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.00146484375,
+        "131072": 0.00390625
+      },
+      "perm_seconds_1m": 4.6465660439999965
+    },
+    "a6-orbit-gdp-nh4-dense-s12311": {
+      "certified": false,
+      "rank": 2,
+      "token_residual": null,
+      "seconds_cpu": 3.236781845999758,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "a6-orbit-gdp-nh4-b1p99-s12312": {
+      "certified": true,
+      "rank": 5,
+      "token_residual": 0.020001172155073122,
+      "seconds_cpu": 2.6844826500000636,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.004150390625,
+        "131072": 0.0029296875
+      },
+      "perm_seconds_1m": 4.603285745999983
+    },
+    "a6-orbit-gdp-nh4-dense-s12312": {
+      "certified": false,
+      "rank": null,
+      "token_residual": null,
+      "seconds_cpu": null,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "a6-orbit-gdp-nh4-b1p99-s12313": {
+      "certified": true,
+      "rank": 5,
+      "token_residual": 0.01397575654311132,
+      "seconds_cpu": 3.282823106000251,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.002685546875,
+        "131072": 0.0009765625
+      },
+      "perm_seconds_1m": 4.584184983
+    },
+    "a6-orbit-gdp-nh4-dense-s12313": {
+      "certified": false,
+      "rank": null,
+      "token_residual": null,
+      "seconds_cpu": null,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "a6-orbit-gdp-nh4-b1p99-s12314": {
+      "certified": true,
+      "rank": 5,
+      "token_residual": 0.017623141586559216,
+      "seconds_cpu": 2.9130885200002012,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.002685546875,
+        "131072": 0.0009765625
+      },
+      "perm_seconds_1m": 4.575089839999919
+    },
+    "a6-orbit-gdp-nh4-dense-s12314": {
+      "certified": false,
+      "rank": null,
+      "token_residual": null,
+      "seconds_cpu": null,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "a6-orbit-gdp-nh4-b1p99-s12315": {
+      "certified": true,
+      "rank": 5,
+      "token_residual": 0.014043478893238898,
+      "seconds_cpu": 2.7085249079991627,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.003662109375,
+        "131072": 0.001953125
+      },
+      "perm_seconds_1m": 4.609223955000061
+    },
+    "a6-orbit-gdp-nh4-dense-s12315": {
+      "certified": false,
+      "rank": null,
+      "token_residual": null,
+      "seconds_cpu": null,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "a7-orbit-gdp-nh4-b1p99-s12311": {
+      "certified": true,
+      "rank": 6,
+      "token_residual": 0.016106575675933873,
+      "seconds_cpu": 3.3366556910004874,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.0009765625,
+        "131072": 0.0
+      },
+      "perm_seconds_1m": 5.1362738560000025
+    },
+    "a7-orbit-gdp-nh4-dense-s12311": {
+      "certified": false,
+      "rank": 5,
+      "token_residual": null,
+      "seconds_cpu": 4.2813054289999855,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "a7-orbit-gdp-nh4-b1p99-s12312": {
+      "certified": true,
+      "rank": 6,
+      "token_residual": 0.015119306937024842,
+      "seconds_cpu": 3.399832943999172,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.000244140625,
+        "131072": 0.0
+      },
+      "perm_seconds_1m": 5.166705985000021
+    },
+    "a7-orbit-gdp-nh4-dense-s12312": {
+      "certified": false,
+      "rank": null,
+      "token_residual": null,
+      "seconds_cpu": null,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "a7-orbit-gdp-nh4-b1p99-s12313": {
+      "certified": true,
+      "rank": 6,
+      "token_residual": 0.014699736168196056,
+      "seconds_cpu": 3.5703087490001053,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.0,
+        "131072": 0.001953125
+      },
+      "perm_seconds_1m": 5.225788687999966
+    },
+    "a7-orbit-gdp-nh4-dense-s12313": {
+      "certified": false,
+      "rank": null,
+      "token_residual": null,
+      "seconds_cpu": null,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "a7-orbit-gdp-nh4-b1p99-s12314": {
+      "certified": false,
+      "rank": 7,
+      "token_residual": null,
+      "seconds_cpu": 3.7663190760004,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "a7-orbit-gdp-nh4-dense-s12314": {
+      "certified": false,
+      "rank": null,
+      "token_residual": null,
+      "seconds_cpu": null,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "a7-orbit-gdp-nh4-b1p99-s12315": {
+      "certified": true,
+      "rank": 6,
+      "token_residual": 0.016304844355215696,
+      "seconds_cpu": 3.2240284939998674,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.000244140625,
+        "131072": 0.0009765625
+      },
+      "perm_seconds_1m": 5.187820915999964
+    },
+    "a7-orbit-gdp-nh4-dense-s12315": {
+      "certified": false,
+      "rank": null,
+      "token_residual": null,
+      "seconds_cpu": null,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "a5-orbit-gdp-s12301": {
+      "certified": true,
+      "rank": 4,
+      "token_residual": 0.005648253790068076,
+      "seconds_cpu": 3.2559211540001343,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.9248046875,
+        "131072": 0.0009765625
+      },
+      "perm_seconds_1m": 3.4395671160000347
+    },
+    "a5-orbit-gdp-s12302": {
+      "certified": false,
+      "rank": 3,
+      "token_residual": null,
+      "seconds_cpu": 2.759730519999721,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "a5-orbit-gdp-s12303": {
+      "certified": true,
+      "rank": 4,
+      "token_residual": 0.008091436898626451,
+      "seconds_cpu": 2.1386049709999497,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.69580078125,
+        "131072": 0.0126953125
+      },
+      "perm_seconds_1m": 3.63471390299992
+    },
+    "a6-orbit-gdp-s12301": {
+      "certified": true,
+      "rank": 5,
+      "token_residual": 0.006548147838315242,
+      "seconds_cpu": 2.277065467999819,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 0.9951171875,
+        "1048576": 0.99609375
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.74658203125,
+        "131072": 0.0
+      },
+      "perm_seconds_1m": 3.7709885659999145
+    },
+    "a6-orbit-gdp-s12302": {
+      "certified": true,
+      "rank": 5,
+      "token_residual": 0.007821527807842473,
+      "seconds_cpu": 2.589390285999798,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.786376953125,
+        "131072": 0.0029296875
+      },
+      "perm_seconds_1m": 3.7683379949999107
+    },
+    "a6-orbit-gdp-s12303": {
+      "certified": true,
+      "rank": 5,
+      "token_residual": 0.006558408525954722,
+      "seconds_cpu": 3.1243101499994737,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.8935546875,
+        "131072": 0.0048828125
+      },
+      "perm_seconds_1m": 3.850050766000095
+    },
+    "a7-orbit-gdp-s12301": {
+      "certified": true,
+      "rank": 6,
+      "token_residual": 0.007166740816187468,
+      "seconds_cpu": 2.981779987000664,
+      "perm": {
+        "128": 0.999755859375,
+        "8192": 0.999755859375,
+        "131072": 0.9990234375,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 0.999755859375,
+        "8192": 0.493896484375,
+        "131072": 0.0
+      },
+      "perm_seconds_1m": 4.330063061999908
+    },
+    "a7-orbit-gdp-s12302": {
+      "certified": true,
+      "rank": 6,
+      "token_residual": 0.010313125429431615,
+      "seconds_cpu": 2.5079971550003393,
+      "perm": {
+        "128": 0.99853515625,
+        "8192": 0.998779296875,
+        "131072": 0.998046875,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 0.998779296875,
+        "8192": 0.0751953125,
+        "131072": 0.0
+      },
+      "perm_seconds_1m": 4.360277703000065
+    },
+    "a7-orbit-gdp-s12303": {
+      "certified": true,
+      "rank": 6,
+      "token_residual": 0.00877241762665544,
+      "seconds_cpu": 3.1838262689998373,
+      "perm": {
+        "128": 0.997314453125,
+        "8192": 0.997802734375,
+        "131072": 0.9990234375,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 0.9970703125,
+        "8192": 0.122314453125,
+        "131072": 0.0
+      },
+      "perm_seconds_1m": 4.3441652080000495
+    },
+    "s7-orbit-gdp-s12301": {
+      "certified": true,
+      "rank": 6,
+      "token_residual": 0.002429315716031846,
+      "seconds_cpu": 3.120571853999536,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.983154296875,
+        "131072": 0.1220703125
+      },
+      "perm_seconds_1m": 4.938250803000074
+    },
+    "s7-orbit-gdp-s12302": {
+      "certified": true,
+      "rank": 6,
+      "token_residual": 0.006186708000904523,
+      "seconds_cpu": 3.272670649000247,
+      "perm": {
+        "128": 1.0,
+        "8192": 0.8798828125,
+        "131072": 0.796875,
+        "1048576": 0.83203125
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.328369140625,
+        "131072": 0.0
+      },
+      "perm_seconds_1m": 5.180137192000075
+    },
+    "s7-orbit-gdp-s12303": {
+      "certified": true,
+      "rank": 6,
+      "token_residual": 0.003455835544104352,
+      "seconds_cpu": 2.96917086799931,
+      "perm": {
+        "128": 1.0,
+        "8192": 1.0,
+        "131072": 1.0,
+        "1048576": 1.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.776123046875,
+        "131072": 0.0205078125
+      },
+      "perm_seconds_1m": 5.224365930999966
+    },
+    "a5xz7-orbit-gdp-s12301": {
+      "certified": true,
+      "rank": 4,
+      "token_residual": 0.004344391643383452,
+      "seconds_cpu": 2.979817744000684,
+      "perm": {
+        "128": 0.947998046875,
+        "8192": 0.105712890625,
+        "131072": 0.1162109375,
+        "1048576": 0.08203125
+      },
+      "plain": {
+        "128": 0.947998046875,
+        "8192": 0.094970703125,
+        "131072": 0.0009765625
+      },
+      "perm_seconds_1m": 3.5482421449999038
+    },
+    "a5xz7-orbit-gdp-s12302": {
+      "certified": false,
+      "rank": 4,
+      "token_residual": null,
+      "seconds_cpu": 2.958136166999793,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "a5xz7-orbit-gdp-s12303": {
+      "certified": false,
+      "rank": 3,
+      "token_residual": null,
+      "seconds_cpu": 3.059230326999568,
+      "perm": {
+        "128": null,
+        "8192": null,
+        "131072": null,
+        "1048576": null
+      },
+      "plain": {
+        "128": null,
+        "8192": null,
+        "131072": null
+      },
+      "perm_seconds_1m": null
+    },
+    "a5xa5-orbit-gdp-s12301": {
+      "certified": true,
+      "rank": 4,
+      "token_residual": 0.002854961988421621,
+      "seconds_cpu": 2.9292846970001847,
+      "perm": {
+        "128": 0.559814453125,
+        "8192": 0.020751953125,
+        "131072": 0.017578125,
+        "1048576": 0.0078125
+      },
+      "plain": {
+        "128": 0.56787109375,
+        "8192": 0.015625,
+        "131072": 0.0
+      },
+      "perm_seconds_1m": 4.052165606000017
+    },
+    "a5xa5-orbit-gdp-s12302": {
+      "certified": true,
+      "rank": 4,
+      "token_residual": 0.0031072950929059377,
+      "seconds_cpu": 3.267858461000287,
+      "perm": {
+        "128": 1.0,
+        "8192": 0.019287109375,
+        "131072": 0.0234375,
+        "1048576": 0.01171875
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.021240234375,
+        "131072": 0.0
+      },
+      "perm_seconds_1m": 4.047583007999947
+    },
+    "a5xa5-orbit-gdp-s12303": {
+      "certified": true,
+      "rank": 4,
+      "token_residual": 0.0015825419368551748,
+      "seconds_cpu": 3.178235893999954,
+      "perm": {
+        "128": 1.0,
+        "8192": 0.0322265625,
+        "131072": 0.0107421875,
+        "1048576": 0.0
+      },
+      "plain": {
+        "128": 1.0,
+        "8192": 0.03271484375,
+        "131072": 0.0
+      },
+      "perm_seconds_1m": 4.031652749999921
+    }
+  }
+}

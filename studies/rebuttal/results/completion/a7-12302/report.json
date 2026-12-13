@@ -1,0 +1,301 @@
+{
+  "group": "a7",
+  "seed": 12302,
+  "checkpoint_sha256": "666958217df43243e756a1bc72ee573f1c0bdd5b31ba9a1b7ce5e58796905e04",
+  "source_sha256": "90c29fd3ef55cc0b8563c96dcec6c3b52020dec1e20e1d5f17ca420b2a920fb9",
+  "methods": {
+    "completion": [
+      {
+        "id": "completion-3344",
+        "K": 3344,
+        "query_words": 80705,
+        "query_tokens": 3767535,
+        "padded_positions": 10419072,
+        "successor_consistency": 0.9789356297627161,
+        "missing": 0,
+        "teacher_naming": {
+          "named_states": 2731,
+          "states": 3344,
+          "training_label_agreement": 0.9987068176269531,
+          "naming_positions": 262144
+        },
+        "selection_agreement": 0.998748779296875,
+        "structure_file": "completion-3344.npz",
+        "structure_sha256": "558e383423577ea1c0fa862c814912096e2358c959c15c172858678293db112c",
+        "task_naming": {
+          "named_states": 2731,
+          "states": 3344,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "task_verification": {
+          "passed": false,
+          "reason": "output counterexample",
+          "word": [
+            4,
+            2,
+            1,
+            1,
+            2,
+            3,
+            3,
+            4,
+            3,
+            1,
+            2
+          ],
+          "predicted": -1,
+          "expected": 2233,
+          "reachable_pairs_checked": 2733
+        },
+        "teacher_verification": {
+          "passed": false,
+          "reason": "output counterexample",
+          "word": [
+            4,
+            2,
+            1,
+            1,
+            2,
+            3,
+            3,
+            4,
+            3,
+            1,
+            2
+          ],
+          "predicted": -1,
+          "expected": 2233,
+          "reachable_pairs_checked": 2733
+        },
+        "tests": {
+          "128": {
+            "positions": 8192,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "2048": {
+            "positions": 131072,
+            "task_readout_errors": 1,
+            "teacher_readout_errors": 1
+          },
+          "32768": {
+            "positions": 2097152,
+            "task_readout_errors": 88,
+            "teacher_readout_errors": 88
+          }
+        }
+      },
+      {
+        "id": "completion-2520",
+        "K": 2520,
+        "query_words": 63000,
+        "query_tokens": 2318380,
+        "padded_positions": 8140416,
+        "successor_consistency": 1.0,
+        "missing": 0,
+        "teacher_naming": {
+          "named_states": 2520,
+          "states": 2520,
+          "training_label_agreement": 0.9987068176269531,
+          "naming_positions": 262144
+        },
+        "selection_agreement": 0.99884033203125,
+        "structure_file": "completion-2520.npz",
+        "structure_sha256": "6b64a0f8886f05bef299d9e61cbaf4753d4ec47b664d13d71be9301147a6955f",
+        "task_naming": {
+          "named_states": 2520,
+          "states": 2520,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "task_verification": {
+          "passed": true,
+          "reachable_pairs": 2520,
+          "transitions_checked": 12600,
+          "reachable_extracted_states": 2520,
+          "reachable_task_states": 2520
+        },
+        "teacher_verification": {
+          "passed": true,
+          "reachable_pairs": 2520,
+          "transitions_checked": 12600,
+          "reachable_extracted_states": 2520,
+          "reachable_task_states": 2520
+        },
+        "tests": {
+          "128": {
+            "positions": 8192,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "2048": {
+            "positions": 131072,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "32768": {
+            "positions": 2097152,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          }
+        }
+      },
+      {
+        "id": "completion-760",
+        "K": 760,
+        "query_words": 19000,
+        "query_tokens": 1639910,
+        "padded_positions": 2460288,
+        "successor_consistency": 0.9643684210526315,
+        "missing": 0,
+        "teacher_naming": {
+          "named_states": 753,
+          "states": 760,
+          "training_label_agreement": 0.09489059448242188,
+          "naming_positions": 262144
+        },
+        "selection_agreement": 0.08355712890625,
+        "structure_file": "completion-760.npz",
+        "structure_sha256": "0580b8292ba1ec4bb3912860aa5661ea617f2ce15d11a92bdeaf0c88d6f5a362",
+        "task_naming": {
+          "named_states": 753,
+          "states": 760,
+          "training_label_agreement": 0.09488677978515625,
+          "naming_positions": 262144
+        },
+        "task_verification": {
+          "passed": false,
+          "reason": "output counterexample",
+          "word": [
+            1,
+            3
+          ],
+          "predicted": 420,
+          "expected": 424,
+          "reachable_pairs_checked": 26
+        },
+        "teacher_verification": {
+          "passed": false,
+          "reason": "output counterexample",
+          "word": [
+            1,
+            3
+          ],
+          "predicted": 420,
+          "expected": 424,
+          "reachable_pairs_checked": 26
+        },
+        "tests": {
+          "128": {
+            "positions": 8192,
+            "task_readout_errors": 7454,
+            "teacher_readout_errors": 7463
+          },
+          "2048": {
+            "positions": 131072,
+            "task_readout_errors": 130300,
+            "teacher_readout_errors": 130299
+          },
+          "32768": {
+            "positions": 2097152,
+            "task_readout_errors": 2095604,
+            "teacher_readout_errors": 2095604
+          }
+        }
+      },
+      {
+        "id": "completion-64",
+        "K": 64,
+        "query_words": 1600,
+        "query_tokens": 145245,
+        "padded_positions": 214656,
+        "successor_consistency": 0.9625,
+        "missing": 0,
+        "teacher_naming": {
+          "named_states": 64,
+          "states": 64,
+          "training_label_agreement": 0.01470947265625,
+          "naming_positions": 262144
+        },
+        "selection_agreement": 0.0142822265625,
+        "structure_file": "completion-64.npz",
+        "structure_sha256": "0125a99c2c9ac20156c7486e1360234faea4915b04ca4488992c6174d642202d",
+        "task_naming": {
+          "named_states": 64,
+          "states": 64,
+          "training_label_agreement": 0.01470184326171875,
+          "naming_positions": 262144
+        },
+        "task_verification": {
+          "passed": false,
+          "reason": "output counterexample",
+          "word": [],
+          "predicted": 4,
+          "expected": 0,
+          "reachable_pairs_checked": 1
+        },
+        "teacher_verification": {
+          "passed": false,
+          "reason": "output counterexample",
+          "word": [],
+          "predicted": 4,
+          "expected": 0,
+          "reachable_pairs_checked": 1
+        },
+        "tests": {
+          "128": {
+            "positions": 8192,
+            "task_readout_errors": 8085,
+            "teacher_readout_errors": 8085
+          },
+          "2048": {
+            "positions": 131072,
+            "task_readout_errors": 130947,
+            "teacher_readout_errors": 130947
+          },
+          "32768": {
+            "positions": 2097152,
+            "task_readout_errors": 2096187,
+            "teacher_readout_errors": 2096187
+          }
+        }
+      }
+    ]
+  },
+  "selection": {
+    "completion": {
+      "relative": "completion-2520",
+      "strict": null
+    }
+  },
+  "radii": [
+    {
+      "radius": 0.025,
+      "K": null
+    },
+    {
+      "radius": 0.05,
+      "K": null
+    },
+    {
+      "radius": 0.1,
+      "K": 3344
+    },
+    {
+      "radius": 0.2,
+      "K": 2520
+    },
+    {
+      "radius": 0.4,
+      "K": 760
+    },
+    {
+      "radius": 0.8,
+      "K": 64
+    }
+  ],
+  "amended_coverage_control": true,
+  "frozen_selection_sha256": "e7d8e8491fc0c707abb7e8f69b41f00b9a88361beea7324b01412ac2c0c3d7eb",
+  "seconds": 32.40721893310547
+}

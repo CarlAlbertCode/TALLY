@@ -1,0 +1,51 @@
+{
+  "checkpoint": "DIST-a5d200-gated-deltaproduct-nh4-ev1-h4-sc-s12312.pt",
+  "modes": "plain",
+  "plain_max_length": 131072,
+  "task": "a5d200",
+  "group_order": 60,
+  "seed": 12312,
+  "tau": 0.5,
+  "rank_floor": 0.05,
+  "max_codebook": 8192,
+  "codebook_examples": 1024,
+  "codebook_seed": 12312,
+  "chunk": 65536,
+  "fields": [],
+  "lengths": {
+    "2048": {
+      "plain": {
+        "hits": 131027,
+        "positions": 131072,
+        "tail64_hits": 4082,
+        "tail64_positions": 4096,
+        "accuracy": 0.9996566772460938,
+        "tail64": 0.99658203125,
+        "seconds": 0.43576481599302497
+      }
+    },
+    "8192": {
+      "plain": {
+        "hits": 190215,
+        "positions": 262144,
+        "tail64_hits": 263,
+        "tail64_positions": 2048,
+        "accuracy": 0.7256126403808594,
+        "tail64": 0.12841796875,
+        "seconds": 0.24878179200459272
+      }
+    },
+    "131072": {
+      "plain": {
+        "hits": 65739,
+        "positions": 1048576,
+        "tail64_hits": 2,
+        "tail64_positions": 512,
+        "accuracy": 0.06269359588623047,
+        "tail64": 0.00390625,
+        "seconds": 0.5737187979975715
+      }
+    }
+  },
+  "inner_segment": 0
+}

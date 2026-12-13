@@ -1,0 +1,80 @@
+{
+  "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-sc-s12314.pt",
+  "certificate": "CERT-PROD-a5xa5-orbit-gdp-nh4-sc-s12314.json",
+  "task": "a5xa5",
+  "seed": 12314,
+  "inner_segment": 131072,
+  "lengths": {
+    "128": {
+      "perm": {
+        "hits": 8189,
+        "positions": 8192,
+        "tail64_hits": 4094,
+        "tail64_positions": 4096,
+        "accuracy": 0.9996337890625,
+        "tail64": 0.99951171875,
+        "seconds": 1.5588323559932178
+      },
+      "plain": {
+        "hits": 8189,
+        "positions": 8192,
+        "tail64_hits": 4094,
+        "tail64_positions": 4096,
+        "accuracy": 0.9996337890625,
+        "tail64": 0.99951171875,
+        "seconds": 0.5898563140071929
+      }
+    },
+    "8192": {
+      "perm": {
+        "hits": 262039,
+        "positions": 262144,
+        "tail64_hits": 2048,
+        "tail64_positions": 2048,
+        "accuracy": 0.9995994567871094,
+        "tail64": 1.0,
+        "seconds": 0.5103134530072566
+      },
+      "plain": {
+        "hits": 211743,
+        "positions": 262144,
+        "tail64_hits": 1116,
+        "tail64_positions": 2048,
+        "accuracy": 0.8077354431152344,
+        "tail64": 0.544921875,
+        "seconds": 0.36035765599808656
+      }
+    },
+    "131072": {
+      "perm": {
+        "hits": 1048151,
+        "positions": 1048576,
+        "tail64_hits": 512,
+        "tail64_positions": 512,
+        "accuracy": 0.9995946884155273,
+        "tail64": 1.0,
+        "seconds": 1.2291782339889323
+      },
+      "plain": {
+        "hits": 138324,
+        "positions": 1048576,
+        "tail64_hits": 0,
+        "tail64_positions": 512,
+        "accuracy": 0.13191604614257812,
+        "tail64": 0.0,
+        "seconds": 1.2350410899962299
+      }
+    },
+    "1048576": {
+      "perm": {
+        "hits": 2096364,
+        "positions": 2097152,
+        "tail64_hits": 128,
+        "tail64_positions": 128,
+        "accuracy": 0.9996242523193359,
+        "tail64": 1.0,
+        "seconds": 2.5710447559977183
+      }
+    }
+  }
+}

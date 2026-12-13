@@ -1,0 +1,22 @@
+{
+  "checkpoint": "RATE-z6b10-orbit-gdp-nh4-axis4-sc-s12312.pt",
+  "task": "z6b10",
+  "seed": 12312,
+  "group_order": 12,
+  "tokens": 3,
+  "radius": 0.25,
+  "states": 512,
+  "gate": [
+    0.9002,
+    0.9261,
+    0.9658
+  ],
+  "margin": 0.09438641053928556,
+  "epsilon": 0.36065619120156606,
+  "certified": false,
+  "cluster_cap": 512,
+  "constant_tokens": [],
+  "permutation_tokens": [],
+  "reason": "epsilon 0.3607 is not below margin/2 0.0472",
+  "seconds_cpu": 2.2342761069994594
+}

@@ -1,0 +1,426 @@
+[
+  {
+    "file": "PROOF-confirmation-PB-a5-orbit-gdp-nh4-lr1e-3-s12311.json",
+    "token_residual_max": 0.017254294348777927,
+    "half_axis_distance": 0.6097363397036231,
+    "axes": 5,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a5-orbit-gdp-nh4-lr1e-3-s12312.json",
+    "token_residual_max": 0.01558417296915022,
+    "half_axis_distance": 0.6099434586146535,
+    "axes": 5,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a5-orbit-gdp-nh4-lr1e-3-s12313.json",
+    "token_residual_max": 0.005265021101903747,
+    "half_axis_distance": 0.6118109842216674,
+    "axes": 5,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a5-orbit-gdp-nh4-lr1e-3-s12314.json",
+    "token_residual_max": 0.019819181900733132,
+    "half_axis_distance": 0.35108676082172363,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a5-orbit-gdp-nh4-lr1e-3-s12315.json",
+    "token_residual_max": 0.01911989767615249,
+    "half_axis_distance": 0.608646634039876,
+    "axes": 5,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a6-orbit-gdp-nh4-lr1e-3-s12311.json",
+    "token_residual_max": 0.010143859238688567,
+    "half_axis_distance": 0.629842915574802,
+    "axes": 6,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a6-orbit-gdp-nh4-lr1e-3-s12312.json",
+    "token_residual_max": 0.011475680712503645,
+    "half_axis_distance": 0.6307138573543171,
+    "axes": 6,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a6-orbit-gdp-nh4-lr1e-3-s12313.json",
+    "token_residual_max": 0.01710925155874487,
+    "half_axis_distance": 0.6301469903327986,
+    "axes": 6,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a6-orbit-gdp-nh4-lr1e-3-s12314.json",
+    "token_residual_max": 0.014042054154092284,
+    "half_axis_distance": 0.6305889014172879,
+    "axes": 7,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a6-orbit-gdp-nh4-lr1e-3-s12315.json",
+    "token_residual_max": 0.01605259559923348,
+    "half_axis_distance": 0.6307276742978661,
+    "axes": 6,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a7-orbit-gdp-nh4-lr1e-3-s12311.json",
+    "token_residual_max": 0.009192758814031005,
+    "half_axis_distance": 0.6436654770826254,
+    "axes": 7,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a7-orbit-gdp-nh4-lr1e-3-s12312.json",
+    "token_residual_max": 0.011210716159198757,
+    "half_axis_distance": 0.6431640435360425,
+    "axes": 7,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a7-orbit-gdp-nh4-lr1e-3-s12313.json",
+    "token_residual_max": 0.012126232545370165,
+    "half_axis_distance": 0.6429716194095146,
+    "axes": 7,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a7-orbit-gdp-nh4-lr1e-3-s12314.json",
+    "token_residual_max": 0.019036586440135717,
+    "half_axis_distance": 0.6421469042932555,
+    "axes": 7,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a7-orbit-gdp-nh4-lr1e-3-s12315.json",
+    "token_residual_max": 0.01557679416597431,
+    "half_axis_distance": 0.6437558502806285,
+    "axes": 7,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-s5-orbit-gdp-nh4-lr1e-3-s12311.json",
+    "token_residual_max": 0.026004517380628905,
+    "half_axis_distance": 0.4035589624193647,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-s5-orbit-gdp-nh4-lr1e-3-s12312.json",
+    "token_residual_max": 0.03686220373784949,
+    "half_axis_distance": 0.4003821484631539,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-s5-orbit-gdp-nh4-lr1e-3-s12313.json",
+    "token_residual_max": 0.01860478514701134,
+    "half_axis_distance": 0.40400129481522573,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-s5-orbit-gdp-nh4-lr1e-3-s12314.json",
+    "token_residual_max": 0.009357111981775627,
+    "half_axis_distance": 0.40641464693143076,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-s5-orbit-gdp-nh4-lr1e-3-s12315.json",
+    "token_residual_max": 0.02268404661685182,
+    "half_axis_distance": 0.40582000486965863,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-scale-PB-a8-orbit-gdp-nh4-lr1e-3-s12311.json",
+    "token_residual_max": 0.01510639181148953,
+    "half_axis_distance": 0.6531490191464016,
+    "axes": 8,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-scale-PB-a8-orbit-gdp-nh4-lr1e-3-s12312.json",
+    "token_residual_max": 0.011801188159902009,
+    "half_axis_distance": 0.6531577545134342,
+    "axes": 8,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-scale-PB-a8-orbit-gdp-nh4-lr1e-3-s12313.json",
+    "token_residual_max": 0.006722424850888802,
+    "half_axis_distance": 0.6533201403806301,
+    "axes": 8,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-scale-PB-s8-orbit-gdp-nh4-lr1e-3-s12311-B32.json",
+    "token_residual_max": 0.004845628111979768,
+    "half_axis_distance": 0.6540121249382038,
+    "axes": 8,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-scale-PB-s8-orbit-gdp-nh4-lr1e-3-s12312-B32.json",
+    "token_residual_max": 0.0011876678876097833,
+    "half_axis_distance": 0.6544531578879985,
+    "axes": 8,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-self-supervised-DIST-a5d200-orbit-gdp-nh4-ssc-s12312.json",
+    "token_residual_max": 0.023384104326925982,
+    "half_axis_distance": 0.35138007942298655,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-self-supervised-DIST-a5d200-orbit-gdp-nh4-ssc-s12315.json",
+    "token_residual_max": 0.002850128865958951,
+    "half_axis_distance": 0.35587288521553534,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-self-supervised-PB-a5-orbit-gdp-nh4-ssc-lr1e-3-s12311.json",
+    "token_residual_max": 0.011560782716688499,
+    "half_axis_distance": 0.6105999985721919,
+    "axes": 5,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-DIST-a5d200-orbit-gdp-nh4-sc-s12311.json",
+    "token_residual_max": 0.024757761060456237,
+    "half_axis_distance": 0.3485176831796799,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-DIST-a5d200-orbit-gdp-nh4-sc-s12312.json",
+    "token_residual_max": 0.026158354533860537,
+    "half_axis_distance": 0.34828044872855723,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-DIST-a5d200-orbit-gdp-nh4-sc-s12314.json",
+    "token_residual_max": 0.025647641654608734,
+    "half_axis_distance": 0.3483221480732167,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-DIST-a5d200-orbit-gdp-nh4-sc-s12318.json",
+    "token_residual_max": 0.023651460855112678,
+    "half_axis_distance": 0.3486235548941745,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-DIST-a5d200-orbit-gdp-nh4-sc-s12320.json",
+    "token_residual_max": 0.020001569883869683,
+    "half_axis_distance": 0.34979222839450363,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-DIST-a5d200-orbit-gdp-nh4-sc-s12325.json",
+    "token_residual_max": 0.023872076608453092,
+    "half_axis_distance": 0.348831230413639,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-DIST-s5d200-orbit-gdp-nh4-sc-s12311.json",
+    "token_residual_max": 0.09715385816057633,
+    "half_axis_distance": 0.40583086701875615,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-DIST-s5d200-orbit-gdp-nh4-sc-s12312.json",
+    "token_residual_max": 0.028801258931919545,
+    "half_axis_distance": 0.4037067888296124,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-DIST-s5d200-orbit-gdp-nh4-sc-s12313.json",
+    "token_residual_max": 0.018120411225802862,
+    "half_axis_distance": 0.40349933924874304,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-PB-a5-orbit-gdp-nh4-sc-lr1e-3-s12311.json",
+    "token_residual_max": 0.014281542678951459,
+    "half_axis_distance": 0.60909244574366,
+    "axes": 5,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-PB-a5-orbit-gdp-nh4-sc-lr1e-3-s12312.json",
+    "token_residual_max": 0.0036767140570291975,
+    "half_axis_distance": 0.611774209568406,
+    "axes": 5,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-PB-a5-orbit-gdp-nh4-sc-lr1e-3-s12313.json",
+    "token_residual_max": 0.003888764203281149,
+    "half_axis_distance": 0.6113763682488055,
+    "axes": 5,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-PB-a6-orbit-gdp-nh4-sc-lr1e-3-s12311.json",
+    "token_residual_max": 0.007720834473889001,
+    "half_axis_distance": 0.6316093217431085,
+    "axes": 6,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-PB-a6-orbit-gdp-nh4-sc-lr1e-3-s12312.json",
+    "token_residual_max": 0.005379568242819257,
+    "half_axis_distance": 0.6317713094491719,
+    "axes": 6,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-PB-a7-orbit-gdp-nh4-sc-lr1e-3-s12311.json",
+    "token_residual_max": 0.09959598346619328,
+    "half_axis_distance": 0.6423967934211622,
+    "axes": 9,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-PB-a7-orbit-gdp-nh4-sc-lr1e-3-s12312.json",
+    "token_residual_max": 0.010329040044701471,
+    "half_axis_distance": 0.35085857795497644,
+    "axes": 35,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-PB-s5-orbit-gdp-nh4-sc-lr1e-3-s12311.json",
+    "token_residual_max": 0.014276982687763076,
+    "half_axis_distance": 0.40544313977039537,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-PB-s5-orbit-gdp-nh4-sc-lr1e-3-s12312.json",
+    "token_residual_max": 0.029421019642073498,
+    "half_axis_distance": 0.4025595551413058,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-PROD-a5xa5-orbit-gdp-nh4-sc-s12311.json",
+    "token_residual_max": 0.005361736108470353,
+    "half_axis_distance": 0.6112710782454746,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-PROD-a5xa5-orbit-gdp-nh4-sc-s12312.json",
+    "token_residual_max": 0.007559337271259113,
+    "half_axis_distance": 0.610739164313426,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-PROD-a5xa5-orbit-gdp-nh4-sc-s12314.json",
+    "token_residual_max": 0.0236895843532883,
+    "half_axis_distance": 0.6086062527620212,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-PROD-a5xa5-orbit-gdp-nh4-sc-s12315.json",
+    "token_residual_max": 0.013803718031790558,
+    "half_axis_distance": 0.6107652146625078,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-PROD-a5xa5-orbit-gdp-nh4-sc-s12316.json",
+    "token_residual_max": 0.01055146278753554,
+    "half_axis_distance": 0.6117360887499859,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-PROD-a5xa5-orbit-gdp-nh4-sc-s12317.json",
+    "token_residual_max": 0.014726351255385947,
+    "half_axis_distance": 0.6118696823066553,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  {
+    "file": "PROOF-state-collapse-PROD-a5xa5-orbit-gdp-nh4-sc-s12320.json",
+    "token_residual_max": 0.0141449896987316,
+    "half_axis_distance": 0.6116097665999266,
+    "axes": 10,
+    "non_injective_tokens": 0,
+    "certified": true
+  }
+]

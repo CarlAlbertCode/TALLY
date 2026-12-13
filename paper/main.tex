@@ -1,0 +1,1406 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[letterpaper,textwidth=6in,textheight=9in,centering]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usepackage[round,authoryear,sort]{natbib}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{enumitem}
+\usepackage{array}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\usepackage{float}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={TALLY: Learned Approximately, Proved Exactly},
+  pdfauthor={Carlo Alberto Cacopardo},
+  pdfsubject={Finite group state tracking in recurrent neural networks},
+  pdfkeywords={state tracking, linear recurrent networks, length generalization, orthogonal transitions, group word problems, certified computation, formal verification, DeltaProduct}
+}
+\usepackage[capitalise,noabbrev]{cleveref}
+
+\newtheorem{proposition}{Proposition}
+\input{generated/numbers.tex}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}
+\setlength{\bibsep}{4pt plus 1pt}
+\setlength{\emergencystretch}{1em}
+\raggedbottom
+
+\title{\bfseries TALLY: Learned Approximately, Proved Exactly}
+\author{Carlo Alberto Cacopardo\\[3pt]\normalsize Independent Researcher}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A recurrent network can learn the rules for rearranging five objects and still lose track of
+their order on a long sequence. Finite groups make it possible to check the arrangement after
+every move. TALLY adds an eight dimensional state to gated DeltaProduct. Each move applies an
+orthogonal transformation to this state. Across twenty matched runs, pooled median accuracy on the last
+64 positions rises from 0.014 to 0.989 at $16\times$ the training length, then falls on longer
+sequences. The transformations obey the group relations only approximately. Clustering their
+products on unlabelled sequences recovers the group action.
+A calculation using the frozen operators and this action predicts the mean squared error in the
+state with 3.1\% mean relative discrepancy across 120 combinations of checkpoint and length.
+An experiment on three $A_5$ and three $S_5$ models varies the operator error while keeping
+the initial state and readout fixed. The test reads the answer directly from the added state.
+With larger errors, accuracy first falls below 90\% at a shorter tested length. Smaller
+errors delay the drop or keep accuracy above the threshold through the last test.
+With exact discrete updates, the networks make no errors across 83,886,080 positions at length 1,048,576.
+Finite checks prove 53 extracted machines and their readouts correct on every
+input at every length. The original neural decoder has no such guarantee. A second repair fits the continuous
+updates to the recovered transitions and keeps the neural decoder fixed. Of 528 streams of
+16,384 tokens, 487 have no errors after this repair, up from 10. On the remaining 41 streams, the added
+state gives the right answer throughout. The decoder can still give different answers for paths
+that lead to the same arrangement.
+\end{abstract}
+
+\section{Introduction}
+Consider a trained network given the same move over and over. The move cycles three of five
+objects, so every third step should put all five back where they started. Reading the tracking state
+directly gives the right answer at step 192 and the wrong one at step 384. Yet the matrices that produced
+the error still contain enough information to recover the
+correct cycle.
+
+I had expected orthogonal updates to prevent drift (Appendix~\ref{app:history}). An orthogonal
+update preserves the length of a vector, but it can still turn the vector through the wrong angle.
+Imagine the hand of a clock moving slightly less than one hour each time you press a button.
+After twelve presses it falls just short of its starting point. Each trip around the dial adds
+to the discrepancy.
+
+Did the network learn the wrong rule, or did it learn a rule that it could follow only for a
+while? I chose finite groups because the correct answer is known at every step. That makes it
+possible to trace where the network starts to go wrong.
+
+The moves are easy to program by hand. The challenge is to recover them from a network that makes
+mistakes. Earlier work showed that a finite machine extracted
+from a recurrent network can outperform the network itself \citep{wang2018empirical}. TALLY uses the rules
+recovered from each network to measure how far that network drifts.
+
+TALLY adds an eight dimensional state to gated DeltaProduct. Each move carries this state to its
+next position by an orthogonal transformation. This extra recurrence is the \emph{transport}.
+The models train on sequences of 128 moves. At length 2,048, adding the transport raises pooled
+median accuracy on the final 64 positions from \NPooledBase{} to \NPooledOrbit{} across twenty
+matched runs. Accuracy still falls at longer lengths.
+
+In all twenty models, sequences with the same effect tend to produce similar matrices.
+These form clusters without task labels. Once fixed, the clusters multiply just as the
+elements of the task group do (Figure~\ref{fig:overview}).
+
+Each cluster gives a reference position for the state. For a given input distribution, the learned
+operators and these positions predict the mean squared distance from the correct position. In six frozen
+models, changing the size
+of the error in the operators moves the drop in accuracy earlier or later, even with the starting
+state and readout fixed.
+
+Replacing the approximate updates with discrete transitions restores the cycle in the opening
+example. For \NProvedN{} extracted machines and their readouts, checking every possible next move
+and answer establishes correctness at every length. The neural decoder can still make mistakes.
+Section~\ref{sec:later} follows two paths to the same arrangement to find out which parts of the
+network remember the difference.
+
+\begin{figure}[t]
+\centering
+\fbox{\begin{minipage}[c][1.3cm][c]{0.27\linewidth}\centering
+\textbf{Trained model}\\Approximate updates\\Neural task output
+\end{minipage}}
+\hfill$\longrightarrow$\hfill
+\fbox{\begin{minipage}[c][1.3cm][c]{0.27\linewidth}\centering
+\textbf{Recovered action}\\Finite token maps\\Frozen candidate
+\end{minipage}}
+\hfill$\longrightarrow$\hfill
+\fbox{\begin{minipage}[c][1.3cm][c]{0.27\linewidth}\centering
+\textbf{Verified executor}\\Integer updates\\Checked output table
+\end{minipage}}
+\caption{How TALLY recovers and checks a machine. Training uses task labels. Extraction uses the
+frozen weights, unlabelled words and numerical thresholds. The candidate is frozen and hashed
+before the checker compares its start, transitions and outputs with the task. Some readouts also
+use task labels to name the fixed states.}\label{fig:overview}
+\end{figure}
+
+\section{Task, model and evaluation}
+\label{sec:setting}
+\paragraph{Two moves.} Number five positions from 0 to 4. Move $a$ cycles positions
+$0\to1\to2\to0$. Move $b$ cycles $2\to3\to4\to2$. Applying $a$ then $b$ takes the object at 1 to position
+3. Reversing the order takes it to position 2. The network has to report the arrangement of \emph{all}
+five objects after every move. A move is a token, a sequence is a word and its first $t$ tokens
+form a prefix.
+
+\paragraph{Task.} The moves generate $A_5$, the 60 even permutations of five objects. In general,
+$A_n$ contains the even permutations of $n$ objects and $S_n$ contains all permutations.
+For a group $G$ with generators $g_1,\ldots,g_k$, the alphabet is $\Sigma=\{1_G,g_1,\ldots,g_k\}$.
+The identity token $1_G$ leaves the state unchanged. The label after $t$ tokens names the
+permutation $x_t\cdots x_1$, with $x_1$ applied first. The main tasks use $A_5,S_5,A_6,A_7$ (60--2,520
+elements). Two larger tasks use
+$A_8,S_8$ (20,160 and 40,320) to test how the method scales. Product tasks track two components together.
+Distractor tokens leave the state unchanged
+and reset tokens send it to a specified state (Appendix~\ref{app:protocol}).
+
+\paragraph{Architecture.} The baseline is a two layer gated DeltaProduct \citep{siems2025deltaproduct}
+of width 64, with four heads, four Householder updates per token in each layer and negative
+eigenvalues enabled. TALLY keeps this mixer and its learned update and forget gates. A separate
+transport in each layer applies two reflections per token. Each reflection flips one component
+of the state along a learned direction $w$ and leaves the perpendicular components alone.
+For layer input $h_t$, let $z_t=\operatorname{LayerNorm}(h_t)$. The update is
+\begin{equation}
+s_t=Q(z_t)s_{t-1},\qquad Q(z)=H(u(z))H(v(z)),\qquad
+H(w)=I-2\frac{ww^\top}{\lVert w\rVert^2}.\label{eq:transport}
+\end{equation}
+Here $s_t\in\mathbb R^8$, $s_0$ is a learned normalised vector, and an affine map of $z_t$ produces $u$ and $v$.
+The mixer receives $h_t+W\,\operatorname{LayerNorm}(s_t)+b$, with learned $W$ and $b$.
+The two reflections in the transport are separate from the mixer's four updates. In the group experiments
+the transport has no learned scalar gate. Together the two transports add \NTransportParams{} parameters
+(\NTransportParamPct\% on $A_5$).
+
+At the first layer (layer 0), the transport head has neither positional embeddings nor a context
+convolution. Each occurrence of a token $a$ therefore gives the same operator $Q(a)$. Extraction and
+verification use this first transport. At the next layer the operator can depend on the preceding tokens.
+
+The coefficient $\beta$ in Table~\ref{tab:transport} defines
+$H_\beta(w)=I-\beta ww^\top/\lVert w\rVert^2$.
+Equation~(\ref{eq:transport}) uses $\beta=2$. The $\beta=1.99$ control changes only this coefficient.
+
+\paragraph{Reading the state.} There are two ways to get an answer. In the full network the state
+passes through the mixer and later layers before the neural decoder gives its answer. A direct
+readout compares the transport state with one reference vector per class, called a prototype.
+The closest prototype gives the answer. This readout stays fixed when the operators change.
+Finite verification also uses a prototype readout. Full network accuracy is reported separately.
+
+\paragraph{Parallel execution.} Matrix multiplication is associative, so a parallel scan can compute all prefix products
+ \citep{hillis1986}. The doubling scan has logarithmic depth and $O(T\log T)$ work.
+For nonzero vectors the Householder products preserve norms in exact arithmetic. The code uses floating
+point normalisation with a small norm floor. Even in exact arithmetic, a product of learned reflections
+can miss the group relation it should satisfy.
+
+\paragraph{Protocol.} Each of $A_5,S_5,A_6,A_7$ has five matched pairs of models. The baseline
+and TALLY train on the same 20,000 words of length 128 for twelve epochs. Both use AdamW,
+batches of 64 and a cosine schedule starting at $10^{-3}$. The larger $S_8$ runs use batches
+of 32 to fit in memory. Only validation loss at length 128 determines which checkpoint to keep.
+
+Accuracy covers either all positions or the last 64 positions of each word (final 64).
+The pooled median treats each run as one observation. At length 128, the baseline reaches at least 99\%
+final 64 accuracy in 19/20 runs (5/5 on $A_5$, 4/5 on $S_5$, 5/5 on $A_6$ and 5/5 on $A_7$).
+Appendix~\ref{app:protocol} explains how the seeds determine the samples and how to extract the machine
+and build its readout.
+
+\begin{table}[t]\centering
+\caption{Median accuracy on the final 64 positions at $16\times$ training length. The last column of the
+upper panel is at $64\times$. Each task uses five seeds. A run fits if it reaches at least 99\% on the
+final 64 positions at length 128. TALLY improves on DeltaProduct in \NPairsWon{} matched pairs at $16\times$.
+Changing $\beta$ to 1.99 leaves the parameter count unchanged. All twenty controls fit, yet their median
+accuracy at $16\times$ is 0.024. Only 6/20 LSTM runs fit, so that comparison cannot isolate
+extrapolation.}\label{tab:transport}
+\input{generated/tab_transport.tex}
+\par\medskip
+\input{generated/tab_controls.tex}
+
+\end{table}
+
+\section{Recovering structure and measuring execution error}
+\label{sec:analog}
+\paragraph{Recovering the group.}
+The words $a$ and $aaaa$ have the same effect since $a^3$ returns every object to its start.
+Their learned matrices need not agree, especially along directions the state hardly visits.
+On unlabelled words of length 128, the second moment of the layer 0 states has
+3--6 dominant directions. The corresponding eigenvectors form the columns of $V$. Each operator can move a state
+slightly outside this subspace. The size of that displacement measures how close the subspace is
+to being invariant.
+
+The restricted prefix products $V^\top Q(x_t)\cdots Q(x_1)V$ form tight clusters. The first unassigned
+product becomes a cluster centre. All remaining products within a fixed
+Frobenius radius of that centre join the cluster. The procedure repeats until every product has
+a cluster. The radius is set before clustering. The number of clusters follows from the data.
+At radius 0.5 all twenty confirmation models give exactly $|G|$ clusters. At radii 0.25, 0.5 and 1.0,
+respectively
+17/20, 20/20 and 20/20 codebooks pass the closure check with the task size. This sweep measures
+sensitivity on these tasks. Earlier exploration may have
+influenced the choice of 0.5.
+
+The count alone could be a coincidence. A stronger test names each cluster by its most
+frequent task label and checks how the clusters multiply. In \NReprIso{} models the names give a bijection
+that preserves all
+$|G|^2$ products. In \NReprStandard{} the character matches the standard representation. The other
+two matches are the three dimensional irreducible representation of $A_5$ and the standard plus
+trivial representation of $A_6$.
+
+\paragraph{Predicting accumulated error.}
+The words $a$ and $aaaa$ should take the state to the same point. How far does it stray?
+Let $g$ index a discrete state, $g_t$ be its value after $t$ inputs and $c_g$ be the continuous
+vector reconstructed from $g$. For the state $s_t$ of the frozen network's first transport,
+the mean squared deviation is
+$D_t=\mathbb E\lVert s_t-c_{g_t}\rVert^2$.
+
+Many words lead to the same $g_t$. For each endpoint the calculation tracks two quantities. One is the
+probability of reaching
+it. The other is the mean of $s_t$ for words that reach it, weighted by that probability. Together with
+the overall second moment of $s_t$, these quantities determine $D_t$. A recursion updates them
+one token at a time from the frozen operators, recovered transitions and input distribution
+(Appendix~\ref{app:defect}). The calculation fits no parameters to the evaluation words and
+allows errors at successive steps to depend on one another.
+
+Across ten $A_5/S_5$ checkpoints and twelve lengths the mean relative discrepancy between predicted and
+measured $D_t$ is 3.1\% (\cref{fig:defect}). It is 2.9\% over 24 further combinations of checkpoint and
+length with a fixed nonuniform input distribution. Whether a deviation changes the answer also depends
+on its direction relative to the readout boundary. Predicting when accuracy will fall is harder
+(Appendix~\ref{app:defect}).
+
+\paragraph{Changing the defect.}
+If these small errors help cause the accuracy loss, making them smaller should delay it.
+The test uses three $A_5$ and three $S_5$ checkpoints. For each token, let $R_a$ be an
+exact orthogonal action aligned with the learned one. The modified update is $Q_a(\eta)=R_a\exp(\eta
+E_a)$, where $E_a$ is the matrix logarithm of
+$R_a^\top\operatorname{polar}(Q_a)$. At $\eta=0$ the update is exact. At $\eta=1$ it is
+the polar projection of the learned operator. The calculation uses float64. The largest polar correction
+is below $4\times10^{-7}$ in Frobenius norm. Halving or doubling $\eta$ scales the logarithmic defect
+$E_a$. A matrix distance need not change by the same factor.
+
+Within each checkpoint, the starting state, nearest orbit readout and sampled words stay fixed. On the first
+$A_5$ model, transport accuracy first falls below 90\% at a sampled length of 8,192. Halving the
+defect moves this crossing to 32,768 and doubling it moves it to 2,048. The ordering holds across
+all six models (\cref{fig:defect}). At half the defect one model stays above the threshold through 32,768.
+The exact action gives no errors through 32,768 in any of the six.
+
+Could motion in the unused directions explain the effect? A control on two checkpoints removes
+these coordinates and repeats the experiment inside the recovered task subspace. The change
+to the isolated transport leaves the sampled crossings unchanged on both checkpoints.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{figures/revision-mechanism.pdf}
+\caption{(a) Predicted and measured mean squared state error for ten checkpoints at twelve lengths, with
+256 words per estimate. (b) First sampled length at which transport accuracy falls below 90\% for three
+$A_5$ and three $S_5$ checkpoints. Each line keeps the start and readout fixed. Two pairs of curves coincide.
+An upward triangle marks a run still above the threshold at 32,768. The exact actions make no errors through
+that length. Both panels use the transport directly.}\label{fig:defect}
+\end{figure}
+
+\paragraph{Why the input sequence matters.}
+In the opening example, every three copies of $a$ should return the state to the same point.
+The errors on successive returns can therefore point in much the same direction. On two frozen
+checkpoints, doubling the number of repetitions roughly quadruples
+the squared deviation at first. Later the deviation oscillates.
+
+The transport gives a wrong answer at 384 tokens on $A_5$ and at 192 on $S_5$. On uniform random words
+the same models first fall below 90\% accuracy at sampled lengths of 8,192 and 4,096. These numbers
+answer different questions. One repeated word suffices to exhibit an error, whereas the random test
+measures how often errors occur. Appendix~\ref{app:endpoints} uses the direction of the error and
+the fixed readout to predict which repeated words end in a wrong answer on held out checkpoints.
+
+\section{Compiling approximate structure into exact execution}
+\label{sec:certify}
+\paragraph{Codebook execution.} On the recovered subspace, three copies of $a$ give a product near the identity.
+The scan can return the identity itself if it has a list of allowed updates to choose from.
+To build this list, average the operators in each cluster and project each average onto the
+orthogonal group. The resulting matrices $C_1,\ldots,C_n$ form a codebook.
+The scan replaces each token matrix by its nearest entry and rounds every product back to the codebook.
+For three successive moves the scan might combine the first two before the third
+or the last two before the first. The criterion below ensures that both orders give the same entry.
+
+\begin{proposition}[Closure certificate]\label{prop:closure}
+Let $C_1,\ldots,C_n$ be distinct orthogonal matrices, let
+$m=\frac12\min_{i\ne j}\lVert C_i-C_j\rVert_F$, and let
+$c=\max_{i,j}\min_k\lVert C_iC_j-C_k\rVert_F$.
+If $c<m/2$, nearest codebook multiplication $i\circ j$ is associative and cancellative. Thus it defines a finite
+group, and any parenthesisation computes the same discrete prefix product.
+\end{proposition}
+\begin{proof}
+Orthogonal multiplication preserves Frobenius distance. Each of
+$C_{(i\circ j)\circ k}$ and $C_{i\circ(j\circ k)}$ is within $2c$ of $C_iC_jC_k$.
+Their distance is at most $4c<2m$, so they are the same entry. If $i\circ j=i\circ k$, then
+$\lVert C_j-C_k\rVert_F=\lVert C_iC_j-C_iC_k\rVert_F\le2c<2m$, hence $j=k$;
+right cancellation follows similarly. A finite nonempty associative cancellative set is a group.
+\end{proof}
+
+The proof uses exact arithmetic. The implementation measures distances in floating point without interval
+bounds.
+For each of the twenty confirmation codebooks the closure residual is at most one ninth of the threshold.
+All twenty pass with $|G|$ entries. The closure check uses no task labels. A separate check establishes
+which task the group implements.
+
+At length 131,072 the pooled median accuracy of the unaltered networks on the last 64 positions is
+\NPlainMedian{}.
+With codebook snapping the full networks make no errors at any of \NRegenPositions{} evaluated positions
+at length 1,048,576. This is a test of the complete network at a finite length.
+Appendix~\ref{app:more} reports the sensitivity and corruption checks.
+
+\paragraph{Compact signed permutation execution.} A codebook must cover the group, and checking closure
+means looking up the nearest entry for each of $|G|^2$ matrix products. An alternative is to track a few
+directions and how each move rearranges them.
+The search looks for a frame $P=[p_1,\ldots,p_m]$ spanning the selected subspace. Each token should map $p_j$
+near $\sigma_{a,j}p_{\pi_a(j)}$, where $\sigma_{a,j}\in\{-1,1\}$ and $\pi_a$ is a permutation.
+Acceptance requires a bijection of axes and residual below half the signed axis separation.
+The accepted integer maps define an exact finite group of signed permutations.
+
+The executor composes the signed permutations and applies the result to the fixed frame coordinates
+$c_0=P^\dagger V^\top s_0$. The state stays in these coordinates until the final reconstruction in floating point. This matters for an overcomplete approximate frame. The test proves exact composition
+of the discrete maps but cannot by itself establish an exact linear representation in the original
+subspace. Section~\ref{sec:proof} checks task correctness independently.
+
+For all twenty confirmation models, 5--10 axes suffice. Search and checking take
+\NFrameSecLo--\NFrameSecHi{} CPU seconds, rising to \NScaleSecLo--\NScaleSecHi{} seconds in the $A_8,S_8$
+checks. These timings give no general bound on how search scales. With frame execution the full networks
+make \NFrameExecWrong{} errors in \NFrameExecPositions{} tested positions, all in one $A_7$ model.
+
+The two extraction methods sometimes disagree. Among the nonorthogonal $\beta=1.99$ controls,
+\NBetaFrameCertified{} admit a frame despite failing codebook certification. Their full networks make
+\NBetaFrameExecWrong{} errors in \NBetaFrameExecPositions{} positions. Orthogonal training helps, but
+frame recovery can succeed without it.
+
+\paragraph{Installing the executor.} A straight through layer uses the certified maps in its forward pass
+and the
+continuous transport for gradients \citep{bengio2013ste}. After 400 fine tuning steps
+(\NExactSecLo--\NExactSecHi{}
+seconds), \NExactCount{} confirmation models retain accuracy 1.000 at length 128 and make no errors in the
+million token evaluation. The layer still executes the discrete maps at inference. Training this layer
+from scratch gives a different result. Across five $A_5$ seeds the layer learns \NScratchStates{} transport
+states, or \NScratchCollapseLo--\NScratchCollapseHi{} with the auxiliary loss below. Neither experiment
+establishes recovery of the 60 state task.
+
+\section{Encouraging the transport to carry the task}
+\label{sec:collapse}
+Both methods rely on the transport carrying enough information to distinguish the task states.
+A model can answer correctly even if its transport tracks only part of the task. For example, on
+$A_5\times A_5$ the answer depends on two components with 60 possible values each. Five of six fitted
+models trained in the usual way yield a certificate for just one component, or 60 of the 3,600 states.
+The sixth gives no certificate. On $A_5$ with 200 distractors, none of ten runs with standard or
+identity initialisation certifies the full task.
+
+The output loss leaves later layers free to supply missing information. It also allows two prefixes
+with the same target to leave the transport in different states. An additional loss trains the transport
+itself to group prefixes by their answers.
+
+\paragraph{Prototype loss.} For states $s_t$ and labels $y_t$, let $c_k$ be the mean state of class $k$ in
+the batch. The following loss has weight one and adds no learned parameters.
+\begin{equation}
+\mathcal L_{\mathrm{collapse}}=-\frac1N\sum_t\log
+\frac{\exp(-\lVert s_t-c_{y_t}\rVert^2/\tau)}
+{\sum_{k\in\mathcal K_B}\exp(-\lVert s_t-c_k\rVert^2/\tau)},\qquad\tau=0.1.
+\label{eq:collapse}
+\end{equation}
+$\mathcal K_B$ contains classes present in the batch, and gradients propagate through their means.
+The objective is related to prototypical networks and centre losses \citep{snell2017prototypical,wen2016center}.
+The loss favours states close to their own class mean and far from other class means. A constant
+state incurs a loss of $\log|\mathcal K_B|$ and can be a stationary point. The checks after training still
+have to establish that different classes have distinct states and that the transitions form the required
+group.
+
+\begin{table}[t]\centering
+\caption{Original cohorts with label based prototype loss. For distractor tasks, success requires the full
+task state count and every distractor's certified map to be the identity. Standard product training
+certifies only
+one 60 state factor in 5/6 fitted runs. The other run gives no certificate.}\label{tab:collapse}
+\input{generated/tab_collapse.tex}
+
+\end{table}
+
+\paragraph{Products and distractors.} With the prototype loss, \NProdCarried{} runs on $A_5\times A_5$
+certify all 3,600 states. The full networks with frame execution also succeed in the million token tests.
+A distractor must leave every state unchanged in the discrete machine. The learned operators only
+approximate the identity. Table~\ref{tab:collapse} reports the counts. Appendix~\ref{app:auxiliary}
+gives the distances and rank controls.
+
+Why did all three fitted $A_5\times\mathbb Z_7$ models fail the frame search? The original weights were
+unavailable, so I trained three new models from the recorded configurations. Frame search
+failed again on all three. On those same checkpoints the default codebook recovered all 420 states,
+and every transition and output passed the finite check.
+
+The frame search missed directions in a plane where the operators act by rotation. The unlabelled
+codebook gives an estimate of this plane. Adding starting directions in that plane let the
+search find frames for all three models without retraining. The task specification supplied
+output names only after each action was fixed. In these three new runs the search missed
+structure that was already there. The cause of other product and distractor failures remains
+open (Appendix~\ref{app:boundaries}).
+
+\paragraph{What the loss changes.} Even with the loss, continuous accuracy on the pure group tasks
+at length 131,072 ranges from 0.00 to 0.29. A separate test applied the same loss to layer 0 of the
+baseline without the transport. On the distractor task, two of three runs improved to 0.98 and 0.997
+at $16\times$ training length. By 131,072 all three scored at most \NControlMaxAtOneThirtyOneK{}.
+Direct state supervision can help even without the transport, but the gain here was temporary.
+
+On the distractor tasks, the neural decoder sometimes gives a wrong answer even when the
+transport runs exactly. The correctness check below therefore reads the transport directly.
+
+\paragraph{Using the model's predictions.}
+The model's own confident predictions can take the place of labels in the prototype loss. This succeeds in
+\NGatedConfProd{}
+product and \NGatedConfDist{} distractor runs. The ordinary output loss still uses labels. The extracted
+machines undergo the same checks against the task. Appendix~\ref{app:auxiliary} also covers
+delayed auxiliary training, text distractors and larger models.
+
+\section{Matched extraction and readout construction}
+\label{sec:matched}
+Can the network's answers alone reveal the same machine? The comparison uses the same nine earlier
+checkpoints and varies what each method can see. There are three each for $A_5,A_6,A_7$.
+These checkpoints use two Householder updates in the inner mixer. The models in Table~\ref{tab:transport}
+use four.
+
+Operator recovery reads the token matrices. State clustering sees the eight dimensional transport
+states produced by those matrices. A black box extractor sees only the network's outputs. Each method gets
+the same short words to name states, a separate common set of words to select a candidate,
+and the same final checker.
+
+Each state takes the name the network predicts most often for it. Each method then compares
+the complete candidates with the network on the selection words. It picks the smallest candidate whose
+agreement is within two tenths of a percentage point of the best for that method. No task labels enter
+the choice of transitions or size. Once the machine is fixed, a second readout uses task labels
+on the same naming words. A machine with redundant states can pass every check. A machine of
+exactly the right size can give wrong answers. The earlier comparison used different rules
+for both selection and naming, so it cannot isolate the effect of changing the readout.
+
+The tolerant black box method queries each prefix with the same continuations and groups prefixes
+that give similar output patterns. When it reaches a new state, it adds a representative prefix and
+queries its extensions by one token. For each state and token it takes the most frequent observed
+successor. The implementation in \texttt{tools/robust\_extract.py} limits the number of closure rounds
+and omits the equivalence query loop. Appendix~\ref{app:matched} gives the settings and describes
+the separate comparison with the published AALpy $L^*$ learner, which processes counterexamples.
+
+\input{generated/revision_comparison.tex}
+
+\section{Finite verification of unbounded correctness}
+\label{sec:proof}
+A million repetitions of $a$ cannot test what happens if $b$ comes next.
+The recovered machine has finitely many states, so the checker can try every move from every
+reachable state. The token maps and the integer tables of transitions and outputs are fixed
+before this check. The proof record contains hashes of the checkpoint and certificate.
+
+Let $\mathcal S$ be the finite set reached from the start coordinates by certified token maps $f_a$.
+The readout $r$ chooses the nearest prototype. Its prototypes come from exact executor states on words of
+the training length.
+The task is specified independently by a transition table $\delta$, start state $e$ and output map $\ell$.
+
+\paragraph{Finite state correctness.}
+The checker starts with the two initial states. At each pair it compares the answers and follows
+every token in both machines. It processes each pair once. If the checks pass, induction gives
+agreement after every prefix. Appendix~\ref{app:verification} gives the proof.
+
+For the core cohort the checker requires a one to one match between reachable executor and task states.
+This gives a finite bisimulation \citep{milner1989}. Checking it takes at most
+$|\mathcal S||\Sigma|$ transitions and one output per state. The matched comparison allows
+several executor states per task state.
+
+\paragraph{Where arithmetic matters.}
+Signed permutations rearrange fixed coordinates and change signs without accumulating rounding error.
+The revised checker compares the stored float64 tuples exactly, rejects malformed token maps and never
+merges nearby states by tolerance. Selecting the subspace, finding clusters and frames, reconstructing
+vectors and assigning the nearest prototype all involve numerical choices. The checker records the margins
+of these assignments. Different hardware or kernels need not reproduce every choice.
+
+Once exported, the integer tables run by indexing alone. The guarantee covers these tables and their
+checked outputs. It says nothing about which answers the original neural decoder will give.
+
+\begin{table}[t]\centering
+\caption{Verification of the extracted transport and its prototype readout in the core cohort.
+The checker rejects controls with the wrong number of states. These checks cover the extracted
+machines. The original neural networks are evaluated separately.}\label{tab:proof}
+\input{generated/tab_proof.tex}
+
+\end{table}
+
+The \NProvedN{} verified executors in the core cohort comprise twenty confirmation runs, 25 runs with
+the label based state loss, three with ungated prediction targets and five scale checks. Across these
+machines the checker visits \NProvedStates{} states, checks \NProvedTransitions{} transitions and
+records a minimum readout margin of \NProofMarginMin{}. It rejects \NControlsRefused{} controls
+with the wrong state count. Two further controls replace a generator by the identity or swap
+prototype labels.
+
+Running the readout directly on the 25 checkpoints trained with the state loss gave \NReadoutHits{} correct
+positions at lengths 131,072 and 1,048,576. Outside the core cohort, the gated prediction and text/width
+experiments pass the finite check in \NGatedProved{} and \NTextScaleProved{} cases respectively, with
+no errors in \NNewReadoutPositions{} evaluated positions.
+
+\section{Learning transitions that forget}
+\label{sec:forget}
+A reset token must send several different states to the same point. An orthogonal map is invertible,
+so it cannot do this. An extra gate lets the model move towards a target $c(x_t)$. The update is
+\begin{equation}
+s_t=g(x_t)Q(x_t)s_{t-1}+(1-g(x_t))c(x_t),\qquad g(x_t)\in(0,1),\label{eq:forget}
+\end{equation}
+where $c$ is the start vector or a mixture of four learned anchors. A gate near one mostly
+preserves the rotated state. A gate near zero pulls it towards the target. The discrete table can
+reset exactly even when the gate never reaches zero. Affine maps compose associatively, so the
+parallel scan still applies.
+
+The extractor clusters the transport states and applies each token's affine map to each centre. If the largest
+distance to a nearest centre is $\epsilon$ and centres are more than $2\epsilon$ apart, every
+image has a unique nearest centre. Two centres can now have the same successor. The resulting
+functions compose associatively and generate a transformation monoid, which may contain
+noninvertible maps. This test settles how to round each update. The most frequent task label for each
+centre gives its name. The checker then tests every transition and output as in Section~\ref{sec:proof}.
+
+With the prototype loss, \NForgetProvedCollapse{} models pass the finite check on tasks with 60,
+120 and 360 states (Appendix~\ref{app:reset}). Their certified executions make no errors in
+\NForgetExecPositions{} tested positions. The continuous models lose accuracy with length.
+
+Groups and resets play a central role in the decomposition of finite automata \citep{krohn1965}.
+Learning even a partial reset proved difficult here. Consider a counter and a bit. A token that resets
+only one component must preserve the other. The discrete executor can represent this rule, yet none
+of 29 runs on four versions of this twelve state task certified. Four runs on random DFAs also failed.
+The \NForgetLimitRuns{} failures across \NForgetLimitArms{} configurations include runs that never
+fitted the task and runs where fitting succeeded but extraction failed.
+
+Two new runs tested what the transport had learned before extraction. At length 128 both networks were
+100\% accurate. Linear and nonlinear probes read the answer from their final features
+with essentially 100\% accuracy, but reached only 33.7--36.8\% on the transport. Even grouping transport
+states by the correct labels gave centres that failed the transition check. A different
+readout might recover more information. A good fit on short sequences alone gives little reason to expect
+the present extractor to work (Appendix~\ref{app:boundaries}).
+In later experiments, grouping states by the network's predictions gave correct tables for two out of
+eight new models. Directly tabulating predicted outputs worked in seven of eight
+(Appendix~\ref{app:resetlater}).
+
+\paragraph{Another backbone and changed presentations.}
+A second experiment kept the transport and replaced gated DeltaProduct with a GRU. On $A_5$, final 64
+accuracy fell
+from 1.000 at length 128 to 0.013 at 32,768. The 60 state executor extracted from the added transport
+passed every transition and output check. Permuting the output labels also gave a correct machine.
+With different generators, extraction failed with the original labels. With the labels also permuted it
+succeeded despite poor neural fit. These four runs test one seed with a fixed budget
+(Appendix~\ref{app:generality}). They leave open how much the choice of generators matters. The small
+language modelling experiment gave similar results with and without the transport and showed no comparable
+discrete structure (Appendix~\ref{app:lm}).
+
+\input{further.tex}
+
+\section{Related work}
+\paragraph{Expressivity and length.} The word problem for nonsolvable finite groups such as $A_5$
+is complete for $\mathsf{NC}^1$ \citep{barrington1989}. Group tracking is a standard probe of
+recurrent and attention models
+\citep{liu2023shortcuts,merrill2024illusion,sarrof2024expressive,deletang2023chomsky}. Complexity
+bounds depend on the architecture and precision assumptions. These experiments establish no unconditional
+separation of complexity classes. Negative eigenvalues, Householder products and fixed point methods
+enlarge
+the capabilities of
+efficient recurrences \citep{grazzi2025unlocking,siems2025deltaproduct,movahedi2025fixedpoint}, complementing
+selective state space and delta rule models \citep{gu2024mamba,dao2024ssd,yang2024deltanet,yang2025gated}.
+\citet{errorcontrol2026} predict accuracy loss from the spread of states relative to their separation.
+In TALLY the frozen operators and the recovered orbit give a prediction for the mean squared error in the
+state. The operators also provide a way to vary that error experimentally. Other work studies how
+extrapolation
+depends on state coverage during training \citep{buitrago2025length}. Recent preprints examine the
+effect of removing additive inputs from Householder recurrences \citep{howe2026automaton} and how the
+chosen representation affects rank in supervised group composition \citep{larson2026rank}.
+
+PD SSM \citep{terzic2025pdssm} represents sparse transitions with a column one-hot matrix $P$
+and a complex diagonal matrix $D$. I could not find a reproducible setup for a matched comparison, so the
+experiments include no PD SSM results. The extraction comparisons in
+Section~\ref{sec:matched} use the retained TALLY checkpoints.
+
+\paragraph{Discrete execution and extraction.}
+Automaton extraction converts trained RNNs into finite machines \citep{weiss2018extracting,weiss2019learning}.
+\citet{wang2018empirical} showed that a machine obtained by clustering hidden states can outperform
+the network that produced them. The comparison with common readouts and a common checker
+(Section~\ref{sec:matched}) also finds that several methods recover correct machines. A discrete
+transition hides the small errors in the continuous update that produced it.
+The operators retain those errors. They make it possible to predict drift and to test how much
+it contributes to failure. Appendix~\ref{app:blackbox} reports the earlier comparison using
+outputs. Appendix~\ref{app:history} describes the experiments that led to the question.
+
+\paragraph{Geometry and state supervision.} Orthogonal recurrences preserve norms and support long range
+learning
+\citep{arjovsky2016unitary,mhammedi2017householder,helfrich2018scornn}. The closure proof uses norm
+preservation. The frame search also succeeds on some nonorthogonal controls. Snapping to a
+codebook is related to vector quantisation \citep{vandenoord2017vqvae}. The auxiliary objective adapts
+prototype and centre losses \citep{snell2017prototypical,wen2016center}. The resulting concentration
+resembles neural collapse \citep{papyan2020collapse}. The question here is whether tighter groups make the
+task easier to recover from the recurrent state.
+\paragraph{Memory and finite state models.}
+The input can influence how quickly a recurrent network forgets its past \citep{manjunath2013}.
+Recent analyses also distinguish perturbations that move a continuous memory along an orbit from
+those that move it away \citep{mo2026}. Two paths to the same answer can leave different traces in the
+network. Comparing them shows which parts of the model still respond to the path.
+The NFSM of \citet{brandoit2026} learns discrete updates directly. Appendix~\ref{app:resetlater} compares
+it on a partial reset task. Appendix~\ref{app:registers} tests a different
+way to represent exact transitions using coupled binary registers.
+\section{Limitations and conclusion}
+\label{sec:limits}
+In the opening example the model loses its place by step 384. Its weights still
+contain a rule that returns all five objects to the start every three steps. The recovered rule gives a
+reference for measuring how far the network strays. Changing the operators alone shifts the point at which
+the errors become visible.
+
+For random inputs the strongest prediction
+concerns the mean squared error in the state. The estimate of when accuracy crosses a threshold
+improves only slightly on a constant prediction. For a repeated word, the direction of the error
+over one period often predicts when the network will first give a wrong answer. Direct simulation
+of the transport comes close on the same inputs.
+
+What can be recovered depends on where the network stores the information and how the search works. In
+three fresh runs on the 420 state
+task, the frame search missed a rotation plane that the codebook exposed. On the twelve state task,
+extraction recovered only part of the computation from some transports. Tabulating the predicted
+outputs worked more often in the later comparison. A change to the training procedure that succeeded in
+development failed
+on both fresh seeds. With interacting binary registers even a perfect fit to the short words could
+hide a wrong rule. Classical identification recovered correct machines on both register tasks
+(Appendix~\ref{app:registers}).
+
+The extraction comparison covers nine checkpoints of one architecture. The tolerant method
+omits the equivalence loop, the AALpy counterexample search has resource caps and the adapted
+clustering method needed extra successor queries on $A_7$. Frame search remains incomplete.
+The geometric checks are numerical. Training the exact layer from scratch failed. The GRU and
+presentation tests use just one seed under a short budget. Benefits on natural data and efficient
+fused execution remain open.
+
+Repairing the transport exposed a second source of error. Two paths to the same arrangement
+can leave different memories in the rest of the network. The tests cover selected endpoints on four
+models. Replaying a short representative word worked just as well there. The experiment that exchanged
+memories used only one stream.
+
+For the five objects at the start of the paper, the current arrangement is all that matters for
+the next move. The extracted machine keeps just such a state. Checking its answer and every
+possible next move from each reachable state gives the guarantee at arbitrary lengths.
+The neural decoder can still depend on the path.
+
+\subsubsection*{Reproducibility statement}
+The TALLY revision supplement includes code, tests, result records, table and figure scripts,
+48 core checkpoints, nine comparison checkpoints, four GRU checkpoints and five fresh diagnostic
+checkpoints. The five scale checkpoints omitted for size can be regenerated.
+Appendices~\ref{app:protocol}--\ref{app:generality} give the original protocols and
+Appendices~\ref{app:matched}--\ref{app:boundaries} the additional comparisons and diagnostics.
+The archive retains the records, amendments and all candidate outcomes. The reproduction notes
+distinguish fresh runs from historical results. The independent checker verifies the integer tables
+exported in Section~\ref{sec:proof}. The additional studies in Section~\ref{sec:later} and
+Appendices~\ref{app:forecast}--\ref{app:registers} are separate from that supplement. Those appendices say
+which checkpoints were reused, where the protocol changed and which tests stopped early. The companion
+archive includes the
+case results and a checker for the main comparisons in these appendices.
+
+\subsubsection*{AI assistance statement}
+Generative AI tools assisted with drafting and editing the title, abstract, TLDR, keywords, contribution summary
+and prose; literature and prior art search; methodological and experimental feedback; critical review and result
+interpretation; searching for public PD SSM code; debugging numerical and software issues; and code edits and tests in
+the author designed analysis, extraction, exact execution, auxiliary loss, finite verification
+and reset pipelines. They also helped check mathematical arguments, proof steps and assumptions; implement finite
+verification; and audit artifacts and reproducibility. They additionally assisted with designing and executing the
+execution defect and presentation controls, including generating their synthetic inputs.
+
+The author conceived the problem and central architecture; developed the recovery and discretisation methods; set the
+certificate and verification strategy; designed core experiments; selected results; and made final scientific
+interpretations and claims. The author takes responsibility for reviewing and validating AI assisted suggestions, code, mathematical reasoning,
+analyses and text, and for the complete work. Correctness claims rest on mathematical arguments and released exact
+finite verifiers, not unverified model output. The original core synthetic tasks were author designed; the additional
+AI assisted controls are identified above.
+
+During revision, generative AI tools also assisted with preparing the
+overview diagram and figures. The methodological and implementation assistance described above also extended
+to the additional studies addressing reviewer questions.
+
+\clearpage
+\begingroup
+\small
+\bibliography{references}
+\bibliographystyle{plainnat}
+\endgroup
+\clearpage
+\appendix
+\section{Protocol}
+\label{app:protocol}
+
+\paragraph{Tasks.} On $A_5$ the two moves from Section~\ref{sec:setting} are the cycles
+$(0\,1\,2)$ and $(2\,3\,4)$. The generator set grows by one cycle at a time, adding $(3\,4\,5)$ for $A_6$,
+then $(4\,5\,6)$ for $A_7$ and $(5\,6\,7)$ for $A_8$. For $S_n$ it also includes the transposition
+$(0\,1)$. Token 0 is the
+identity. Each generator has its own token. The sampler draws tokens uniformly. The label at each position
+is the prefix product. The vocabulary size is the smallest power of two that covers every label
+and input token, with a minimum of 16.
+
+\emph{Distractors.} Each position contains a uniform group token with probability $1/4$. Otherwise the
+token is drawn uniformly from 200 symbols that leave the state unchanged. The natural text variant keeps
+the same draws for the group tokens and uses consecutive bytes from the WikiText-2 training text
+at the other positions, starting at a random offset.
+
+\emph{Products.} In $A_5\times A_5$ each generator of each factor has its own token. The factors
+share the identity token. In $A_5\times\mathbb{Z}_7$ an extra token advances a counter modulo
+seven. The label always identifies both components.
+
+\emph{Reset and flip flop} (\cref{sec:forget}). A reset token occurs at 1\% of positions and sets
+the state to a fixed element. In the flip flop task two tokens set different elements and occur
+at 5\% of positions. The gate is a linear head on the same input. Its initial value of $\sigma(3)$
+favours retaining the rotation. The flip flop model learns four anchor states.
+
+\paragraph{Training.} The model in \cref{sec:setting} trains with AdamW on 20,000 words of
+length 128 for twelve epochs. Weight decay is 0.1 and the learning rate falls from $10^{-3}$
+to zero on a cosine schedule. A batch has 64 words, reduced to 32 on $S_8$ to fit in GPU memory. The
+checkpoint with the lowest loss on 1,000 validation words of length 128 is kept. Ties go to the later
+epoch. The larger models use width 256 and four layers.
+One seed sets both the data and the initialisation. Training takes \NTrainMinLo--\NTrainMinHi{}
+minutes per model on an 8\,GB NVIDIA RTX 4070 laptop GPU with deterministic kernels
+(\texttt{ZOOLOGY\_STRICT\_DETERMINISM=1}, \texttt{CUBLAS\_WORKSPACE\_CONFIG=:4096:8}).
+The repeated runs agreed bit for bit.
+
+\paragraph{Evaluation.} The independent test words use the training seed plus 555.
+\Cref{tab:transport} uses 64 words per length. At lengths 128, 8,192, 131,072 and 1,048,576,
+the certified models see 64, 64, 16 and 4 words respectively. For the state loss and exact
+layer runs the corresponding counts are 64, 32, 8 and 2. Final 64 accuracy counts just the
+last 64 positions of each word. All position accuracy counts every token. A run is \emph{fitted}
+when its final 64 accuracy at length 128 is at least 0.99.
+
+\paragraph{Codebook.}
+The estimate of the second moment uses transport states from 1,024 unlabelled words of
+training length. Eigenvectors with eigenvalue at least 0.05 times the largest span $V$.
+The procedure restricts prefix operators to $V$, runs leader clustering with Frobenius
+radius 0.5 and a limit of 8,192 clusters, then projects each cluster mean onto the
+orthogonal group.
+
+\paragraph{Frame search.} The search estimates $V$ as above using 256 unlabelled words and orthogonalises
+each token's
+action on $V$. Candidates for the first axis are lines fixed by products of up to
+three token actions or their transposes. The candidate lines come from one dimensional fixed
+subspaces and from intersections of pairs of fixed subspaces. Applying the tokens to a candidate
+generates an orbit of axes, identifying opposite signs with tolerance 0.3. A frame is one orbit
+or a union of orbits spanning $V$. If none spans $V$, the search sets aside directions fixed by every
+token and repeats on their complement.
+
+Both search and certification cover every possible symbol, including every byte value present in
+the natural text task. Each token has to permute the axes bijectively and pass the residual test.
+The executor applies the signed permutations in frame coordinates. The first version looked
+instead for permutations of the vertices of a regular simplex and used half the vertex distance
+as its threshold. The $\beta=1.99$ counts use that version.
+
+\paragraph{Black box comparison.} The nine earlier checkpoints comprise three seeds each for $A_5,A_6,A_7$.
+Operator recovery reads the token operators and about 0.23--0.30 million sampled token positions. The
+black box arms
+read only model outputs. Their observation table uses 8,192 sampled prefixes of length 1--24, all words of
+length at
+most two and 32 random suffixes of length 3--6. The faithful style arm compares every observed label and
+probability
+within tolerance 0.1. The tolerant arm pools majority labels, enforces deterministic transitions and scans
+disagreement
+tolerances 0.02--0.6. The wider range comes from the R2 amendment. The arms query 20.74--66.23 million token
+positions. The same relative witness agreement rule selects candidates without labels. Only after
+selection does the checker use the known group to score the state count, start state, bijection,
+transitions and outputs separately.
+Fresh evaluation uses seed offset 999.
+
+\paragraph{Exact layer.} The forward pass snaps each token's action to its frame map and composes the maps
+as integer
+signed permutations. The backward pass takes the gradient of the continuous transport. A penalty, the mean
+squared
+distance between each token's action on the frame and its snapped image (weight 1), keeps the operators near the
+frame. Fine tuning runs for 400 steps with batch size 32 and learning rate $10^{-4}$. Training from
+scratch uses a fixed rank 4 simplex frame, 4{,}000 steps, learning rate $10^{-3}$ and five seeds. The runs
+include training without state collapse and training with that loss (weight 1) on either the continuous or
+the exact state.
+
+\paragraph{Readout and proof.} Prototypes are the mean exact transport state per label over 1{,}024 training length
+words (8{,}192 for $A_8$ and $S_8$), named by the labels or, for the gated prediction based runs, by the model's own answers. The
+transport readout returns the label of the nearest prototype. The proof enumerates the
+states reachable from $s_0$ under the certified maps and checks the bisimulation and the readout on each
+(\cref{sec:proof}). The task table is used in this check even when predictions name the prototypes.
+
+\paragraph{Language modelling.}
+Training uses raw WikiText-2 in batches of 32 windows of 512 bytes at learning rate $10^{-3}$.
+Evaluation measures bits per byte in nonoverlapping windows over the full validation and test sets.
+
+\input{generated/verification_contract.tex}
+
+\section{Original extraction comparison}
+\label{app:blackbox}
+The original comparison used different readouts for different methods.
+The advantage in selecting a machine disappears when the methods use the same
+naming, selection and readout rules (Section~\ref{sec:matched}).
+\begin{table}[ht]\centering
+\caption{Original extraction comparison on nine earlier checkpoints. Structural recovery requires the
+right state count,
+start state and a bijection preserving every transition. Outputs are checked separately. ``Grid'' scores
+any tried
+tolerance retrospectively. The zero error column tests deployed answers at length 131,072. Geometry retains the
+neural decoder. Black box machines use extracted outputs. All methods select the six $A_5/A_6$ transition
+structures.}\label{tab:blackbox}
+\input{generated/tab_blackbox.tex}
+
+\end{table}
+
+The multiclass Moore adaptation of WL$^\ast$ style observation tables uses the same label free relative
+selection
+rule as operator geometry. On $A_7$, geometry selects \NBBInternalASeven{}/3 correct transition
+structures. The faithful style arm selects \NBBFaithfulASeven{}/3. Widening the tolerant grid yields a
+correct structure in
+\NBBWideGridASeven{}/3 runs but selects it in \NBBWideSelectedASeven{}/3. None of these $A_7$ black box
+candidates
+has entirely correct outputs. Even the selected 2,520 state machine mislabels three states. Neither approach has
+zero deployed errors on $A_7$. Black box execution has zero errors on all six $A_5/A_6$ checkpoints,
+versus two for geometry with the neural decoder. In this original setup, access to the weights helped
+select the correct transitions with
+fewer queries. The common readout comparison shows that outputs alone can also suffice.
+This multiclass adaptation of the published binary acceptor omits the equivalence query loop.
+
+\section{Quantitative execution defect}
+\label{app:defect}
+\paragraph{Conditional moments.} Many words can end at the same group element. Grouping words by endpoint
+works because the same next token moves them all to the same new endpoint. Fix continuous operators
+$Q_a\in\mathbb R^{d\times d}$, transitions $\delta(g,a)$,
+initial state $g_0$ and reconstructed prototypes $c_g$. Tokens are independent with probabilities
+$p_a$. Write $m_g(t)=\mathbb E[s_t\mathbf1\{g_t=g\}]$ for the contribution from endpoint $g$,
+$\pi_g(t)=\Pr(g_t=g)$ for its probability and $S(t)=\mathbb E[s_ts_t^\top]$ for the overall
+second moment. Conditioning on the next token gives
+\begin{align}
+m_h(t+1)&=\sum_{a,g:\delta(g,a)=h}p_a Q_a m_g(t), &
+\pi_h(t+1)&=\sum_{a,g:\delta(g,a)=h}p_a\pi_g(t),\\
+S(t+1)&=\sum_a p_a Q_aS(t)Q_a^\top, &
+D_t&=\operatorname{tr}S(t)-2\sum_g c_g^\top m_g(t)+\sum_g\pi_g(t)\lVert c_g\rVert^2.
+\end{align}
+Initially $m_{g_0}=s_0$, $\pi_{g_0}=1$ and $S=s_0s_0^\top$, with other entries zero.
+The first two identities condition on the last transition and use independence of the next token. The third
+conditions $s_{t+1}s_{t+1}^\top$ on that token. Expanding the squared norm proves the last identity.
+This standard calculation for switching linear systems \citep{costa2005markov} allows the state
+and the accumulated error to be correlated. It requires neither exact orthogonality nor a
+diffusion approximation.
+For separation $m=\tfrac12\min_{g\ne h}\lVert c_g-c_h\rVert$, nearest prototype errors obey
+$\Pr(\mathrm{error})\le\min(1,D_t/m^2)$ by Markov's inequality. This bound is usually loose. The accuracy
+threshold below is calibrated from data.
+
+\paragraph{Implementation and prediction protocol.} The test uses the five confirmation seeds 12311--12315
+on each of
+$A_5$ and $S_5$. The operators reconstructed in float32 match the original layer 0 extraction bit for bit.
+The moment calculation uses float64. The signed permutation certificate supplies $\delta$ and the orbit
+prototypes.
+Dense powers of the lifted first moment, state probability and second moment maps evaluate twelve lengths
+$16,32,\ldots,32768$. These numerical calculations are not interval certificates. Dense first moment propagation
+scales cubically in $|G|d$ per squaring and is not proposed for the largest groups. Exhaustive enumeration
+of short
+binary words independently checks the moment implementation. At each length, 256 independent words (seed
+20260922,
+shared across checkpoints) estimate $D_t$ and terminal nearest prototype accuracy. Across 120 combinations
+of checkpoint and length,
+the mean of $|\widehat D_t-D_t|/D_t$ is 0.0308. A linear fit restricted to predicted errors through length 128
+has median relative discrepancy 5.1\% but a maximum of 52.2\% at lengths at least 1,024. The linear fit
+gives little support for a universal diffusion law.
+
+The first two $A_5$ seeds calibrate a threshold on $D_t/m^2$, using the geometric mean of predicted
+normalised errors
+at the adjacent sampled horizons bracketing accuracy 0.9. Pooling both models gives 1.2906876, frozen
+before evaluating the other eight
+models. Seven predicted first crossings are within a factor of two. $A_5$ seed 12313 is predicted at 8,192 but
+crosses at 32,768. Predicting 8,192 for every held out model already gives 6/8. On uniform random inputs
+the calculation predicts mean squared state error much more closely than it predicts when accuracy will
+fall.
+
+\paragraph{Controlled scaling and replication.}
+The original intervention used $A_5$ seed 12311. The follow-up used seeds 12311--12313 for both $A_5$ and
+$S_5$, chosen before examining the new results. This adds five checkpoints. For each recovered signed
+permutation
+action $D_a$, average the frame Gram matrix over its finite group, retain the invariant subspace at the recorded
+rank, and align it to the learned frame by orthogonal Procrustes. An identity extension suffices for
+$A_5$. For $S_5$,
+the determinant character on one complementary axis makes the complete action orientation preserving.
+Choose this
+axis from the frozen complementary action. Check invariance, orthogonality, every recovered orbit transition and
+matrix logarithm reconstruction before simulation. The generalized construction agrees with the original $A_5$
+construction within $10^{-12}$.
+
+Let $O_a$ be the polar projection of $Q_a$ and $E_a=\log(R_a^\top O_a)$. Use
+$Q_a(\eta)=R_a\exp(\eta E_a)$ for $\eta\in\{0,0.5,1,2\}$ with fixed start, exact orbit prototypes, words
+and length
+grid within each checkpoint. The maximum polar correction across models is $3.93\times10^{-7}$.
+Reconstruction residuals are below $10^{-10}$. Every exact arm has zero observed errors. All six order the
+crossings consistently. At half the defect one model has no crossing through 32,768, so its crossing time
+is right censored. The full defect can be large on the
+nearly unoccupied complement (up to 2.292), whereas its restriction to the active subspace is at most 0.025.
+Other exact representations may be closer to the learned operators.
+
+The additional subspace control uses $A_5/12311$ and $S_5/12311$. Project the start and readout into the recovered
+four dimensional subspace, polar project the compressed operators and repeat the same scaling. This removes
+leakage and complementary dynamics. It changes the system relative to the full transport, while keeping start and
+readout fixed across its own arms. Its sampled crossings agree with the full intervention in both cases.
+
+\begin{table}[ht]\centering
+\caption{First sampled length below 90\% transport accuracy. $>32{,}768$ is a right censored observation.
+All exact arms have zero errors at every tested length. The original report contained only
+$A_5$/12311.}\label{tab:interventions}
+\input{generated/tab_revision_mechanism.tex}
+
+\end{table}
+
+\paragraph{Distribution controls.}
+For those same two checkpoints, set $p_a=(a+1)/\sum_b(b+1)$ and recompute the original conditional moments
+before
+sampling 256 words. Across 24 checkpoint and length cells, the mean relative discrepancy is 2.92\%. No
+threshold or
+propagation parameter is refitted. For a deterministic control, take the first nonidentity generator whose
+finite
+order exceeds one. Its cube is a relation in both recovered actions. Repeat this relation $n$ times. If
+$F$ is its
+learned product, then $s_{3n}=F^n s_0$, while the recovered task state remains fixed. At $n=16,32,64$,
+squared error
+is $0.00375,0.01456,0.05691$ for $A_5$ and $0.00375,0.01474,0.05779$ for $S_5$. The error grows roughly
+quadratically at first, then oscillates. When $F=I+E$, the expansion $F^n s_0=s_0+nEs_0+O(n^2\lVert
+E\rVert^2)$ explains
+coherent accumulation for $n\lVert E\rVert\ll1$. This approximation only describes the initial growth. The
+reported matrix
+power predictions do not rely on this approximation. Both word order and readout margin matter for failure.
+
+\subsection{Predicting repeated-loop endpoints}
+\label{app:endpoints}
+\paragraph{Predicting a wrong answer on repeated loops.}
+A scalar error norm loses information about where execution moves relative to the readout. For a recovered
+relation
+with learned product $F=I+E$, approximate its endpoint after $n$ repetitions by
+$\widetilde s_n=s_0+nEs_0+\binom n2E^2s_0$ and ask when it first leaves the start prototype's nearest
+neighbour region.
+Curvature matters when the initial motion runs almost parallel to a readout boundary. I fixed this rule
+after examining six models. The test used four other frozen checkpoints and relations chosen without
+observing their failures.
+It predicts 265/266 first wrong endpoints within a factor of two, with median multiplicative error 1.04
+(\cref{fig:endpoints}). The first order and magnitude only rules attain 251/266 and 182/266. Even a
+retrospectively
+chosen constant for each checkpoint reaches only 209/266. Relations within a checkpoint are correlated.
+These predictions concern the fixed transport readout at the end of each loop. They do not cover arbitrary
+inputs or the full neural decoder. The margin calculation below gives a bound on the omitted terms.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{figures/endpoint-prediction.pdf}
+\caption{Predicting a wrong endpoint from a short loop's defect and fixed readout, without fitting a
+horizon threshold.
+Four checkpoints were held out from predictor development, two $A_5$ (five relations each) and two $S_5$
+(128 each).
+Shading in (a) marks a factor of two. Panel (b) shows prediction errors up to factor eight (the first
+order maximum is 68.3).
+The single second order miss has error factor 2.04. Every reported failure was independently replayed
+token by token.}\label{fig:endpoints}
+\end{figure}
+
+Let a word be a relation in the recovered discrete action, with continuous product $F=I+E$ and start $s=c_0$.
+At complete-word endpoints the target stays $c_0$. For another prototype $c_j$, write $d_j=c_j-s$.
+The difference between squared distances to $c_j$ and $s$ at state $z$ is
+\[
+ \mu_j(z)=\lVert d_j\rVert^2-2d_j^\top(z-s).
+\]
+A negative margin means that the start prototype no longer wins. The first order rule inserts
+$z=s+nEs$ and takes the smallest positive crossing over $j$. The second order rule inserts
+$z=s+nEs+\binom n2E^2s$ and takes the first integer $n$ with a negative margin.
+Both use a single short-word product and the fixed readout. Neither fits a horizon threshold.
+The magnitude proxy is $m/\lVert Es\rVert$, where $m=\min_{j\ne0}\lVert d_j\rVert/2$.
+This ratio measures a distance in units of the initial step. It gives no guarantee about when a failure
+will occur.
+
+For $n\ge3$, repeated telescoping gives the exact finite-power identity
+\[
+ F^ns=s+nEs+\binom n2E^2s+
+ \sum_{j=0}^{n-3}\binom{n-1-j}{2}F^jE^3s.
+\]
+The sum is empty for $n<3$. Thus the omitted vector has norm at most
+$b_n=\lVert E^3s\rVert\sum_{j=0}^{n-3}\binom{n-1-j}{2}\lVert F\rVert^j$.
+The true margin differs from the quadratic margin by at most $2\lVert d_j\rVert b_n$.
+Positive lower margins for every earlier endpoint give a sufficient safe prefix of repetitions. A negative
+upper margin guarantees a wrong answer at that endpoint. The same finite differences apply to any repeated
+block with a linear continuous update and a fixed target state. They require neither a group nor
+orthogonal matrices. An affine score readout admits the same calculation using its score differences. The
+experiments use the stated prototypes. Numerical bounds are not interval certified. Using the measured
+$\lVert F\rVert$ avoids assuming
+that the stored operators are exactly orthogonal.
+
+\paragraph{Development and held out protocol.}
+The initial first order study uses $A_5/S_5$, seeds 12311--12313. Enumerate first-return relations of
+length at most
+eight, excluding identity tokens and the previously inspected word $(1,1,1)$. Select at most 128 by the smallest
+SHA256 word hashes, without evaluating their errors. This gives five $A_5$ and 128 $S_5$ relations per model.
+A clear first order failure on the $S_5$ relation $(3,3)$ motivates the curvature term. The amendment is
+recorded
+before applying it to seeds 12314 and 12315 in both families. The four checkpoints already existed. They
+were held out while choosing the prediction rule. Predictions and operator products are saved and hashed
+before
+sequential measurements at endpoints $n=1,\ldots,4096$. All 266 held out cases fail within that cap.
+
+\begin{table}[ht]\centering
+\caption{Counts within a factor of two of the observed first wrong endpoint. Median factor is the second order
+multiplicative error. $^\ast$The constant baseline is chosen retrospectively per checkpoint to maximise this count,
+and is deliberately more optimistic than a deployable constant predictor.}\label{tab:endpoints}
+\input{generated/tab_endpoint_prediction.tex}
+
+\end{table}
+
+The second order rule has median error factor 1.040 and worst factor 2.04. The first order rule has median 1.101
+but worst factor 68.3. On $S_5$/12315 and relation $(3,3)$ it predicts 98,874 repetitions, compared with 1,448
+observed and 1,304 from the quadratic rule. Even when the initial motion runs almost parallel to a readout
+boundary, the path can curve across it.
+The numerical remainder bounds provide finite failure upper bounds for 198/266 cases, all containing the
+observed
+first failure. The median numerically bounded safe fraction is 0.870. These bounds concern exact
+arithmetic on the stored
+matrices and their numerical evaluation, not certified floating point execution. Independent token by
+token replay
+agrees with every measured first endpoint. The largest state discrepancy from loop matrix powers is below
+$2\times10^{-13}$. Each selected discrete relation fixes every recovered state, so its exact executor
+stays at the
+start for any number of repetitions. These experiments do not predict the first erroneous intermediate token,
+uniform-random classification horizons or full neural decoder outputs.
+
+\section{Backbone and presentation controls}
+\label{app:generality}
+\begin{table}[ht]\centering
+\caption{A GRU with the same TALLY transport, one seed and fixed budget per arm. Validation is all position
+accuracy at length 128. Long accuracy is over the final 64 positions of 64 words. ``Proved'' checks the
+extracted
+integer transition table and readout, independently of the neural output head. Failed extraction has no long
+executor comparison and is retained.}\label{tab:generality}
+\input{generated/tab_generality.tex}
+
+\end{table}
+
+Replace only the inner mixer by a width 64 GRU in the two layer model. Train on 20,000 words of length 128 for
+two epochs (626 steps), batch 64, AdamW at constant learning rate 0.001, gradient norm clipping at one, and no
+prototype loss. Data and initialisation use seed 23401. Select minimum loss on 1,024 validation words
+(seed 23402), checked every 100 steps and at completion. The saved outer configuration is inherited from a
+template. The recorded commands and training logs specify the actual schedule.
+
+The initial registered pair comprises the canonical presentation and changed generators with permuted labels.
+The changed generators, sampled with seed 20260922 and checked to generate $A_5$, are a double transposition
+and a 3 cycle. The same seed fixes a permutation of the 60 output labels. The network fitted this second
+task poorly. Two later controls changed only the labels or only the generators. Both kept the same budget
+and hyperparameters. Only the initial pair was registered in advance.
+
+Frame extraction receives the checkpoint, three token IDs and 256 unlabelled words of length 128. It uses no
+task transitions or labels. The certificate is hashed before task verification. For each successful certificate,
+1,024 short words (seed 23403) name discrete states by majority task labels. Verification then checks the start
+and all 180 transitions and outputs against the task table. All three successful machines have 60 states.
+Changing the generators alone gave no frame. Independent integer checks reproduce the three positive
+proofs.
+Evaluation uses 64 words at each of 128, 2,048, 8,192 and 32,768 (seed 23404), reporting both continuous
+transport
+and full network predictions. The canonical and labels only networks fit and then fail at long lengths,
+while their discrete executors are correct. The jointly changed arm recovers a task correct machine despite
+poor neural fit. A network can therefore contain the computation even when the decoder makes poor use of
+it. The effect of other presentations remains open. In particular, changed generator orders also change
+the learning problem,
+so the negative arm cannot be attributed solely to label naming or solely to architecture.
+
+\section{Language modelling check}
+\label{app:lm}
+On byte level WikiText-2 \citep{merity2017wikitext}, four layer models of width 128 train for 3,000 steps
+with three
+seeds per arm. Mean validation bits per byte are \NLMValOrbit{} for TALLY and \NLMValBase{} for the
+baseline. Test values are \NLMTestOrbit{} and \NLMTestBase{}. The differences are approximately 0.0010 and
+0.0022 bits per
+byte. The two models give similar predictions by this measure. This small study establishes neither
+statistical equivalence nor a gain in language modelling.
+The transport implementation trains \NLMSlowdown$\times$ slower because its matrix scan is unfused.
+
+Removing the learned transport at evaluation costs \NLMOffLo--\NLMOffHi{} bits per byte, so it contributes to
+prediction. However, state second moment eigenvalues span \NLMEigLo--\NLMEigHi{}, close to an even eight
+dimensional
+spread, and no byte operator is near identity. These tests reveal no comparable low dimensional symbolic
+structure.
+The affine variant has not been evaluated for language modelling.
+
+\section{Reset and set results}
+\label{app:reset}
+\begin{table}[t]\centering
+\caption{Reset and set operations. Resets occur at 1\% of positions, giving a mean interval of approximately
+100 tokens. The two set tokens in the flip flop task select different group states. ``Proved'' refers to the
+finite executor and its checked readout. The $|G|$ column denotes the underlying group size, not monoid size.}\label{tab:forget}
+\input{generated/tab_forget.tex}
+
+\end{table}
+
+With the prototype loss, \NForgetProvedCollapse{} models pass, covering 60, 120 and 360 task states. Their
+certified executions have zero errors across \NForgetExecPositions{} tested positions.
+Without the loss, \NForgetProvedGated{} gated runs pass. The ungated controls pass in
+\NForgetProvedControl{} cases.
+Across \NForgetPlainN{} measured continuous models, final 64 accuracy is at most \NForgetPlainHi{} at
+length 2,048
+and \NForgetPlainLongHi{} at 131,072. Certified centre separation is at least \NForgetMarginLo{}, with residual
+at most \NForgetEpsilonHi{}.
+
+\section{Matched extraction protocol and coverage control}
+\label{app:matched}
+All methods use the same models trained with seeds 12301--12303 on each of $A_5,A_6,A_7$.
+These nine checkpoints have two inner Householder updates. The twenty confirmation models use
+four. The supplement restores the architecture entry for the earlier checkpoints. All tensors
+load with strict checking. The protocol in \texttt{studies/rebuttal/PROTOCOL.md} predates the new
+measurements. Later clarifications and the coverage control appear in
+\texttt{AMENDMENTS.md}.
+
+\paragraph{Common readouts, selection and verification.}
+Three independent sets of words of length 128 serve different purposes.
+The first gives 1,024 words for observing states (seed 2026110601), the second 2,048 for
+naming them (2026110602) and the third 256 for selection (2026110603). Candidate structures never use task
+labels, task order or the
+task transition table. Majority model predictions name each candidate state on the common naming words.
+Among complete candidates, select the smallest whose agreement on selection words is within 0.002 of that
+method's best. Also retain the strict 0.999 agreement result. Freeze and hash candidate tables and choices
+before task
+scoring. Then independently construct a readout from task labels on the same naming words. Exhaustive checking
+explores reachable pairs of extracted and task states, comparing every output and successor. It permits
+redundant
+states and produces a counterexample on failure. An independent integer checker confirms the outcomes.
+Fresh tests use 64 words at each of lengths 128, 2,048 and 32,768, with seeds $2026110604+L$.
+
+\paragraph{Operator and state candidates.}
+Operator recovery retains the submitted 30 tolerances from $10^{-6}$ to 1, a state cap of 8,192 and its existing
+one step consistency filter. The state comparator implements the hidden state k-means and majority
+successor recipe
+of \citet{wang2018empirical}, adapted to a multiclass Moore machine. The comparison uses a new
+implementation because the original code was unavailable. Candidate counts come from Euclidean leader
+estimates at radii
+0.025, 0.05, 0.1, 0.2, 0.4 and 0.8 on at most 65,536 sampled states. The cap is 4,096. The choice of $k$
+uses no knowledge of the group order. Each distinct count is fitted with k-means++ (three initialisations,
+100 iterations maximum) and, as a stronger
+initialisation control, Lloyd refinement of the leader centres. For each state and token, the most common
+observed successor gives the transition.
+Unobserved entries stay marked as missing. The checker allows redundant states, so the
+minimisation step for binary acceptors is unnecessary here. Other settings may differ
+from the earlier work.
+
+\paragraph{Output candidates.}
+The tolerant method uses 8,192 short prefixes, suffixes through length two plus
+32 random suffixes, zero confidence gate and the expanded disagreement grid 0.02--0.6. The same rules for
+naming and selection apply to all methods. This adaptation omits an equivalence-query loop and
+is not a full reproduction of published active extraction. Its earlier output readout and the operator route's
+unchanged neural decoder are replaced here by the shared readouts. The original records remain in the
+supplement.
+
+\paragraph{Published active learner.}
+The follow-up calls the released AALpy 2.0.0 L$^\ast$ learner and \texttt{StatePrefix\allowbreak EqOracle}
+\citep{muskardin2022aalpy,muskardin2022rnn}, with counterexample processing enabled. The TALLY adapter exposes
+only token-output queries. A Mealy interface avoids inventing a neural output for the empty word. Right
+padding and trying two symbols ahead allow the adapter to batch queries. A check on
+32 independent words per checkpoint compares its answers with ordinary network evaluation.
+The query count includes the extra symbols tried. Padding is counted separately. Both the
+learner and the oracle run unchanged. The new adapter connects TALLY to the published library.
+This test does not repeat the original RNN training experiments or use the Weiss abstraction oracle.
+
+Use 25 walks per hypothesis state, walk length 12, random seed 2026110701, ten learning rounds, 8,192
+states and a
+300-second wall limit. The initial two-million-position budget is exhausted on the larger tasks. A
+recorded amendment
+fixes a ten-million-position budget on all six $A_6/A_7$ checkpoints, retaining the other settings and
+every original
+outcome. Save each complete native hypothesis before its equivalence search. Then use the same naming,
+selection and verification rules as for the other extractors. Native edge outputs and returned
+counterexamples are scored
+separately. Reaching the budget leaves open whether more queries would help. Even a complete sweep
+tests only a finite sample of the network's behaviour. The final exhaustive check compares the
+fixed machine with the task on all inputs.
+
+\begin{table}[ht]\centering
+\caption{Published active learner under the stated budget. Tried counts retained hypotheses. Task and
+Prediction use the same naming data and
+selection rule as Table~\ref{tab:matched}. Native retains the learner's edge outputs. ``Complete'' means the
+configured finite conformance sweep found no counterexample. Neural equivalence remains
+unproved.}\label{tab:active}
+\input{generated/tab_active_extraction.tex}
+
+\end{table}
+
+The six $A_5/A_6$ cases finish one sweep and verify with all three output constructions. The three $A_7$
+searches
+reach the query cap, retaining two, two and one complete hypotheses. Relative agreement selects their first
+hypotheses, of sizes 2,550, 2,570 and 2,811. Every retained $A_7$ transition structure admits a consistent
+map to
+all 2,520 task states. This later check uses the task table to test transitions. It plays no part in
+naming the states. The shared task-label readout leaves one state unnamed in the selected $A_7$/12302
+machine
+and 97 in $A_7$/12303. Naming by prediction adds wrong labels. No labels from this diagnostic repair the
+scored machines.
+Native edge outputs fail in all three $A_7$ cases. The 7/9 result with a shared readout leaves two
+failures, both with the required transitions in place.
+
+Four counterexamples enter the learning loop. On two of them the network itself gives the wrong answer. In one
+$A_7$/12302 query, the hypothesis returns the correct task output 2,072 while the teacher returns 2,075.
+The hypothesis fails to match the network even though it solves this example correctly. The two checks
+measure these outcomes separately. The
+strict 99.9\% agreement selector also rejects structurally correct candidates on two $A_7$ checkpoints in
+the earlier matched comparison. Matching an imperfect teacher can cost accuracy on the task. Budget
+records, all
+hypotheses, frozen choices and independent output checks are released in \texttt{studies/followup/}.
+
+\paragraph{Coverage amendment.}
+The passive $A_7$/12301 run left some transitions unobserved. The following control was added afterwards
+for all three $A_7$ checkpoints.
+For each geometrically initialised cluster, retain up to five observed prefixes nearest its centre, append every
+symbol and query the resulting transport state. Majority nearest centre assignment supplies a complete
+transition
+table. Repeat the same blind selection and readout procedure. Each selected 2,520-state machine differs from its
+passive counterpart in exactly one previously missing entry, with no change to any observed transition or
+initial
+state. All three verify with task label readouts. Naming by prediction verifies two. In seed 12303, all three
+successful extraction routes assign task state 1624 the model's incorrect label 1623. This isolates a
+readout error
+from transition recovery. Candidate counts, missing entries, query budgets, counterexamples and both
+readouts are
+released. Runtime records include compilation and concurrent local work and are not a controlled speed
+benchmark.
+
+\section{Recovery boundaries in fresh reproductions}
+\label{app:boundaries}
+The original three fitted $A_5\times\mathbb Z_7$ and partial reset failure checkpoints were absent from
+the retained
+submission and research archives. New runs used the recorded training configurations in the clean revision
+environment.
+The archive includes their checkpoints, logs and hashes. These runs cannot settle what the
+missing weights contained.
+
+\paragraph{Codebook versus frame search.}
+For product seeds 12311--12313, retain the twelve epoch, length 128, width 64, two layer, state loss training
+configuration and validation-loss checkpoint selection. The default frame search fails on all three. Codebook
+extraction receives 1,024 independent unlabelled words, radius 0.5 and rank floor 0.05, with no task order
+or labels.
+It finds 420 matrices in each case. Closure residuals are 0.0189, 0.0498 and 0.0166, versus half separations
+0.6110, 0.6113 and 0.6135. Each therefore passes the numerical closure criterion. Freeze the resulting integer
+transitions before assigning a majority readout from 2,048 separate short labelled words. Every machine then
+passes all 1,680 transitions and outputs against the 420-state task and has zero errors in the additional tests
+through length 32,768. This check covers the codebook executor alone.
+
+\paragraph{Diagnosing the missed frame.}
+The original seed construction uses one dimensional fixed spaces and their intersections. On the
+$A_5\times\mathbb Z_7$ action it misses a two dimensional rotation component. An exact six dimensional example
+already exposes this failure, so failure of that search alone cannot establish that training lost the
+computation.
+The modified search adds candidate directions orthogonal to all the axes found so far. It then applies the
+same orbit search and the same tests for span and residual. The numerical tolerances are unchanged. For
+the learned models, the six
+dimensional subspace is reused from the unlabelled codebook analysis.
+
+\begin{table}[ht]\centering
+\caption{Post hoc frame search diagnostic. The exact example and the three fresh product models all fail the
+original search. Complement seeds recover a 12-axis frame with 420 generated maps in every case. Residuals and
+half separations are numerical quantities.}\label{tab:frame-diagnostic}
+\input{generated/tab_frame_diagnostic.tex}
+
+\end{table}
+
+The recovered structure is frozen before the task specification assigns names to its reachable states.
+Each resulting integer machine passes all 1,680 transitions and output checks. This specification-assisted
+naming
+differs from the short labelled-word readout used for the codebook results above. It does not verify the
+original
+neural decoder or add these cases to the 53-model cohort. Twelve orthogonal-basis and token-order variants
+across
+the exact example and three trained models retain failure of the original search and success of the modified
+search. They reuse the same models and do not test new generator sets. Exact $A_5$ and $S_5$ regression examples
+retain their original frames. The stored records, portable rerun and independent checks are in
+\texttt{studies/frame\_search/}. This diagnosis does not establish a complete frame search or a general recovery
+criterion.
+
+\paragraph{Information in partial reset transports.}
+Two new runs repeat configurations that had fitted the task. One has a separate gate for
+each axis (seed 12311). The other has a scalar gate (seed 12312). Both use the prototype
+loss and the recorded twelve epoch schedule. For each frozen model, fit standardised
+logistic regression ($C=1$) and a two layer width 64 MLP to states from 512 independent length 128 words.
+The MLP uses a fixed training configuration and internal early stopping. No evaluation words enter this choice.
+Evaluate on 128 separate words at each of lengths 128 and 2,048. Apply the same probes to the final network
+features as a control. At length 128, transport accuracies are 0.360/0.368 (axiswise linear/MLP) and
+0.337/0.337 (scalar). Final network features yield 1.000 to the reported precision. Full network accuracy
+is 1.000
+on both short tests and 0.300/0.359 at length 2,048. Transport probe accuracy at the longer length is
+0.239--0.251.
+
+A second diagnostic constructs one transport centre per task label, explicitly using supervision. Minimum centre
+separations are 0.0126 and 0.0040, while worst one step target residuals are 0.542 and 0.506. Nearest-centre
+transitions match 26/36 and 20/36 task transitions and neither resulting table passes exact checking.
+Other readouts might recover more information. In these two models, correct answers on short inputs
+coexist with transport states that fail to form the tight, closed clusters the extractor needs.
+
+\section{Additional supervision controls}
+\label{app:auxiliary}
+\paragraph{Distractor geometry and rank.} On all \NCollapseDistN{} $A_5$ distractor runs,
+the largest restricted distractor operator distance from identity is at most $\NCollapseDistWorst$,
+compared with
+at least \NOthersDistWorstMin{} in the nontrivial standard controls. The learned operators are close to
+the identity. The accepted discrete maps equal it exactly.
+Across $A_5,S_5$, \NDistCarried{} runs certify the task (\NDistCarriedAFive{} and \NDistCarriedSFive{}
+respectively).
+For $A_5$, rank 3 transports certify in \NCollapseRankThreeCertified{} cases. Rank 4 transports certify in
+\NCollapseRankFourCertified{}. 
+\begin{figure}[!tbp]\centering\includegraphics[width=\linewidth]{figures/state-collapse.pdf}
+\caption{Effect of the prototype loss. The left panel shows the largest distance from the identity
+among distractor operators in each $A_5$ run. The right shows the number of states recovered
+in fitted $A_5\times A_5$ runs. Filled markers pass certification. Only the certified maps have
+to act as the identity on distractors.}\label{fig:collapse}
+\end{figure}
+
+\paragraph{Prediction based auxiliary targets.} The auxiliary loss can group states by the model's own predictions.
+The ordinary output loss remains supervised. Using all predictions immediately certifies two of five distractor runs
+and no product runs. Restricting targets to confidence at least 0.9 gives \NGatedConfProd{} product and
+\NGatedConfDist{} distractor successes. Starting after three epochs gives \NGatedLateProd{} and \NGatedLateDist{}.
+The \NGatedProved{} successful gated runs pass verification with prototypes named by model predictions.
+This removes ground truth grouping from the auxiliary loss and prototype construction, but the verification still
+uses the known task transition table and output labels.
+
+\paragraph{Text distractors and scale.} Replacing random distractors with ordered WikiText-2 bytes while
+retaining
+synthetic group tokens and targets gives \NTextCarried{} successful runs versus \NTextBaseline{} without
+the loss.
+The alphabet is restricted to the \NTextSymbols{} byte values observed in that corpus, plus task symbols.
+The task is still synthetic. It tests whether the network can ignore the text.
+At width 256 and four layers, \NWideCarried{} runs certify versus \NWideBaseline{} without the loss.
+
+\section{Additional results}
+\label{app:more}
+\begin{figure}[H]
+\centering\includegraphics[width=\linewidth]{figures/regeneration-horizon.pdf}
+\caption{Accuracy on the final 64 positions for twenty confirmation models (five seeds per group), trained
+at length 128.
+Bands show the seed range. Codebook snapping (``regenerated'') preserves accuracy through the tested
+lengths. The unaltered and projection only controls deteriorate. Zero errors at finite test lengths and
+the finite state
+correctness check are separate results.}\label{fig:horizon}
+\end{figure}
+
+\begin{table}[H]\centering
+\caption{Codebook extraction from 1,024 unlabelled words of length 128. The closure residual divided by
+the half separation must be below 0.5.}\label{tab:regen}
+\input{generated/tab_regeneration.tex}
+
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.70\linewidth]{figures/regeneration-certificate.pdf}
+  \caption{Closure residual divided by the acceptance margin for every codebook. Values below 0.5 certify.
+All 20
+    confirmation codebooks and 128 sensitivity codebooks of size $|G|$ pass. The 12 sensitivity runs with
+incorrect state counts and 19
+    codebooks from the $\beta=1.99$ control fail.}
+  \label{fig:certificate}
+\end{figure}
+
+\section{Earlier designs}
+\label{app:history}
+
+The supplement gives the code and results for these experiments in \texttt{history/}.
+
+\par\smallskip\textbf{The first model.}\enspace The transport in \cref{eq:transport} alone tracked permutations
+past its training length but failed at storage and recall. Gated DeltaProduct supplied the writable memory
+in \cref{sec:setting}.
+
+\par\smallskip\textbf{The first long tests.}\enspace Across
+three $A_5$ seeds trained at length 128, final 64 accuracy fell from \NHistHorizonTwoK{} at 2{,}048
+to \NHistHorizonThirtyTwoK{} at 32{,}768 and at most \NHistHorizonOneM{} at 1{,}048{,}576.
+
+\par\smallskip\textbf{Repair by extraction.}\enspace Extraction from inputs and outputs alone found $|G|$
+states in
+\NHistExtracted{} models ($A_5$ to $S_7$, up to 5{,}040 states). The learned operators had multiplication
+defects of \NHistDefectLo--\NHistDefectHi{} (median \NHistDefectMedian). After replacing them with
+the exact group, \NHistRepaired{} reached at least 99\% accuracy on the last 64 positions at
+131{,}072 tokens. The unaltered models scored at most \NHistRepairOrigMax{} there. This repair required the
+extracted table, and cluster purity failed to predict which models it would fix. TALLY now checks closure
+directly (\cref{sec:certify}).
+
+\par\smallskip\textbf{Exactness by training.}\enspace A discrete executor with learned 0/1 transitions
+could execute a correct machine, but gradient descent failed to find one. A second test pulled each
+reflection towards the 64 directions that yield signed permutations. The learned directions remained
+\NHistCrystalError{} from the nearest allowed one. Snapping left the models at chance (final 64
+accuracy \NHistCrystalSnapped{} at length 128).
+
+On $A_5$, a Fisher ratio consistency loss raised accuracy at 32{,}768 from \NHistOrbitThirtyTwoK{}
+to \NHistConsistentThirtyTwoK{} in one seed. Deviation from the class centre still grew from
+\NHistDevEarly{} at positions 0--127 to \NHistDevLate{} at 1{,}024--2{,}047 (margin \NHistDevMargin),
+roughly as $\sqrt{n}$ in this test. This led to the search for signed permutation frames after training
+(\cref{sec:certify}) and the loss that groups states by class (\cref{sec:collapse}).
+
+\par\smallskip\textbf{Restoration.}\enspace An early repair moved the transport state to the nearest
+centre learned from labels every 64 tokens. The \NHistRestoreModels{} models made \NHistRestoreWrong{}
+errors in
+\NHistRestorePositions{} tested positions. The codebook scan dispenses with labels during construction
+and allows parallel prefix composition.
+
+\par\smallskip\textbf{Frames.}\enspace Searching for permutation frames certified \NSimplexFrameCertified{}
+models. The other two learned monomial representations, covered by the axis frame of \cref{sec:certify}.
+\clearpage
+\input{additional.tex}
+\end{document}

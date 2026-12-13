@@ -1,0 +1,30 @@
+{
+  "checkpoint": "PB-a5-orbit-gdp-nh4-ssc-lr1e-3-s12312.pt",
+  "task": "a5",
+  "seed": 12312,
+  "group_order": 60,
+  "tokens": 3,
+  "subspace_rank": 6,
+  "rank_floor": 0.05,
+  "examples": 256,
+  "frame_kind": "axis",
+  "frame_search": {
+    "pool": 258,
+    "axis_candidates": 52,
+    "distinct_fixed_subspaces": 65,
+    "invertible_tokens": 3,
+    "tokens": 3,
+    "axes": 7,
+    "orbits": 6,
+    "split_off_fixed_directions": 1
+  },
+  "certificate": {
+    "token_residual_max": 0.27524266578256745,
+    "half_axis_distance": 0.1847305257519536,
+    "axes": 7,
+    "non_injective_tokens": 0,
+    "certified": false
+  },
+  "certified": false,
+  "seconds_cpu": 2.710548621995258
+}

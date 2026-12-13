@@ -1,0 +1,7 @@
+{
+  "checkpoint": "PB-a7-orbit-gdp-nh4-dense-lr1e-3-s12314.pt",
+  "task": "a7",
+  "seed": 12314,
+  "certified": false,
+  "reason": "non-finite transport"
+}

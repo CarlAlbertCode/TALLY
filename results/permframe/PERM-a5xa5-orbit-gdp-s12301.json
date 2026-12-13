@@ -1,0 +1,80 @@
+{
+  "checkpoint": "orbit-gdp-a5xa5-lr1e-3-s12301.pt",
+  "certificate": "CERT-a5xa5-orbit-gdp-s12301.json",
+  "task": "a5xa5",
+  "seed": 12301,
+  "inner_segment": 131072,
+  "lengths": {
+    "128": {
+      "perm": {
+        "hits": 6094,
+        "positions": 8192,
+        "tail64_hits": 2293,
+        "tail64_positions": 4096,
+        "accuracy": 0.743896484375,
+        "tail64": 0.559814453125,
+        "seconds": 1.396626354000091
+      },
+      "plain": {
+        "hits": 6131,
+        "positions": 8192,
+        "tail64_hits": 2326,
+        "tail64_positions": 4096,
+        "accuracy": 0.7484130859375,
+        "tail64": 0.56787109375,
+        "seconds": 0.7236277859999518
+      }
+    },
+    "8192": {
+      "perm": {
+        "hits": 17398,
+        "positions": 524288,
+        "tail64_hits": 85,
+        "tail64_positions": 4096,
+        "accuracy": 0.033184051513671875,
+        "tail64": 0.020751953125,
+        "seconds": 0.935414264999963
+      },
+      "plain": {
+        "hits": 17206,
+        "positions": 524288,
+        "tail64_hits": 64,
+        "tail64_positions": 4096,
+        "accuracy": 0.032817840576171875,
+        "tail64": 0.015625,
+        "seconds": 0.8920024970000213
+      }
+    },
+    "131072": {
+      "perm": {
+        "hits": 36625,
+        "positions": 2097152,
+        "tail64_hits": 18,
+        "tail64_positions": 1024,
+        "accuracy": 0.017464160919189453,
+        "tail64": 0.017578125,
+        "seconds": 1.9298719529999744
+      },
+      "plain": {
+        "hits": 10216,
+        "positions": 2097152,
+        "tail64_hits": 0,
+        "tail64_positions": 1024,
+        "accuracy": 0.004871368408203125,
+        "tail64": 0.0,
+        "seconds": 2.074318974999869
+      }
+    },
+    "1048576": {
+      "perm": {
+        "hits": 69764,
+        "positions": 4194304,
+        "tail64_hits": 2,
+        "tail64_positions": 256,
+        "accuracy": 0.016633033752441406,
+        "tail64": 0.0078125,
+        "seconds": 4.052165606000017
+      }
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "group": "a5",
+  "seed": 12301,
+  "checkpoint_sha256": "ae149017b5baf01e1a9fb34cc3684dfaf6bbdbe5abf6b780c47d1a9ba881dd83",
+  "protocol_sha256": "bd5c8a169b75d14c02ae4f70f77e13bcb3cc90499e8c2a9b4a2361f628d7e320",
+  "source_sha256": "d8d0800c7cbd7c03f32bd0459cdafff07efcbf2bab3f6241dd5f564c37cb2d33",
+  "aalpy_version": "2.0.0",
+  "library_source_sha256": {
+    "LStar.py": "ee009df929bdfffbaf1ca0c44eeb11049b3efa2e88156a3b5ea71b9c67e570cd",
+    "StatePrefixEqOracle.py": "1fe3600d7452917ba62446f230743413c8b8f78fad51a13ae9a971f9928a847b"
+  },
+  "adapter_parity_words": 32,
+  "termination": "no counterexample found",
+  "seconds_learning": 39.789291881999816,
+  "queries": {
+    "logical_positions": 844188,
+    "physical_positions": 18726912,
+    "forward_calls": 4572,
+    "observed_words": 59436,
+    "conflicts": 0
+  },
+  "library_info": {
+    "learning_rounds": 1,
+    "automaton_size": 60,
+    "queries_learning": 540,
+    "steps_learning": 3618,
+    "queries_eq_oracle": 1500,
+    "steps_eq_oracle": 25050,
+    "learning_time": 2.09,
+    "eq_oracle_time": 37.7,
+    "total_time": 39.79,
+    "characterization_set": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "cache_saved": 3
+  },
+  "methods": {
+    "aalpy": [
+      {
+        "id": "aalpy-1",
+        "K": 60,
+        "missing": 0,
+        "structure_file": "aalpy-1.npz",
+        "native_structure_file": "aalpy-1-native.npz",
+        "native_structure_sha256": "431e8272d0aa9d35dad5504d894dfcec7fc54fb0044ce78e96f03c288d303cfc",
+        "queries_before": {
+          "logical_positions": 23067,
+          "physical_positions": 847872,
+          "forward_calls": 207,
+          "observed_words": 2691,
+          "conflicts": 0
+        },
+        "counterexample": null,
+        "equivalence_seconds": 37.70183864000046,
+        "queries_after": {
+          "logical_positions": 844188,
+          "physical_positions": 18726912,
+          "forward_calls": 4572,
+          "observed_words": 59436,
+          "conflicts": 0
+        },
+        "structure_sha256": "7c00e64e016cf7a9d8b19519b121a26cd287a146ef3a44cceb559929d27579f1",
+        "teacher_naming": {
+          "named_states": 60,
+          "states": 60,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "selection_agreement": 1.0,
+        "task_naming": {
+          "named_states": 60,
+          "states": 60,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "task_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180,
+          "reachable_extracted_states": 60,
+          "reachable_task_states": 60
+        },
+        "teacher_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180,
+          "reachable_extracted_states": 60,
+          "reachable_task_states": 60
+        },
+        "tests": {
+          "128": {
+            "positions": 8192,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "2048": {
+            "positions": 131072,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "32768": {
+            "positions": 2097152,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          }
+        },
+        "native_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180
+        }
+      }
+    ]
+  },
+  "selection": {
+    "aalpy": {
+      "relative": "aalpy-1",
+      "strict": "aalpy-1"
+    }
+  },
+  "native_last_id": "aalpy-1",
+  "frozen_selection_sha256": "8f1e8d3829d37f410d463ad23eea5d8a37bf967c75e3cf2b9e6a6bb7ef6fb6c0"
+}

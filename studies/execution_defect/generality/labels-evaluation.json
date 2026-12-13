@@ -1,0 +1,39 @@
+{
+  "name": "labels",
+  "checkpoint_sha256": "e0bf65862633c5a07e0c7ac833a4aea878f20b03e49d2ab8148d8e1e6d4589ea",
+  "frozen_certificate_sha256": "0044872dce7f30cb49f2177204f48e7addec79122a4d989043119ea8c415e0c3",
+  "certified": true,
+  "source_sha256": "ba922929de1ade0546d19279af18e763f44d39a35c02ba28431a4ffde067cfe9",
+  "states": 60,
+  "proved": true,
+  "transitions_checked": 180,
+  "start_correct": true,
+  "readout_coverage": true,
+  "transition_errors": 0,
+  "lengths": {
+    "128": {
+      "transport_terminal_accuracy": 1.0,
+      "exact_terminal_accuracy": 1.0,
+      "neural_terminal_accuracy": 1.0,
+      "neural_tail64_accuracy": 1.0
+    },
+    "2048": {
+      "transport_terminal_accuracy": 0.765625,
+      "exact_terminal_accuracy": 1.0,
+      "neural_terminal_accuracy": 0.6875,
+      "neural_tail64_accuracy": 0.691650390625
+    },
+    "8192": {
+      "transport_terminal_accuracy": 0.234375,
+      "exact_terminal_accuracy": 1.0,
+      "neural_terminal_accuracy": 0.1875,
+      "neural_tail64_accuracy": 0.220458984375
+    },
+    "32768": {
+      "transport_terminal_accuracy": 0.03125,
+      "exact_terminal_accuracy": 1.0,
+      "neural_terminal_accuracy": 0.03125,
+      "neural_tail64_accuracy": 0.0361328125
+    }
+  }
+}

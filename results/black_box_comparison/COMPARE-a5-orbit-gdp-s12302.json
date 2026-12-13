@@ -1,0 +1,369 @@
+{
+  "group": "a5",
+  "seed": 12302,
+  "order": 60,
+  "teacher": {
+    "2048": {
+      "errors": 1627,
+      "tail_errors": 174,
+      "positions": 131072,
+      "tail_positions": 4096,
+      "agree_teacher": 1.0
+    },
+    "131072": {
+      "errors": 1867578,
+      "tail_errors": 1024,
+      "positions": 2097152,
+      "tail_positions": 1024,
+      "agree_teacher": 1.0
+    }
+  },
+  "arms": {
+    "internal_k1b": {
+      "rule": "k1b",
+      "tokens": 266240,
+      "wall_s": 12.201016959021217,
+      "reads_weights": true,
+      "tol": 0.03562247890262444,
+      "K": 60,
+      "verification": {
+        "K": 60,
+        "tokens_are_permutations": true,
+        "identity_tokens": [
+          0
+        ],
+        "group_order": 60,
+        "regular": true,
+        "transitive": true,
+        "latin_square": true,
+        "identity_is_start": true
+      },
+      "structure": {
+        "bijective": true,
+        "transitions_correct": 1.0,
+        "start_correct": true
+      },
+      "status": "ok",
+      "storage_bytes": 571269,
+      "2048": {
+        "errors": 0,
+        "tail_errors": 0,
+        "positions": 131072,
+        "tail_positions": 4096,
+        "agree_teacher": 0.9875869750976562,
+        "inference_s_per_seq": 0.009170090046836776
+      },
+      "131072": {
+        "errors": 0,
+        "tail_errors": 0,
+        "positions": 2097152,
+        "tail_positions": 1024,
+        "agree_teacher": 0.10946941375732422,
+        "inference_s_per_seq": 0.10734421712459152
+      }
+    },
+    "internal_relative": {
+      "rule": "relative",
+      "tokens": 266240,
+      "wall_s": 12.201016959021217,
+      "reads_weights": true,
+      "tol": 0.03562247890262444,
+      "K": 60,
+      "verification": {
+        "K": 60,
+        "tokens_are_permutations": true,
+        "identity_tokens": [
+          0
+        ],
+        "group_order": 60,
+        "regular": true,
+        "transitive": true,
+        "latin_square": true,
+        "identity_is_start": true
+      },
+      "structure": {
+        "bijective": true,
+        "transitions_correct": 1.0,
+        "start_correct": true
+      },
+      "status": "ok",
+      "storage_bytes": 571269,
+      "2048": {
+        "errors": 0,
+        "tail_errors": 0,
+        "positions": 131072,
+        "tail_positions": 4096,
+        "agree_teacher": 0.9875869750976562,
+        "inference_s_per_seq": 0.008588947031284988
+      },
+      "131072": {
+        "errors": 0,
+        "tail_errors": 0,
+        "positions": 2097152,
+        "tail_positions": 1024,
+        "agree_teacher": 0.10946941375732422,
+        "inference_s_per_seq": 0.10678867468686803
+      }
+    },
+    "robust_k1b": {
+      "rule": "k1b",
+      "tokens": 20735987,
+      "rows": 25975,
+      "wall_s": 8.121887646004325,
+      "peak_rss_mb": 2001.48828125,
+      "peak_cuda_mb": 277.228515625,
+      "candidates": [
+        {
+          "rho": 0.02,
+          "K": 60,
+          "status": "ok",
+          "consistency": 1.0,
+          "missing": 0,
+          "agree": 1.0
+        },
+        {
+          "rho": 0.05,
+          "K": 60,
+          "status": "ok",
+          "consistency": 1.0,
+          "missing": 0,
+          "agree": 1.0
+        },
+        {
+          "rho": 0.1,
+          "K": 60,
+          "status": "ok",
+          "consistency": 1.0,
+          "missing": 0,
+          "agree": 1.0
+        },
+        {
+          "rho": 0.2,
+          "K": 60,
+          "status": "ok",
+          "consistency": 1.0,
+          "missing": 0,
+          "agree": 1.0
+        },
+        {
+          "rho": 0.3,
+          "K": 60,
+          "status": "ok",
+          "consistency": 1.0,
+          "missing": 0,
+          "agree": 1.0
+        }
+      ],
+      "reads_weights": false,
+      "status": "ok",
+      "rho": 0.02,
+      "K": 60,
+      "consistency": 1.0,
+      "missing": 0,
+      "agree_witness": 1.0,
+      "structure": {
+        "bijective": true,
+        "transitions_correct": 1.0,
+        "outputs_correct": 1.0,
+        "min_purity": 1.0,
+        "start_correct": true
+      },
+      "storage_bytes": 960,
+      "2048": {
+        "errors": 0,
+        "tail_errors": 0,
+        "positions": 131072,
+        "tail_positions": 4096,
+        "agree_teacher": 0.9875869750976562,
+        "inference_s_per_seq": 4.0600328020445886e-05
+      },
+      "131072": {
+        "errors": 0,
+        "tail_errors": 0,
+        "positions": 2097152,
+        "tail_positions": 1024,
+        "agree_teacher": 0.10946941375732422,
+        "inference_s_per_seq": 0.007706038374635682
+      }
+    },
+    "robust_relative": {
+      "rule": "relative",
+      "tokens": 20735987,
+      "rows": 25975,
+      "wall_s": 8.121887646004325,
+      "peak_rss_mb": 2001.48828125,
+      "peak_cuda_mb": 277.228515625,
+      "candidates": [
+        {
+          "rho": 0.02,
+          "K": 60,
+          "status": "ok",
+          "consistency": 1.0,
+          "missing": 0,
+          "agree": 1.0
+        },
+        {
+          "rho": 0.05,
+          "K": 60,
+          "status": "ok",
+          "consistency": 1.0,
+          "missing": 0,
+          "agree": 1.0
+        },
+        {
+          "rho": 0.1,
+          "K": 60,
+          "status": "ok",
+          "consistency": 1.0,
+          "missing": 0,
+          "agree": 1.0
+        },
+        {
+          "rho": 0.2,
+          "K": 60,
+          "status": "ok",
+          "consistency": 1.0,
+          "missing": 0,
+          "agree": 1.0
+        },
+        {
+          "rho": 0.3,
+          "K": 60,
+          "status": "ok",
+          "consistency": 1.0,
+          "missing": 0,
+          "agree": 1.0
+        }
+      ],
+      "reads_weights": false,
+      "status": "ok",
+      "rho": 0.02,
+      "K": 60,
+      "consistency": 1.0,
+      "missing": 0,
+      "agree_witness": 1.0,
+      "structure": {
+        "bijective": true,
+        "transitions_correct": 1.0,
+        "outputs_correct": 1.0,
+        "min_purity": 1.0,
+        "start_correct": true
+      },
+      "storage_bytes": 960,
+      "2048": {
+        "errors": 0,
+        "tail_errors": 0,
+        "positions": 131072,
+        "tail_positions": 4096,
+        "agree_teacher": 0.9875869750976562,
+        "inference_s_per_seq": 4.4990468722971855e-05
+      },
+      "131072": {
+        "errors": 0,
+        "tail_errors": 0,
+        "positions": 2097152,
+        "tail_positions": 1024,
+        "agree_teacher": 0.10946941375732422,
+        "inference_s_per_seq": 0.007795783437359205
+      }
+    },
+    "faithful_k1b": {
+      "rule": "k1b",
+      "tokens": 20735987,
+      "rows": 25975,
+      "wall_s": 7.377848534000805,
+      "peak_rss_mb": 2085.87890625,
+      "peak_cuda_mb": 277.228515625,
+      "candidates": [
+        {
+          "rho": 0.0,
+          "K": 60,
+          "status": "ok",
+          "consistency": 1.0,
+          "missing": 0,
+          "agree": 1.0
+        }
+      ],
+      "reads_weights": false,
+      "status": "ok",
+      "rho": 0.0,
+      "K": 60,
+      "consistency": 1.0,
+      "missing": 0,
+      "agree_witness": 1.0,
+      "structure": {
+        "bijective": true,
+        "transitions_correct": 1.0,
+        "outputs_correct": 1.0,
+        "min_purity": 1.0,
+        "start_correct": true
+      },
+      "storage_bytes": 960,
+      "2048": {
+        "errors": 0,
+        "tail_errors": 0,
+        "positions": 131072,
+        "tail_positions": 4096,
+        "agree_teacher": 0.9875869750976562,
+        "inference_s_per_seq": 4.4937140728507075e-05
+      },
+      "131072": {
+        "errors": 0,
+        "tail_errors": 0,
+        "positions": 2097152,
+        "tail_positions": 1024,
+        "agree_teacher": 0.10946941375732422,
+        "inference_s_per_seq": 0.007173241187956592
+      }
+    },
+    "faithful_relative": {
+      "rule": "relative",
+      "tokens": 20735987,
+      "rows": 25975,
+      "wall_s": 7.377848534000805,
+      "peak_rss_mb": 2085.87890625,
+      "peak_cuda_mb": 277.228515625,
+      "candidates": [
+        {
+          "rho": 0.0,
+          "K": 60,
+          "status": "ok",
+          "consistency": 1.0,
+          "missing": 0,
+          "agree": 1.0
+        }
+      ],
+      "reads_weights": false,
+      "status": "ok",
+      "rho": 0.0,
+      "K": 60,
+      "consistency": 1.0,
+      "missing": 0,
+      "agree_witness": 1.0,
+      "structure": {
+        "bijective": true,
+        "transitions_correct": 1.0,
+        "outputs_correct": 1.0,
+        "min_purity": 1.0,
+        "start_correct": true
+      },
+      "storage_bytes": 960,
+      "2048": {
+        "errors": 0,
+        "tail_errors": 0,
+        "positions": 131072,
+        "tail_positions": 4096,
+        "agree_teacher": 0.9875869750976562,
+        "inference_s_per_seq": 4.2217718828396755e-05
+      },
+      "131072": {
+        "errors": 0,
+        "tail_errors": 0,
+        "positions": 2097152,
+        "tail_positions": 1024,
+        "agree_teacher": 0.10946941375732422,
+        "inference_s_per_seq": 0.00766578493767156
+      }
+    }
+  }
+}

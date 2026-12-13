@@ -1,0 +1,155 @@
+{
+  "status": "completed",
+  "arm": "lstm-h80",
+  "task": "a5",
+  "seed": 12314,
+  "lr": "1e-3",
+  "lengths": [
+    128,
+    2048,
+    8192
+  ],
+  "commit": "0cddb6c1f96650308c2238ef21f046e9f2014bdb",
+  "git_tree_dirty": false,
+  "source_sha256": {
+    "tools/iclr_pushback_run.py": "7f920a457e4e2981085f5e067c2b46a389ac8bff0bcf84df57817b844a383a48",
+    "tools/wordproblem_long.py": "861b5282ff98fb3121b15bae18a875315d4e30f8cf17473b26f20180d370d7c3",
+    "zoology/train.py": "2f849aea1719a638e4135b5f48c5a1f336138320ebb97d811dde95ee41f7899d",
+    "zoology/data/word_problems.py": "84ee7e92e369367dd297483a6c0f8860426d8d46e35c3080bed877bb6caa700c",
+    "zoology/experiments/architectures.py": "6fd546bd7c5f74c9b1baf2b308860e71de0ad81684a51a1910895c79f31801ce",
+    "zoology/mixers/tally_orbit.py": "171fcc1fa114b1d0e06f535bda726c8d00172b25b5c9594bf0bf439526a118a5",
+    "zoology/mixers/rnn_baselines.py": "bec22e43a2d813f3355b296f1da54923df0f1a16e4533718a672b3ae2e62be53"
+  },
+  "selection": "unchanged minimum L128 validation loss; later ties",
+  "command": [
+    "tools/iclr_pushback_run.py",
+    "--arm",
+    "lstm-h80",
+    "--task",
+    "a5",
+    "--seed",
+    "12314",
+    "--lr",
+    "1e-3",
+    "--out-dir",
+    "<results-dir>"
+  ],
+  "evaluation": {
+    "128": {
+      "hits": 8189,
+      "positions": 8192,
+      "tail64_hits": 4093,
+      "tail64_positions": 4096,
+      "accuracy": 0.9996337890625,
+      "tail64": 0.999267578125,
+      "printed": {
+        "acc": 0.9996,
+        "tail64": 0.9993
+      },
+      "recount_matches_printed": true
+    },
+    "2048": {
+      "hits": 65794,
+      "positions": 131072,
+      "tail64_hits": 832,
+      "tail64_positions": 4096,
+      "accuracy": 0.5019683837890625,
+      "tail64": 0.203125,
+      "printed": {
+        "acc": 0.502,
+        "tail64": 0.2031
+      },
+      "recount_matches_printed": true
+    },
+    "8192": {
+      "hits": 102648,
+      "positions": 524288,
+      "tail64_hits": 566,
+      "tail64_positions": 4096,
+      "accuracy": 0.1957855224609375,
+      "tail64": 0.13818359375,
+      "printed": {
+        "acc": 0.1958,
+        "tail64": 0.1382
+      },
+      "recount_matches_printed": true
+    }
+  },
+  "config": {
+    "data": {
+      "train_configs": [
+        {
+          "vocab_size": 64,
+          "num_examples": 20000,
+          "input_seq_len": 128
+        }
+      ],
+      "validation_configs": [
+        {
+          "vocab_size": 64,
+          "num_examples": 1000,
+          "input_seq_len": 128
+        }
+      ],
+      "test_configs": [],
+      "batch_size": [
+        64,
+        64,
+        32
+      ],
+      "seed": 12314,
+      "cache_dir": null,
+      "force_cache": false,
+      "num_passes": 1
+    },
+    "model": {
+      "sequence_mixer": {
+        "name": "zoology.mixers.rnn_baselines.LSTMMixer",
+        "kwargs": {
+          "hidden_size": 80
+        }
+      },
+      "state_mixer": {
+        "name": "zoology.mixers.mlp.MLP",
+        "kwargs": {
+          "hidden_mult": 4
+        }
+      },
+      "d_model": 64,
+      "n_layers": 2,
+      "multiplier": 1,
+      "max_position_embeddings": 0,
+      "learnable_word_embeddings": true,
+      "embedding_init_type": "default",
+      "vocab_size": 64,
+      "resid_dropout": 0.0,
+      "embed_dropout": 0.1,
+      "drop_path": 0.0,
+      "layer_norm_epsilon": 1e-05,
+      "pad_vocab_size_multiple": 1,
+      "block_type": "TransformerBlock",
+      "name": "lstm-h80"
+    },
+    "logger": {
+      "project_name": null,
+      "entity": null
+    },
+    "max_epochs": 12,
+    "loss_type": "ce",
+    "input_type": "discrete",
+    "early_stopping_metric": null,
+    "early_stopping_threshold": 0.99,
+    "selection_metric": "validation/loss",
+    "selection_mode": "min",
+    "slice_keys": [],
+    "learning_rate": 0.001,
+    "weight_decay": 0.1,
+    "seed": 12314,
+    "launch_id": null,
+    "sweep_id": null,
+    "run_id": "PB-a5-lstm-h80-lr1e-3-s12314"
+  },
+  "checkpoint_sha256": "ebe273e41b0b72c8108a308019cd7608bd1bb2c09dec72e703e93df3a38bb0b3",
+  "parameters": 174720,
+  "elapsed_seconds": 32.62914968500263
+}

@@ -1,0 +1,9 @@
+# Preserve archived bytes across platforms.
+* -text
+*.sh text eol=lf
+*.svg text eol=lf
+*.pt binary
+*.npz binary
+*.gz binary
+*.pdf binary
+*.png binary

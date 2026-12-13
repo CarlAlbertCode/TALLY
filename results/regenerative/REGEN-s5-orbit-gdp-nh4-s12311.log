@@ -1,0 +1,9 @@
+  field 0: subspace_rank=4  invariance_leak_max=0.13089045882225037  codebook_size=120  margin_half_min_distance=1.0  closure_residual=0.014816668815910816  member_residual=0.16217546164989471  regenerated=True  diagnostic_character_norm=1.000749945640564  diagnostic_codebook_label_pairs=120  diagnostic_labels_seen=120
+  field 1: subspace_rank=1  invariance_leak_max=0.6638404726982117  codebook_size=1  margin_half_min_distance=inf  closure_residual=0.0  member_residual=0.2521255612373352  regenerated=True  diagnostic_character_norm=1.0  diagnostic_codebook_label_pairs=120  diagnostic_labels_seen=120
+  segment check L262144 x2 regen: 0 differing predictions (hits 524288 unsegmented, 524288 segmented)
+  segment check L262144 x2 plain: 1120 differing predictions (hits 12123 unsegmented, 12128 segmented)
+  segment check L262144 x2 project: 0 differing predictions (hits 10731 unsegmented, 10731 segmented)
+  L128      regen last-64 1.0000 (acc 1.0000)   plain last-64 1.0000 (acc 1.0000)   project last-64 1.0000 (acc 1.0000)
+  L8192     regen last-64 1.0000 (acc 1.0000)   plain last-64 0.5964 (acc 0.8365)   project last-64 0.6399 (acc 0.8379)
+  L131072   regen last-64 1.0000 (acc 1.0000)   plain last-64 0.0332 (acc 0.1365)   project last-64 0.0488 (acc 0.1806)
+  L1048576  regen last-64 1.0000 (acc 1.0000)   project last-64 0.0000 (acc 0.0336)

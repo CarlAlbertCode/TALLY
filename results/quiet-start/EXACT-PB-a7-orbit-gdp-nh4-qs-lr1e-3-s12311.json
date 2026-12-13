@@ -1,0 +1,144 @@
+{
+  "task": "a7",
+  "seed": 12311,
+  "steps": 400,
+  "lr": 0.0001,
+  "batch": 32,
+  "frame_weight": 1.0,
+  "from_scratch": false,
+  "checkpoint": "PB-a7-orbit-gdp-nh4-qs-lr1e-3-s12311.pt",
+  "frame_axes": 7,
+  "original": {
+    "128": {
+      "hits": 8192,
+      "positions": 8192,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "8192": {
+      "hits": 184735,
+      "positions": 262144,
+      "tail64": 0.373046875,
+      "accuracy": 0.7047080993652344
+    },
+    "131072": {
+      "hits": 64934,
+      "positions": 1048576,
+      "tail64": 0.013671875,
+      "accuracy": 0.06192588806152344
+    },
+    "1048576": {
+      "hits": 33166,
+      "positions": 2097152,
+      "tail64": 0.0,
+      "accuracy": 0.015814781188964844
+    }
+  },
+  "installed": {
+    "128": {
+      "hits": 8192,
+      "positions": 8192,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "8192": {
+      "hits": 262144,
+      "positions": 262144,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "131072": {
+      "hits": 1048576,
+      "positions": 1048576,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "1048576": {
+      "hits": 2097152,
+      "positions": 2097152,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    }
+  },
+  "snap_residual_installed": 0.012876772578977595,
+  "fine_tune_seconds": 12.03147574099421,
+  "loss_first_last": [
+    0.011414132826030255,
+    0.005340646347030997
+  ],
+  "fine_tuned": {
+    "128": {
+      "hits": 8192,
+      "positions": 8192,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "8192": {
+      "hits": 262144,
+      "positions": 262144,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "131072": {
+      "hits": 1048576,
+      "positions": 1048576,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "1048576": {
+      "hits": 2097152,
+      "positions": 2097152,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    }
+  },
+  "snap_residual_fine_tuned": 0.04834095886367462,
+  "certified_states_after": 2520,
+  "token_maps_after": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    [
+      0,
+      1,
+      4,
+      3,
+      6,
+      5,
+      2
+    ],
+    [
+      0,
+      2,
+      5,
+      3,
+      4,
+      1,
+      6
+    ],
+    [
+      0,
+      3,
+      2,
+      5,
+      4,
+      1,
+      6
+    ],
+    [
+      1,
+      3,
+      2,
+      0,
+      4,
+      5,
+      6
+    ]
+  ]
+}

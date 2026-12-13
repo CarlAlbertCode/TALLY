@@ -1,0 +1,23 @@
+[
+  {
+    "seed": 12301,
+    "selected_states": 2520,
+    "missing_passive_transitions": 1,
+    "changed_observed_transitions": 0,
+    "same_initial_state": true
+  },
+  {
+    "seed": 12302,
+    "selected_states": 2520,
+    "missing_passive_transitions": 1,
+    "changed_observed_transitions": 0,
+    "same_initial_state": true
+  },
+  {
+    "seed": 12303,
+    "selected_states": 2520,
+    "missing_passive_transitions": 1,
+    "changed_observed_transitions": 0,
+    "same_initial_state": true
+  }
+]

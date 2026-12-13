@@ -1,0 +1,80 @@
+{
+  "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-ssc-conf-s12313.pt",
+  "certificate": "CERT-PROD-a5xa5-orbit-gdp-nh4-ssc-conf-s12313.json",
+  "task": "a5xa5",
+  "seed": 12313,
+  "inner_segment": 131072,
+  "lengths": {
+    "128": {
+      "perm": {
+        "hits": 8192,
+        "positions": 8192,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 1.459263983007986
+      },
+      "plain": {
+        "hits": 8192,
+        "positions": 8192,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.7484712860023137
+      }
+    },
+    "8192": {
+      "perm": {
+        "hits": 245075,
+        "positions": 262144,
+        "tail64_hits": 1857,
+        "tail64_positions": 2048,
+        "accuracy": 0.9348869323730469,
+        "tail64": 0.90673828125,
+        "seconds": 0.5885245199897327
+      },
+      "plain": {
+        "hits": 237312,
+        "positions": 262144,
+        "tail64_hits": 1696,
+        "tail64_positions": 2048,
+        "accuracy": 0.9052734375,
+        "tail64": 0.828125,
+        "seconds": 0.4424478519940749
+      }
+    },
+    "131072": {
+      "perm": {
+        "hits": 968676,
+        "positions": 1048576,
+        "tail64_hits": 478,
+        "tail64_positions": 512,
+        "accuracy": 0.9238014221191406,
+        "tail64": 0.93359375,
+        "seconds": 1.2411862939916318
+      },
+      "plain": {
+        "hits": 546970,
+        "positions": 1048576,
+        "tail64_hits": 132,
+        "tail64_positions": 512,
+        "accuracy": 0.5216312408447266,
+        "tail64": 0.2578125,
+        "seconds": 1.209965722009656
+      }
+    },
+    "1048576": {
+      "perm": {
+        "hits": 1935369,
+        "positions": 2097152,
+        "tail64_hits": 120,
+        "tail64_positions": 128,
+        "accuracy": 0.9228558540344238,
+        "tail64": 0.9375,
+        "seconds": 2.5646698100026697
+      }
+    }
+  }
+}

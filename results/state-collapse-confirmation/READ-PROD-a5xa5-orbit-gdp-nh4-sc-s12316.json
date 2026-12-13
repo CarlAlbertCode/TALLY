@@ -1,0 +1,35 @@
+{
+  "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-sc-s12316.pt",
+  "task": "a5xa5",
+  "seed": 12316,
+  "group_order": 3600,
+  "labels_seen": 3600,
+  "smallest_prototype_gap": 0.46103823396132854,
+  "lengths": {
+    "128": {
+      "hits": 8192,
+      "positions": 8192,
+      "accuracy": 1.0,
+      "tail64": 1.0
+    },
+    "8192": {
+      "hits": 262144,
+      "positions": 262144,
+      "accuracy": 1.0,
+      "tail64": 1.0
+    },
+    "131072": {
+      "hits": 1048576,
+      "positions": 1048576,
+      "accuracy": 1.0,
+      "tail64": 1.0
+    },
+    "1048576": {
+      "hits": 2097152,
+      "positions": 2097152,
+      "accuracy": 1.0,
+      "tail64": 1.0
+    }
+  },
+  "seconds_cpu": 47.70822316799604
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2026-09-22",
+  "scope": "Execution defect study, GRU controls, comparison scoring and manuscript integration",
+  "new_measurements": {
+    "existing_checkpoints_analysed": 10,
+    "operator_intervention_checkpoints": 1,
+    "gru_training_runs": 4,
+    "gru_finite_machines_verified": 3,
+    "gru_extraction_failures": 1
+  },
+  "validation": {
+    "targeted_pytest": "11 passed in source and again from a fresh unpacked supplementary ZIP",
+    "moment_check": "Compared with exhaustive short word enumeration",
+    "operator_parity": "Bit identical float32 operator reconstruction on all ten checkpoints",
+    "integer_checks": "All starts, transitions and outputs checked for three machines; swapped outputs and wrong starts rejected",
+    "provenance": "Checkpoint, certificate and task hashes checked by the study report",
+    "reports": "Execution defect report and comparison report regenerated from unpacked files",
+    "paper": "LaTeX build passed; nine pages through disclosures, references start on page ten; new figure, tables and mathematical appendix visually checked",
+    "archive": "CRC check passed; 61 checkpoints; no Git metadata or temporary directories"
+  },
+  "limits": [
+    "The new pass uses an existing Python environment; it is not a new clean environment installation or a rerun of the full historical experiment suite.",
+    "The external comparator remains a multiclass WL* style adaptation without the original equivalence query loop.",
+    "Failure horizon prediction improves only slightly over a constant baseline; the scaling intervention uses one checkpoint.",
+    "The initial GRU pair was followed by an explicit factorial amendment. Generator changes have mixed outcomes.",
+    "Core 53 model proof counts remain separate from the three new GRU machines."
+  ]
+}

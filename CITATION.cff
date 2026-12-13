@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the TALLY preprint when using this code or its results."
+title: "TALLY"
+type: software
+authors:
+  - family-names: Cacopardo
+    given-names: Carlo Alberto
+version: 1.0.0
+date-released: "2026-12-13"
+repository-code: "https://github.com/CarlAlbertCode/TALLY"
+license: Apache-2.0
+preferred-citation:
+  type: generic
+  title: "TALLY: Learned Approximately, Proved Exactly"
+  authors:
+    - family-names: Cacopardo
+      given-names: Carlo Alberto
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.25139424"
+  url: "https://doi.org/10.5281/zenodo.25139424"

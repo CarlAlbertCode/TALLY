@@ -1,0 +1,146 @@
+{
+  "checkpoints": 4,
+  "checkpoint_relation_pairs": 266,
+  "censored": 0,
+  "methods": {
+    "magnitude_proxy": {
+      "within_factor_two": 182,
+      "finite_predictions": 266,
+      "median_error_factor": 1.5776930929008475,
+      "maximum_error_factor": 5.05773333993073
+    },
+    "directional_prediction": {
+      "within_factor_two": 251,
+      "finite_predictions": 266,
+      "median_error_factor": 1.1010499191018308,
+      "maximum_error_factor": 68.28330963090006
+    },
+    "quadratic_prediction": {
+      "within_factor_two": 265,
+      "finite_predictions": 266,
+      "median_error_factor": 1.0404624277456647,
+      "maximum_error_factor": 2.04
+    }
+  },
+  "per_checkpoint": [
+    {
+      "task": "a5",
+      "seed": 12314,
+      "pairs": 5,
+      "optimistic_constant_factor_two": 5,
+      "metrics": {
+        "directional_prediction": {
+          "observed_failures": 5,
+          "finite_predictions": 5,
+          "within_factor_two": 5,
+          "median_absolute_log2_error": 0.058226315704532315,
+          "spearman": 0.9999999999999999
+        },
+        "magnitude_proxy": {
+          "observed_failures": 5,
+          "finite_predictions": 5,
+          "within_factor_two": 5,
+          "median_absolute_log2_error": 0.2553501951214238,
+          "spearman": 0.8999999999999998
+        },
+        "quadratic_prediction": {
+          "observed_failures": 5,
+          "finite_predictions": 5,
+          "within_factor_two": 5,
+          "median_absolute_log2_error": 0.031026895620624544,
+          "spearman": 0.9999999999999999
+        }
+      }
+    },
+    {
+      "task": "a5",
+      "seed": 12315,
+      "pairs": 5,
+      "optimistic_constant_factor_two": 5,
+      "metrics": {
+        "directional_prediction": {
+          "observed_failures": 5,
+          "finite_predictions": 5,
+          "within_factor_two": 5,
+          "median_absolute_log2_error": 0.09267417279661568,
+          "spearman": 0.8999999999999998
+        },
+        "magnitude_proxy": {
+          "observed_failures": 5,
+          "finite_predictions": 5,
+          "within_factor_two": 5,
+          "median_absolute_log2_error": 0.26652531856845735,
+          "spearman": 0.9999999999999999
+        },
+        "quadratic_prediction": {
+          "observed_failures": 5,
+          "finite_predictions": 5,
+          "within_factor_two": 5,
+          "median_absolute_log2_error": 0.0379678501990205,
+          "spearman": 0.9999999999999999
+        }
+      }
+    },
+    {
+      "task": "s5",
+      "seed": 12314,
+      "pairs": 128,
+      "optimistic_constant_factor_two": 106,
+      "metrics": {
+        "directional_prediction": {
+          "observed_failures": 128,
+          "finite_predictions": 128,
+          "within_factor_two": 119,
+          "median_absolute_log2_error": 0.12929094222538093,
+          "spearman": 0.8726813682856814
+        },
+        "magnitude_proxy": {
+          "observed_failures": 128,
+          "finite_predictions": 128,
+          "within_factor_two": 88,
+          "median_absolute_log2_error": 0.66588460497636,
+          "spearman": 0.6434138594218107
+        },
+        "quadratic_prediction": {
+          "observed_failures": 128,
+          "finite_predictions": 128,
+          "within_factor_two": 127,
+          "median_absolute_log2_error": 0.06413033741971558,
+          "spearman": 0.990648204520904
+        }
+      }
+    },
+    {
+      "task": "s5",
+      "seed": 12315,
+      "pairs": 128,
+      "optimistic_constant_factor_two": 93,
+      "metrics": {
+        "directional_prediction": {
+          "observed_failures": 128,
+          "finite_predictions": 128,
+          "within_factor_two": 122,
+          "median_absolute_log2_error": 0.14707476599344593,
+          "spearman": 0.9356557864421046
+        },
+        "magnitude_proxy": {
+          "observed_failures": 128,
+          "finite_predictions": 128,
+          "within_factor_two": 84,
+          "median_absolute_log2_error": 0.6705951544457514,
+          "spearman": 0.9070878705314662
+        },
+        "quadratic_prediction": {
+          "observed_failures": 128,
+          "finite_predictions": 128,
+          "within_factor_two": 128,
+          "median_absolute_log2_error": 0.05674295980042225,
+          "spearman": 0.9969926935336643
+        }
+      }
+    }
+  ],
+  "optimistic_constant_factor_two": 209,
+  "quadratic_finite_upper_bounds": 198,
+  "median_bound_safe_fraction": 0.8695652173913043
+}

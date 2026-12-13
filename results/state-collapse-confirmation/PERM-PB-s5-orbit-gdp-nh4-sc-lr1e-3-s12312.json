@@ -1,0 +1,80 @@
+{
+  "checkpoint": "PB-s5-orbit-gdp-nh4-sc-lr1e-3-s12312.pt",
+  "certificate": "CERT-PB-s5-orbit-gdp-nh4-sc-lr1e-3-s12312.json",
+  "task": "s5",
+  "seed": 12312,
+  "inner_segment": 131072,
+  "lengths": {
+    "128": {
+      "perm": {
+        "hits": 3718,
+        "positions": 8192,
+        "tail64_hits": 1814,
+        "tail64_positions": 4096,
+        "accuracy": 0.453857421875,
+        "tail64": 0.44287109375,
+        "seconds": 1.567547033992014
+      },
+      "plain": {
+        "hits": 8192,
+        "positions": 8192,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.8017786249984056
+      }
+    },
+    "8192": {
+      "perm": {
+        "hits": 110812,
+        "positions": 262144,
+        "tail64_hits": 859,
+        "tail64_positions": 2048,
+        "accuracy": 0.4227142333984375,
+        "tail64": 0.41943359375,
+        "seconds": 0.5009320349927293
+      },
+      "plain": {
+        "hits": 175582,
+        "positions": 262144,
+        "tail64_hits": 830,
+        "tail64_positions": 2048,
+        "accuracy": 0.6697921752929688,
+        "tail64": 0.4052734375,
+        "seconds": 0.4069171750015812
+      }
+    },
+    "131072": {
+      "perm": {
+        "hits": 437418,
+        "positions": 1048576,
+        "tail64_hits": 237,
+        "tail64_positions": 512,
+        "accuracy": 0.41715431213378906,
+        "tail64": 0.462890625,
+        "seconds": 1.0811718949989881
+      },
+      "plain": {
+        "hits": 113716,
+        "positions": 1048576,
+        "tail64_hits": 2,
+        "tail64_positions": 512,
+        "accuracy": 0.10844802856445312,
+        "tail64": 0.00390625,
+        "seconds": 1.058219056998496
+      }
+    },
+    "1048576": {
+      "perm": {
+        "hits": 875295,
+        "positions": 2097152,
+        "tail64_hits": 28,
+        "tail64_positions": 128,
+        "accuracy": 0.4173731803894043,
+        "tail64": 0.21875,
+        "seconds": 2.206715570006054
+      }
+    }
+  }
+}

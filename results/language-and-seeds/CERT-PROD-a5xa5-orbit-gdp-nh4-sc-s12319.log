@@ -1,0 +1,4 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+<repository>/.venv-fla/lib/python3.10/site-packages/fla/utils/_device.py:100: UserWarning: Triton is not supported on current platform, roll back to CPU.
+  _cpu_device_warning()
+{"checkpoint": "PROD-a5xa5-orbit-gdp-nh4-sc-s12319.pt", "task": "a5xa5", "seed": 12319, "group_order": 3600, "tokens": 5, "subspace_rank": 7, "rank_floor": 0.05, "examples": 256, "frame_kind": "axis", "frame_search": {"pool": 1110, "axis_candidates": 12, "distinct_fixed_subspaces": 33, "invertible_tokens": 5, "tokens": 5, "reason": "no orbit or union of orbits spans R^r within the cap"}, "certified": false, "reason": "no orbit or union of orbits spans R^r within the cap", "seconds_cpu": 2.339813974002027}

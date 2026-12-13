@@ -1,0 +1,84 @@
+\section{What still goes wrong after repair?}
+\label{sec:later}
+Three copies of $a$ leave every object in place. Does the neural decoder give the same answer
+before and after those moves? The integer executor in Section~\ref{sec:proof} bypasses that decoder.
+How much of the error can be fixed while keeping the decoder? The experiments below
+followed the original study. Several reuse models. Some tests grew out of earlier failures.
+
+\paragraph{When the network first makes a mistake.}
+When a word repeats, the correct state returns to its starting point after a fixed number of
+moves. The learned state usually misses that point by a little. A quadratic in the number of returns
+approximates the effect of repeating that small miss.
+At each position in the period the calculation asks when a different prototype will be
+closer. The test compares that forecast with the \emph{first wrong output of the full network},
+even if the error falls partway through a period. Section~\ref{sec:analog} instead measures the mean
+squared error in the state.
+
+On ten $A_5$ and $S_5$ checkpoints the forecast is within a factor of two on 318 of 320 periodic
+cases. Directly simulating the transport gives 314/320. Both use the same readout. The quadratic
+calculation relies on repetition. Even direct simulation gives only 80/153 within a factor of two on
+random streams with an observed neural error (Appendix~\ref{app:forecast}).
+
+Two errors of the same size can add up or cancel. Changing the sign of the logarithmic
+defect in selected operators preserves the length of the local error on \emph{every} vector in
+exact arithmetic. It can change how successive errors add up. For one $S_5$ word, the forecast put the
+earliest failure at token 222 and the latest
+at 767. With those two choices of signs the network first erred at tokens 202 and 727.
+Across 32 comparisons the forecast got the order right in 24, with one tie and seven reversals.
+
+\paragraph{Keeping the decoder.}
+Two words that reach the same recovered state should agree on where to go next. The repair chooses one
+short word for each state. It then adjusts the operators so that extending a short word by one token gives
+nearly the
+same state as the short word chosen for its successor. The fit covers every edge of the recovered graph
+and uses no additional
+task labels. Only the first transport head changes. The network keeps its usual decoder
+(Appendix~\ref{app:fit}).
+
+Across eleven checkpoints and 48 streams per checkpoint, the number of complete streams with
+no output errors rises from 10 to 487 out of 528. Each stream has 16,384 tokens. An ordinary
+optimiser on the same objective succeeds on exactly the same streams as the bounded solver designed for
+this fit.
+On the remaining 41 streams the network makes mistakes even though the direct transport readout
+is correct at every position.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{figures/history.pdf}
+\caption{Changing the history while keeping the answer fixed. Each row follows the same 704 selected
+prefixes for one repaired model. Each prefix gets 80 identity tokens, then either 80 more identities or a
+different word of length 80 whose product is the identity. Counts are wrong neural answers at the
+end of each prefix or extension. The direct transport readout stays correct. The two rightmost
+columns are alternatives from the same boundary.}\label{fig:memory}
+\end{figure}
+
+\paragraph{Changing the history without changing the answer.}
+Appending an identity token should leave the answer alone. So should appending a sequence of moves
+that takes the group back to the identity. Such a sequence is a \emph{neutral word}. If the rest
+of the network uses information about the path, it may respond differently to these two ways of
+doing nothing.
+
+The test covers 2,816 selected positions across four repaired models on fresh inputs. The two models for each
+group saw the same words. Before any extension, 19 answers were wrong, all on one model. Appending 80
+identity tokens corrected five of those
+answers but introduced 451 new errors across the four models (Figure~\ref{fig:memory}).
+
+Both continuations in the next test start from those same prefixes, including the 80 identities. A second
+block of identities
+corrected ten errors and introduced another 207. A neutral word built from a uniform random walk and
+a return path corrected all 465 errors and introduced none. Both extensions have the same length.
+A short representative word run from the start also gives every final answer correctly. These tests
+concern the answer at the end of the word. The network can still make mistakes along the way.
+
+\paragraph{Which part of the network carries this effect?}
+A separate test used 16 prefixes from one $A_5$ stream. Each pair of runs reached the same
+task state by different paths. The test swapped the recurrent and convolution memories
+between runs, keeping the first transport state fixed and varying the second separately. With memory from
+the run ending in a varied neutral
+word, all 16 answers were right at each of the next eight identity tokens. With memory from the run
+ending in repeated identities, all 16 were wrong. Swapping both memories together switched all 16 answers
+regardless of the second transport state. The contribution of each layer and convolution remains open
+(Appendix~\ref{app:historytest}).
+
+The original transport can drift away from the right group state. Here the transport still gives
+the right answer. The error depends on what the rest of the network remembers about the path.
+

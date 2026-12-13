@@ -1,0 +1,18 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+tools/lm_check.py:91: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:822.)
+  curve.append([step, float(loss) / math.log(2)])
+  step     0  train bits/byte 8.0269
+  step   250  train bits/byte 2.2744
+  step   500  train bits/byte 2.0699
+  step   750  train bits/byte 1.9862
+  step  1000  train bits/byte 1.9340
+  step  1250  train bits/byte 1.8716
+  step  1500  train bits/byte 1.8145
+  step  1750  train bits/byte 1.8542
+  step  2000  train bits/byte 1.7184
+  step  2250  train bits/byte 1.8241
+  step  2500  train bits/byte 1.7306
+  step  2750  train bits/byte 1.7802
+  step  2999  train bits/byte 1.7534
+  gated-deltaproduct-nh4-ev1-h4 seed 12312: val 1.8302  test 1.8604  val@2048 1.8201 bits/byte  (1,311,648 parameters)

@@ -1,0 +1,36 @@
+{
+  "task": "a5r",
+  "dim": 8,
+  "states": 60,
+  "tokens": 4,
+  "images_per_token": [
+    60,
+    60,
+    60,
+    1
+  ],
+  "separation": 0.5,
+  "steps": 4000,
+  "restarts": {
+    "axis gates": {
+      "worst_error_best_restart": 0.006548875477164984,
+      "point_gap": 0.49832314252853394,
+      "all_errors": [
+        0.0133,
+        0.0065,
+        0.0078,
+        0.0075
+      ]
+    },
+    "one gate": {
+      "worst_error_best_restart": 0.007221892010420561,
+      "point_gap": 0.49851876497268677,
+      "all_errors": [
+        0.0093,
+        0.0084,
+        0.0086,
+        0.0072
+      ]
+    }
+  }
+}

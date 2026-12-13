@@ -1,0 +1,32 @@
+No logger specified, skipping...
+data=DataConfig(train_configs=[WordProblemConfig(vocab_size=32768, num_examples=20000, input_seq_len=128, name='word_problem', group='a8')], validation_configs=[WordProblemConfig(vocab_size=32768, num_examples=1000, input_seq_len=128, name='word_problem', group='a8')], test_configs=[], batch_size=(64, 64, 32), seed=12311, cache_dir=None, force_cache=False, num_passes=1) model=ModelConfig(sequence_mixer=ModuleConfig(name='zoology.mixers.delta_upgrades.GatedDeltaProduct', kwargs={'expand_v': 1.0, 'num_heads': 4, 'num_v_heads': None, 'num_householder': 4, 'allow_neg_eigval': True, 'use_forget_gate': True, 'use_short_conv': True, 'conv_size': 4, 'pin_beta': None, 'reachable_beta': None, 'learn_init_state': False, 'init_state_mode': 'zero', 'init_state_sigma': 1.0}), state_mixer=ModuleConfig(name='zoology.mixers.mlp.MLP', kwargs={'hidden_mult': 4}), d_model=64, n_layers=2, multiplier=1, max_position_embeddings=0, learnable_word_embeddings=True, embedding_init_type='default', vocab_size=32768, resid_dropout=0.0, embed_dropout=0.1, drop_path=0.0, layer_norm_epsilon=1e-05, pad_vocab_size_multiple=1, block_type='TransformerBlock', name='gated-deltaproduct-nh4-ev1-h4') logger=LoggerConfig(project_name=None, entity=None) max_epochs=12 loss_type='ce' input_type='discrete' early_stopping_metric=None early_stopping_threshold=0.99 selection_metric='validation/loss' selection_mode='min' slice_keys=[] learning_rate=0.001 weight_decay=0.1 seed=12311 launch_id=None sweep_id=None run_id='PB-a8-gated-deltaproduct-nh4-ev1-h4-lr1e-3-s12311'
+Generating dataset...
+Generating dataset...
+Train Epoch 0/12: 100%|██████████| 313/313 [00:21<00:00, 14.31it/s, loss=9.41]
+Validation Epoch 0/12: 100%|██████████| 16/16 [00:00<00:00, 30.04it/s, validation/loss=9.36, validation/accuracy=0.0196]
+Train Epoch 1/12: 100%|██████████| 313/313 [00:20<00:00, 15.09it/s, loss=9.08]
+Validation Epoch 1/12: 100%|██████████| 16/16 [00:00<00:00, 34.43it/s, validation/loss=9.05, validation/accuracy=0.0277]
+Train Epoch 2/12: 100%|██████████| 313/313 [00:20<00:00, 15.30it/s, loss=8.61]
+Validation Epoch 2/12: 100%|██████████| 16/16 [00:00<00:00, 34.67it/s, validation/loss=8.6, validation/accuracy=0.0401]
+Train Epoch 3/12: 100%|██████████| 313/313 [00:20<00:00, 15.49it/s, loss=8.11]
+Validation Epoch 3/12: 100%|██████████| 16/16 [00:00<00:00, 34.89it/s, validation/loss=8.09, validation/accuracy=0.0514]
+Train Epoch 4/12: 100%|██████████| 313/313 [00:20<00:00, 15.47it/s, loss=6.43]
+Validation Epoch 4/12: 100%|██████████| 16/16 [00:00<00:00, 34.50it/s, validation/loss=6.19, validation/accuracy=0.102]
+Train Epoch 5/12: 100%|██████████| 313/313 [00:20<00:00, 15.21it/s, loss=2.83]
+Validation Epoch 5/12: 100%|██████████| 16/16 [00:00<00:00, 31.05it/s, validation/loss=2.7, validation/accuracy=0.56]
+Train Epoch 6/12: 100%|██████████| 313/313 [00:21<00:00, 14.86it/s, loss=1.28]
+Validation Epoch 6/12: 100%|██████████| 16/16 [00:00<00:00, 32.17it/s, validation/loss=1.19, validation/accuracy=0.951]
+Train Epoch 7/12: 100%|██████████| 313/313 [00:21<00:00, 14.67it/s, loss=0.656]
+Validation Epoch 7/12: 100%|██████████| 16/16 [00:00<00:00, 30.30it/s, validation/loss=0.604, validation/accuracy=0.996]
+Train Epoch 8/12: 100%|██████████| 313/313 [00:20<00:00, 15.19it/s, loss=0.416]
+Validation Epoch 8/12: 100%|██████████| 16/16 [00:00<00:00, 33.61it/s, validation/loss=0.388, validation/accuracy=0.999]
+Train Epoch 9/12: 100%|██████████| 313/313 [00:20<00:00, 15.34it/s, loss=0.324]
+Validation Epoch 9/12: 100%|██████████| 16/16 [00:00<00:00, 31.58it/s, validation/loss=0.301, validation/accuracy=1]
+Train Epoch 10/12: 100%|██████████| 313/313 [00:21<00:00, 14.75it/s, loss=0.292]
+Validation Epoch 10/12: 100%|██████████| 16/16 [00:00<00:00, 31.21it/s, validation/loss=0.267, validation/accuracy=1]
+Train Epoch 11/12: 100%|██████████| 313/313 [00:21<00:00, 14.79it/s, loss=0.278]
+Validation Epoch 11/12: 100%|██████████| 16/16 [00:00<00:00, 29.56it/s, validation/loss=0.254, validation/accuracy=1]
+
+### gated-deltaproduct-nh4-ev1-h4  group a8 (order 20160)  seed 12311  trained@128  chance 0.0000
+  L128   acc 1.0000   last-64 1.0000   vs chance 20160.0x
+  L2048  acc 0.5034   last-64 0.0293   vs chance 10149.2x

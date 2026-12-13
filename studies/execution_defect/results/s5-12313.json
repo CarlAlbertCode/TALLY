@@ -1,0 +1,184 @@
+{
+  "task": "s5",
+  "seed": 12313,
+  "checkpoint_sha256": "99964916837e44d35e42c8169a3a3c4394515c03ce821ec843fe57acc45725e5",
+  "certificate_sha256": "991d9cd8189d251222031812ce38d96254140f4971a0029192f3a1a8ade7c110",
+  "states": 120,
+  "margin": 0.2094737014766177,
+  "bisimulation_conflicts": 0,
+  "orthogonality_error": 6.574920510710257e-07,
+  "source_sha256": "90cde3ef33c9e30e1720d8abaf04bc81379b4406063a653ecf8fb2fe3a4d30dc",
+  "precision": "float32 operators, float64 propagation",
+  "nseq": 256,
+  "lengths": {
+    "16": {
+      "mse": 0.000653527350583394,
+      "mse_se": 2.4776665308915386e-05,
+      "accuracy": 1.0,
+      "error_quantiles": [
+        0.0002652889128546544,
+        0.000537104461560057,
+        0.0012036074338420478
+      ],
+      "exact_accuracy": 1.0,
+      "predicted_mse": 0.0007049549975036706,
+      "diffusion_prediction": 0.0007056343929297092,
+      "markov_error_bound": 0.016065800872819967
+    },
+    "32": {
+      "mse": 0.0012975388339711998,
+      "mse_se": 4.823610010942112e-05,
+      "accuracy": 1.0,
+      "error_quantiles": [
+        0.0005106076639545832,
+        0.0011316883138627395,
+        0.0023683470511121217
+      ],
+      "exact_accuracy": 1.0,
+      "predicted_mse": 0.0013906781160368809,
+      "diffusion_prediction": 0.0013905351910853468,
+      "markov_error_bound": 0.03169331059366043
+    },
+    "64": {
+      "mse": 0.0027225801981681417,
+      "mse_se": 9.763308458288844e-05,
+      "accuracy": 1.0,
+      "error_quantiles": [
+        0.0010417154722203387,
+        0.00241583482215563,
+        0.004952017507644439
+      ],
+      "exact_accuracy": 1.0,
+      "predicted_mse": 0.0027613113419648894,
+      "diffusion_prediction": 0.002760336787396622,
+      "markov_error_bound": 0.06292980165395054
+    },
+    "128": {
+      "mse": 0.00551517701065098,
+      "mse_se": 0.00019990008173474233,
+      "accuracy": 1.0,
+      "error_quantiles": [
+        0.0021417599354864912,
+        0.004798476731136203,
+        0.009838039900919165
+      ],
+      "exact_accuracy": 1.0,
+      "predicted_mse": 0.005499501895925407,
+      "diffusion_prediction": 0.005499939980019171,
+      "markov_error_bound": 0.12533268460044278
+    },
+    "256": {
+      "mse": 0.011780232544104744,
+      "mse_se": 0.00044677856511409674,
+      "accuracy": 1.0,
+      "error_quantiles": [
+        0.004560240099278733,
+        0.01053231023988891,
+        0.020505879703632705
+      ],
+      "exact_accuracy": 1.0,
+      "predicted_mse": 0.010964605617084011,
+      "diffusion_prediction": 0.010979146365264272,
+      "markov_error_bound": 0.2498814408251043
+    },
+    "512": {
+      "mse": 0.023506959219724035,
+      "mse_se": 0.0009585589365448185,
+      "accuracy": 1.0,
+      "error_quantiles": [
+        0.008669014103999905,
+        0.019840142882512925,
+        0.045560439540471044
+      ],
+      "exact_accuracy": 1.0,
+      "predicted_mse": 0.02184986635043673,
+      "diffusion_prediction": 0.021937559135754472,
+      "markov_error_bound": 0.4979546256525662
+    },
+    "1024": {
+      "mse": 0.04597877787781583,
+      "mse_se": 0.0016676159972295618,
+      "accuracy": 0.9921875,
+      "error_quantiles": [
+        0.0171249921343645,
+        0.040338033758061664,
+        0.07830638257277502
+      ],
+      "exact_accuracy": 1.0,
+      "predicted_mse": 0.04344175136909256,
+      "diffusion_prediction": 0.04385438467673487,
+      "markov_error_bound": 0.9900299019566299
+    },
+    "2048": {
+      "mse": 0.08937637164635064,
+      "mse_se": 0.0034533885210734027,
+      "accuracy": 0.9375,
+      "error_quantiles": [
+        0.034832730254947854,
+        0.07563684615852533,
+        0.16867994564906155
+      ],
+      "exact_accuracy": 1.0,
+      "predicted_mse": 0.08592008396262563,
+      "diffusion_prediction": 0.08768803575869567,
+      "markov_error_bound": 1
+    },
+    "4096": {
+      "mse": 0.1689301561369218,
+      "mse_se": 0.005994932913136786,
+      "accuracy": 0.76953125,
+      "error_quantiles": [
+        0.06774205399555147,
+        0.15016645988266727,
+        0.30139697850211533
+      ],
+      "exact_accuracy": 1.0,
+      "predicted_mse": 0.1681263728515926,
+      "diffusion_prediction": 0.17535533792261726,
+      "markov_error_bound": 1
+    },
+    "8192": {
+      "mse": 0.3244312370547325,
+      "mse_se": 0.01096990821291865,
+      "accuracy": 0.45703125,
+      "error_quantiles": [
+        0.13053556218044934,
+        0.3074959734509657,
+        0.5435613459951165
+      ],
+      "exact_accuracy": 1.0,
+      "predicted_mse": 0.32208535459280674,
+      "diffusion_prediction": 0.35068994225046046,
+      "markov_error_bound": 1
+    },
+    "16384": {
+      "mse": 0.608884918118707,
+      "mse_se": 0.02160626229105955,
+      "accuracy": 0.16796875,
+      "error_quantiles": [
+        0.22355197751655492,
+        0.5362191320888062,
+        1.0736232166832678
+      ],
+      "exact_accuracy": 1.0,
+      "predicted_mse": 0.5922274605150251,
+      "diffusion_prediction": 0.7013591509061469,
+      "markov_error_bound": 1
+    },
+    "32768": {
+      "mse": 1.0096463183901936,
+      "mse_se": 0.0321639030125138,
+      "accuracy": 0.078125,
+      "error_quantiles": [
+        0.39719242706067126,
+        0.9629128449704605,
+        1.6636673071011936
+      ],
+      "exact_accuracy": 1.0,
+      "predicted_mse": 1.008897341402748,
+      "diffusion_prediction": 1.4026975682175198,
+      "markov_error_bound": 1
+    }
+  },
+  "seconds": 2.905956983566284
+}

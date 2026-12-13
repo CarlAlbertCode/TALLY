@@ -1,0 +1,715 @@
+{
+  "gated-deltaproduct-nh4-ev1-h4": {
+    "kwargs": {
+      "allow_neg_eigval": true,
+      "conv_size": 4,
+      "expand_v": 1.0,
+      "init_state_mode": "zero",
+      "init_state_sigma": 1.0,
+      "learn_init_state": false,
+      "num_heads": 4,
+      "num_householder": 4,
+      "num_v_heads": null,
+      "pin_beta": null,
+      "reachable_beta": null,
+      "use_forget_gate": true,
+      "use_short_conv": true
+    },
+    "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct"
+  },
+  "gated-deltaproduct-nh4-ev1-h4-sc": {
+    "kwargs": {
+      "collapse_weight": 1.0,
+      "inner": {
+        "kwargs": {
+          "allow_neg_eigval": true,
+          "conv_size": 4,
+          "expand_v": 1.0,
+          "init_state_mode": "zero",
+          "init_state_sigma": 1.0,
+          "learn_init_state": false,
+          "num_heads": 4,
+          "num_householder": 4,
+          "num_v_heads": null,
+          "pin_beta": null,
+          "reachable_beta": null,
+          "use_forget_gate": true,
+          "use_short_conv": true
+        },
+        "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct"
+      }
+    },
+    "name": "zoology.mixers.collapse_probe.CollapseProbe"
+  },
+  "lstm-h80": {
+    "kwargs": {
+      "hidden_size": 80
+    },
+    "name": "zoology.mixers.rnn_baselines.LSTMMixer"
+  },
+  "mamba2-h8": {
+    "kwargs": {
+      "expand": 2,
+      "head_dim": 16,
+      "num_heads": 8,
+      "state_size": 16
+    },
+    "name": "zoology.mixers.delta_upgrades.Mamba2Mixer"
+  },
+  "orbit-d8-axis4-sc": {
+    "kwargs": {
+      "beta": 2.0,
+      "collapse_weight": 1.0,
+      "dim": 8,
+      "inner": {
+        "kwargs": {
+          "block_size": 8,
+          "dropout": 0.0
+        },
+        "name": "zoology.mixers.slide_attn.SlidingAttn"
+      },
+      "operator": "householder2",
+      "reset_anchors": 4,
+      "reset_axiswise": true,
+      "reset_gate": true
+    },
+    "name": "zoology.mixers.tally_orbit.OrbitField"
+  },
+  "orbit-d8-reset-sc": {
+    "kwargs": {
+      "beta": 2.0,
+      "collapse_weight": 1.0,
+      "dim": 8,
+      "inner": {
+        "kwargs": {
+          "block_size": 8,
+          "dropout": 0.0
+        },
+        "name": "zoology.mixers.slide_attn.SlidingAttn"
+      },
+      "operator": "householder2",
+      "reset_gate": true
+    },
+    "name": "zoology.mixers.tally_orbit.OrbitField"
+  },
+  "orbit-d8-sc": {
+    "kwargs": {
+      "beta": 2.0,
+      "collapse_weight": 1.0,
+      "dim": 8,
+      "inner": {
+        "kwargs": {
+          "block_size": 8,
+          "dropout": 0.0
+        },
+        "name": "zoology.mixers.slide_attn.SlidingAttn"
+      },
+      "operator": "householder2"
+    },
+    "name": "zoology.mixers.tally_orbit.OrbitField"
+  },
+  "orbit-gdp": {
+    "kwargs": {
+      "beta": 2.0,
+      "dim": 8,
+      "inner": {
+        "kwargs": {
+          "allow_neg_eigval": true,
+          "conv_size": 4,
+          "expand_v": 1.0,
+          "init_state_mode": "zero",
+          "init_state_sigma": 1.0,
+          "learn_init_state": false,
+          "num_heads": 4,
+          "num_householder": 2,
+          "num_v_heads": null,
+          "pin_beta": null,
+          "reachable_beta": null,
+          "use_forget_gate": true,
+          "use_short_conv": true
+        },
+        "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct"
+      },
+      "operator": "householder2"
+    },
+    "name": "zoology.mixers.tally_orbit.OrbitField"
+  },
+  "orbit-gdp-nh4": {
+    "kwargs": {
+      "beta": 2.0,
+      "dim": 8,
+      "inner": {
+        "kwargs": {
+          "allow_neg_eigval": true,
+          "conv_size": 4,
+          "expand_v": 1.0,
+          "init_state_mode": "zero",
+          "init_state_sigma": 1.0,
+          "learn_init_state": false,
+          "num_heads": 4,
+          "num_householder": 4,
+          "num_v_heads": null,
+          "pin_beta": null,
+          "reachable_beta": null,
+          "use_forget_gate": true,
+          "use_short_conv": true
+        },
+        "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct"
+      },
+      "operator": "householder2"
+    },
+    "name": "zoology.mixers.tally_orbit.OrbitField"
+  },
+  "orbit-gdp-nh4-1refl": {
+    "kwargs": {
+      "beta": 2.0,
+      "dim": 8,
+      "inner": {
+        "kwargs": {
+          "allow_neg_eigval": true,
+          "conv_size": 4,
+          "expand_v": 1.0,
+          "init_state_mode": "zero",
+          "init_state_sigma": 1.0,
+          "learn_init_state": false,
+          "num_heads": 4,
+          "num_householder": 4,
+          "num_v_heads": null,
+          "pin_beta": null,
+          "reachable_beta": null,
+          "use_forget_gate": true,
+          "use_short_conv": true
+        },
+        "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct"
+      },
+      "operator": "householder1"
+    },
+    "name": "zoology.mixers.tally_orbit.OrbitField"
+  },
+  "orbit-gdp-nh4-axis4": {
+    "kwargs": {
+      "beta": 2.0,
+      "dim": 8,
+      "inner": {
+        "kwargs": {
+          "allow_neg_eigval": true,
+          "conv_size": 4,
+          "expand_v": 1.0,
+          "init_state_mode": "zero",
+          "init_state_sigma": 1.0,
+          "learn_init_state": false,
+          "num_heads": 4,
+          "num_householder": 4,
+          "num_v_heads": null,
+          "pin_beta": null,
+          "reachable_beta": null,
+          "use_forget_gate": true,
+          "use_short_conv": true
+        },
+        "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct"
+      },
+      "operator": "householder2",
+      "reset_anchors": 4,
+      "reset_axiswise": true,
+      "reset_gate": true
+    },
+    "name": "zoology.mixers.tally_orbit.OrbitField"
+  },
+  "orbit-gdp-nh4-axis4-sc": {
+    "kwargs": {
+      "beta": 2.0,
+      "collapse_weight": 1.0,
+      "dim": 8,
+      "inner": {
+        "kwargs": {
+          "allow_neg_eigval": true,
+          "conv_size": 4,
+          "expand_v": 1.0,
+          "init_state_mode": "zero",
+          "init_state_sigma": 1.0,
+          "learn_init_state": false,
+          "num_heads": 4,
+          "num_householder": 4,
+          "num_v_heads": null,
+          "pin_beta": null,
+          "reachable_beta": null,
+          "use_forget_gate": true,
+          "use_short_conv": true
+        },
+        "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct"
+      },
+      "operator": "householder2",
+      "reset_anchors": 4,
+      "reset_axiswise": true,
+      "reset_gate": true
+    },
+    "name": "zoology.mixers.tally_orbit.OrbitField"
+  },
+  "orbit-gdp-nh4-axis4-sc4": {
+    "kwargs": {
+      "beta": 2.0,
+      "collapse_weight": 4.0,
+      "dim": 8,
+      "inner": {
+        "kwargs": {
+          "allow_neg_eigval": true,
+          "conv_size": 4,
+          "expand_v": 1.0,
+          "init_state_mode": "zero",
+          "init_state_sigma": 1.0,
+          "learn_init_state": false,
+          "num_heads": 4,
+          "num_householder": 4,
+          "num_v_heads": null,
+          "pin_beta": null,
+          "reachable_beta": null,
+          "use_forget_gate": true,
+          "use_short_conv": true
+        },
+        "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct"
+      },
+      "operator": "householder2",
+      "reset_anchors": 4,
+      "reset_axiswise": true,
+      "reset_gate": true
+    },
+    "name": "zoology.mixers.tally_orbit.OrbitField"
+  },
+  "orbit-gdp-nh4-b1p99": {
+    "kwargs": {
+      "beta": 1.99,
+      "dim": 8,
+      "inner": {
+        "kwargs": {
+          "allow_neg_eigval": true,
+          "conv_size": 4,
+          "expand_v": 1.0,
+          "init_state_mode": "zero",
+          "init_state_sigma": 1.0,
+          "learn_init_state": false,
+          "num_heads": 4,
+          "num_householder": 4,
+          "num_v_heads": null,
+          "pin_beta": null,
+          "reachable_beta": null,
+          "use_forget_gate": true,
+          "use_short_conv": true
+        },
+        "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct"
+      },
+      "operator": "householder2"
+    },
+    "name": "zoology.mixers.tally_orbit.OrbitField"
+  },
+  "orbit-gdp-nh4-ctx": {
+    "kwargs": {
+      "beta": 2.0,
+      "context_kernel": 4,
+      "dim": 8,
+      "inner": {
+        "kwargs": {
+          "allow_neg_eigval": true,
+          "conv_size": 4,
+          "expand_v": 1.0,
+          "init_state_mode": "zero",
+          "init_state_sigma": 1.0,
+          "learn_init_state": false,
+          "num_heads": 4,
+          "num_householder": 4,
+          "num_v_heads": null,
+          "pin_beta": null,
+          "reachable_beta": null,
+          "use_forget_gate": true,
+          "use_short_conv": true
+        },
+        "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct"
+      },
+      "operator": "householder2"
+    },
+    "name": "zoology.mixers.tally_orbit.OrbitField"
+  },
+  "orbit-gdp-nh4-ctx-qs": {
+    "kwargs": {
+      "beta": 2.0,
+      "context_kernel": 4,
+      "dim": 8,
+      "inner": {
+        "kwargs": {
+          "allow_neg_eigval": true,
+          "conv_size": 4,
+          "expand_v": 1.0,
+          "init_state_mode": "zero",
+          "init_state_sigma": 1.0,
+          "learn_init_state": false,
+          "num_heads": 4,
+          "num_householder": 4,
+          "num_v_heads": null,
+          "pin_beta": null,
+          "reachable_beta": null,
+          "use_forget_gate": true,
+          "use_short_conv": true
+        },
+        "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct"
+      },
+      "operator": "householder2",
+      "quiet_start": true
+    },
+    "name": "zoology.mixers.tally_orbit.OrbitField"
+  },
+  "orbit-gdp-nh4-d16": {
+    "kwargs": {
+      "beta": 2.0,
+      "dim": 16,
+      "inner": {
+        "kwargs": {
+          "allow_neg_eigval": true,
+          "conv_size": 4,
+          "expand_v": 1.0,
+          "init_state_mode": "zero",
+          "init_state_sigma": 1.0,
+          "learn_init_state": false,
+          "num_heads": 4,
+          "num_householder": 4,
+          "num_v_heads": null,
+          "pin_beta": null,
+          "reachable_beta": null,
+          "use_forget_gate": true,
+          "use_short_conv": true
+        },
+        "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct"
+      },
+      "operator": "householder2"
+    },
+    "name": "zoology.mixers.tally_orbit.OrbitField"
+  },
+  "orbit-gdp-nh4-dense": {
+    "kwargs": {
+      "beta": 2.0,
+      "dim": 8,
+      "inner": {
+        "kwargs": {
+          "allow_neg_eigval": true,
+          "conv_size": 4,
+          "expand_v": 1.0,
+          "init_state_mode": "zero",
+          "init_state_sigma": 1.0,
+          "learn_init_state": false,
+          "num_heads": 4,
+          "num_householder": 4,
+          "num_v_heads": null,
+          "pin_beta": null,
+          "reachable_beta": null,
+          "use_forget_gate": true,
+          "use_short_conv": true
+        },
+        "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct"
+      },
+      "operator": "dense"
+    },
+    "name": "zoology.mixers.tally_orbit.OrbitField"
+  },
+  "orbit-gdp-nh4-exact": {
+    "kwargs": {
+      "beta": 2.0,
+      "dim": 8,
+      "inner": {
+        "kwargs": {
+          "allow_neg_eigval": true,
+          "conv_size": 4,
+          "expand_v": 1.0,
+          "init_state_mode": "zero",
+          "init_state_sigma": 1.0,
+          "learn_init_state": false,
+          "num_heads": 4,
+          "num_householder": 4,
+          "num_v_heads": null,
+          "pin_beta": null,
+          "reachable_beta": null,
+          "use_forget_gate": true,
+          "use_short_conv": true
+        },
+        "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct"
+      },
+      "operator": "householder2"
+    },
+    "name": "zoology.mixers.tally_exact.ExactOrbitField"
+  },
+  "orbit-gdp-nh4-frozen": {
+    "kwargs": {
+      "beta": 2.0,
+      "dim": 8,
+      "inner": {
+        "kwargs": {
+          "allow_neg_eigval": true,
+          "conv_size": 4,
+          "expand_v": 1.0,
+          "init_state_mode": "zero",
+          "init_state_sigma": 1.0,
+          "learn_init_state": false,
+          "num_heads": 4,
+          "num_householder": 4,
+          "num_v_heads": null,
+          "pin_beta": null,
+          "reachable_beta": null,
+          "use_forget_gate": true,
+          "use_short_conv": true
+        },
+        "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct"
+      },
+      "operator": "identity"
+    },
+    "name": "zoology.mixers.tally_orbit.OrbitField"
+  },
+  "orbit-gdp-nh4-qs": {
+    "kwargs": {
+      "beta": 2.0,
+      "dim": 8,
+      "inner": {
+        "kwargs": {
+          "allow_neg_eigval": true,
+          "conv_size": 4,
+          "expand_v": 1.0,
+          "init_state_mode": "zero",
+          "init_state_sigma": 1.0,
+          "learn_init_state": false,
+          "num_heads": 4,
+          "num_householder": 4,
+          "num_v_heads": null,
+          "pin_beta": null,
+          "reachable_beta": null,
+          "use_forget_gate": true,
+          "use_short_conv": true
+        },
+        "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct"
+      },
+      "operator": "householder2",
+      "quiet_start": true
+    },
+    "name": "zoology.mixers.tally_orbit.OrbitField"
+  },
+  "orbit-gdp-nh4-reset": {
+    "kwargs": {
+      "beta": 2.0,
+      "dim": 8,
+      "inner": {
+        "kwargs": {
+          "allow_neg_eigval": true,
+          "conv_size": 4,
+          "expand_v": 1.0,
+          "init_state_mode": "zero",
+          "init_state_sigma": 1.0,
+          "learn_init_state": false,
+          "num_heads": 4,
+          "num_householder": 4,
+          "num_v_heads": null,
+          "pin_beta": null,
+          "reachable_beta": null,
+          "use_forget_gate": true,
+          "use_short_conv": true
+        },
+        "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct"
+      },
+      "operator": "householder2",
+      "reset_gate": true
+    },
+    "name": "zoology.mixers.tally_orbit.OrbitField"
+  },
+  "orbit-gdp-nh4-reset-sc": {
+    "kwargs": {
+      "beta": 2.0,
+      "collapse_weight": 1.0,
+      "dim": 8,
+      "inner": {
+        "kwargs": {
+          "allow_neg_eigval": true,
+          "conv_size": 4,
+          "expand_v": 1.0,
+          "init_state_mode": "zero",
+          "init_state_sigma": 1.0,
+          "learn_init_state": false,
+          "num_heads": 4,
+          "num_householder": 4,
+          "num_v_heads": null,
+          "pin_beta": null,
+          "reachable_beta": null,
+          "use_forget_gate": true,
+          "use_short_conv": true
+        },
+        "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct"
+      },
+      "operator": "householder2",
+      "reset_gate": true
+    },
+    "name": "zoology.mixers.tally_orbit.OrbitField"
+  },
+  "orbit-gdp-nh4-sc": {
+    "kwargs": {
+      "beta": 2.0,
+      "collapse_weight": 1.0,
+      "dim": 8,
+      "inner": {
+        "kwargs": {
+          "allow_neg_eigval": true,
+          "conv_size": 4,
+          "expand_v": 1.0,
+          "init_state_mode": "zero",
+          "init_state_sigma": 1.0,
+          "learn_init_state": false,
+          "num_heads": 4,
+          "num_householder": 4,
+          "num_v_heads": null,
+          "pin_beta": null,
+          "reachable_beta": null,
+          "use_forget_gate": true,
+          "use_short_conv": true
+        },
+        "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct"
+      },
+      "operator": "householder2"
+    },
+    "name": "zoology.mixers.tally_orbit.OrbitField"
+  },
+  "orbit-gdp-nh4-set4": {
+    "kwargs": {
+      "beta": 2.0,
+      "dim": 8,
+      "inner": {
+        "kwargs": {
+          "allow_neg_eigval": true,
+          "conv_size": 4,
+          "expand_v": 1.0,
+          "init_state_mode": "zero",
+          "init_state_sigma": 1.0,
+          "learn_init_state": false,
+          "num_heads": 4,
+          "num_householder": 4,
+          "num_v_heads": null,
+          "pin_beta": null,
+          "reachable_beta": null,
+          "use_forget_gate": true,
+          "use_short_conv": true
+        },
+        "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct"
+      },
+      "operator": "householder2",
+      "reset_anchors": 4,
+      "reset_gate": true
+    },
+    "name": "zoology.mixers.tally_orbit.OrbitField"
+  },
+  "orbit-gdp-nh4-set4-sc": {
+    "kwargs": {
+      "beta": 2.0,
+      "collapse_weight": 1.0,
+      "dim": 8,
+      "inner": {
+        "kwargs": {
+          "allow_neg_eigval": true,
+          "conv_size": 4,
+          "expand_v": 1.0,
+          "init_state_mode": "zero",
+          "init_state_sigma": 1.0,
+          "learn_init_state": false,
+          "num_heads": 4,
+          "num_householder": 4,
+          "num_v_heads": null,
+          "pin_beta": null,
+          "reachable_beta": null,
+          "use_forget_gate": true,
+          "use_short_conv": true
+        },
+        "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct"
+      },
+      "operator": "householder2",
+      "reset_anchors": 4,
+      "reset_gate": true
+    },
+    "name": "zoology.mixers.tally_orbit.OrbitField"
+  },
+  "orbit-gdp-nh4-ssc": {
+    "kwargs": {
+      "beta": 2.0,
+      "collapse_targets": "predictions",
+      "collapse_weight": 1.0,
+      "dim": 8,
+      "inner": {
+        "kwargs": {
+          "allow_neg_eigval": true,
+          "conv_size": 4,
+          "expand_v": 1.0,
+          "init_state_mode": "zero",
+          "init_state_sigma": 1.0,
+          "learn_init_state": false,
+          "num_heads": 4,
+          "num_householder": 4,
+          "num_v_heads": null,
+          "pin_beta": null,
+          "reachable_beta": null,
+          "use_forget_gate": true,
+          "use_short_conv": true
+        },
+        "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct"
+      },
+      "operator": "householder2"
+    },
+    "name": "zoology.mixers.tally_orbit.OrbitField"
+  },
+  "orbit-gdp-nh4-ssc-conf": {
+    "kwargs": {
+      "beta": 2.0,
+      "collapse_confidence": 0.9,
+      "collapse_targets": "predictions",
+      "collapse_weight": 1.0,
+      "dim": 8,
+      "inner": {
+        "kwargs": {
+          "allow_neg_eigval": true,
+          "conv_size": 4,
+          "expand_v": 1.0,
+          "init_state_mode": "zero",
+          "init_state_sigma": 1.0,
+          "learn_init_state": false,
+          "num_heads": 4,
+          "num_householder": 4,
+          "num_v_heads": null,
+          "pin_beta": null,
+          "reachable_beta": null,
+          "use_forget_gate": true,
+          "use_short_conv": true
+        },
+        "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct"
+      },
+      "operator": "householder2"
+    },
+    "name": "zoology.mixers.tally_orbit.OrbitField"
+  },
+  "orbit-gdp-nh4-ssc-late": {
+    "kwargs": {
+      "beta": 2.0,
+      "collapse_start_step": 939,
+      "collapse_targets": "predictions",
+      "collapse_weight": 1.0,
+      "dim": 8,
+      "inner": {
+        "kwargs": {
+          "allow_neg_eigval": true,
+          "conv_size": 4,
+          "expand_v": 1.0,
+          "init_state_mode": "zero",
+          "init_state_sigma": 1.0,
+          "learn_init_state": false,
+          "num_heads": 4,
+          "num_householder": 4,
+          "num_v_heads": null,
+          "pin_beta": null,
+          "reachable_beta": null,
+          "use_forget_gate": true,
+          "use_short_conv": true
+        },
+        "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct"
+      },
+      "operator": "householder2"
+    },
+    "name": "zoology.mixers.tally_orbit.OrbitField"
+  }
+}

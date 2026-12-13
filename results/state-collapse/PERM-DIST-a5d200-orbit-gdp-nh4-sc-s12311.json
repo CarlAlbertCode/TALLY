@@ -1,0 +1,80 @@
+{
+  "checkpoint": "DIST-a5d200-orbit-gdp-nh4-sc-s12311.pt",
+  "certificate": "CERT-DIST-a5d200-orbit-gdp-nh4-sc-s12311.json",
+  "task": "a5d200",
+  "seed": 12311,
+  "inner_segment": 131072,
+  "lengths": {
+    "128": {
+      "perm": {
+        "hits": 8192,
+        "positions": 8192,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 1.6144888999988325
+      },
+      "plain": {
+        "hits": 8192,
+        "positions": 8192,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.6766103639965877
+      }
+    },
+    "8192": {
+      "perm": {
+        "hits": 125476,
+        "positions": 262144,
+        "tail64_hits": 267,
+        "tail64_positions": 2048,
+        "accuracy": 0.4786529541015625,
+        "tail64": 0.13037109375,
+        "seconds": 0.44661878400074784
+      },
+      "plain": {
+        "hits": 126073,
+        "positions": 262144,
+        "tail64_hits": 187,
+        "tail64_positions": 2048,
+        "accuracy": 0.4809303283691406,
+        "tail64": 0.09130859375,
+        "seconds": 0.3097851670027012
+      }
+    },
+    "131072": {
+      "perm": {
+        "hits": 70401,
+        "positions": 1048576,
+        "tail64_hits": 52,
+        "tail64_positions": 512,
+        "accuracy": 0.0671396255493164,
+        "tail64": 0.1015625,
+        "seconds": 1.1132967519952217
+      },
+      "plain": {
+        "hits": 55958,
+        "positions": 1048576,
+        "tail64_hits": 21,
+        "tail64_positions": 512,
+        "accuracy": 0.05336570739746094,
+        "tail64": 0.041015625,
+        "seconds": 1.0698267290063086
+      }
+    },
+    "1048576": {
+      "perm": {
+        "hits": 49471,
+        "positions": 2097152,
+        "tail64_hits": 0,
+        "tail64_positions": 128,
+        "accuracy": 0.023589611053466797,
+        "tail64": 0.0,
+        "seconds": 2.328158001997508
+      }
+    }
+  }
+}

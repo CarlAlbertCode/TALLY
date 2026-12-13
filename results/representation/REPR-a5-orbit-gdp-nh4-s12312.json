@@ -1,0 +1,37 @@
+{
+  "checkpoint": "PB-a5-orbit-gdp-nh4-lr1e-3-s12312.pt",
+  "task": "a5",
+  "seed": 12312,
+  "group_order": 60,
+  "codebook": {
+    "state_eigenvalues": [
+      0.259001,
+      0.251313,
+      0.247393,
+      0.240572,
+      0.001033,
+      0.000356,
+      0.00033,
+      0.0
+    ],
+    "subspace_rank": 4,
+    "invariance_leak_max": 0.13958480954170227,
+    "codebook_size": 60,
+    "margin_half_min_distance": 1.2237887382507324,
+    "closure_residual": 0.021183019503951073,
+    "member_residual": 0.17981761693954468,
+    "regenerated": true,
+    "diagnostic_character_norm": 1.0001343488693237,
+    "diagnostic_codebook_label_pairs": 60,
+    "diagnostic_labels_seen": 60
+  },
+  "label_purity": 1.0,
+  "bijection": true,
+  "homomorphism_pairs": 3600,
+  "homomorphism_hits_newer_on_left": 3600,
+  "homomorphism_hits_newer_on_right": 300,
+  "character_max_deviation_standard": 0.019050240516662598,
+  "character_max_deviation_sign_twisted": 0.019050240516662598,
+  "subspace_rank": 4,
+  "verdict": "ISOMORPHIC to the task group"
+}

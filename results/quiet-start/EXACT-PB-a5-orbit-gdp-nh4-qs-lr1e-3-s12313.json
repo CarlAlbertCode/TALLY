@@ -1,0 +1,120 @@
+{
+  "task": "a5",
+  "seed": 12313,
+  "steps": 400,
+  "lr": 0.0001,
+  "batch": 32,
+  "frame_weight": 1.0,
+  "from_scratch": false,
+  "checkpoint": "PB-a5-orbit-gdp-nh4-qs-lr1e-3-s12313.pt",
+  "frame_axes": 5,
+  "original": {
+    "128": {
+      "hits": 8192,
+      "positions": 8192,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "8192": {
+      "hits": 249202,
+      "positions": 262144,
+      "tail64": 0.8017578125,
+      "accuracy": 0.9506301879882812
+    },
+    "131072": {
+      "hits": 232783,
+      "positions": 1048576,
+      "tail64": 0.025390625,
+      "accuracy": 0.2219991683959961
+    },
+    "1048576": {
+      "hits": 73740,
+      "positions": 2097152,
+      "tail64": 0.0,
+      "accuracy": 0.03516197204589844
+    }
+  },
+  "installed": {
+    "128": {
+      "hits": 8192,
+      "positions": 8192,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "8192": {
+      "hits": 262144,
+      "positions": 262144,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "131072": {
+      "hits": 1048576,
+      "positions": 1048576,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "1048576": {
+      "hits": 2097152,
+      "positions": 2097152,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    }
+  },
+  "snap_residual_installed": 0.017034049649307936,
+  "fine_tune_seconds": 13.112052229000255,
+  "loss_first_last": [
+    0.0009514251025393606,
+    0.00017318081809207796
+  ],
+  "fine_tuned": {
+    "128": {
+      "hits": 8192,
+      "positions": 8192,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "8192": {
+      "hits": 262144,
+      "positions": 262144,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "131072": {
+      "hits": 1048576,
+      "positions": 1048576,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "1048576": {
+      "hits": 2097152,
+      "positions": 2097152,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    }
+  },
+  "snap_residual_fine_tuned": 0.013902116985325811,
+  "certified_states_after": 60,
+  "token_maps_after": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      0,
+      2,
+      4,
+      3,
+      1
+    ],
+    [
+      1,
+      3,
+      2,
+      0,
+      4
+    ]
+  ]
+}

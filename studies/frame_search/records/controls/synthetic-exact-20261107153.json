@@ -1,0 +1,46 @@
+{
+  "name": "synthetic-exact-20261107153",
+  "old_frame_found": false,
+  "old_search": {
+    "pool": 584,
+    "axis_candidates": 4,
+    "distinct_fixed_subspaces": 10,
+    "invertible_tokens": 4,
+    "tokens": 4,
+    "reason": "no orbit or union of orbits spans R^r within the cap"
+  },
+  "new_frame_found": true,
+  "new_search": {
+    "pool": 584,
+    "axis_candidates": 4,
+    "distinct_fixed_subspaces": 10,
+    "invertible_tokens": 4,
+    "tokens": 4,
+    "closed_orbit_sizes": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "merged_rank_before_completion": 4,
+    "complement_seeds": 2,
+    "axes": 12,
+    "completion": "orthogonal complement"
+  },
+  "certificate": {
+    "token_residual_max": 3.0669302718606064e-15,
+    "half_axis_distance": 0.22252093395631464,
+    "axes": 12,
+    "non_injective_tokens": 0,
+    "certified": true
+  },
+  "generated_map_count": 420,
+  "structure_sha256": "2c13e6294525cb19ba8bf858900208c2bc1ef2f1d0eaddea6c72b49af90541f2",
+  "token_order": [
+    3,
+    1,
+    0,
+    2
+  ],
+  "input_sha256": "a5a56ce490a46630eb1e8b0e14384e0acd0998ab44e6ddb105712683fedc6348"
+}

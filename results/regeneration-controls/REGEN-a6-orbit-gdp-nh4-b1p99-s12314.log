@@ -1,0 +1,5 @@
+  field 0: subspace_rank=5  invariance_leak_max=0.09590429812669754  codebook_size=586  margin_half_min_distance=0.0021283687092363834  closure_residual=0.20096349716186523  member_residual=0.8110881447792053  regenerated=False  diagnostic_character_norm=1.0259499549865723  diagnostic_codebook_label_pairs=586  diagnostic_labels_seen=360
+  field 1: subspace_rank=1  invariance_leak_max=0.3651989996433258  codebook_size=1  margin_half_min_distance=inf  closure_residual=0.0  member_residual=0.10353612899780273  regenerated=True  diagnostic_character_norm=1.0  diagnostic_codebook_label_pairs=360  diagnostic_labels_seen=360
+  L128      regen last-64 1.0000 (acc 1.0000)   plain last-64 1.0000 (acc 1.0000)   project last-64 1.0000 (acc 1.0000)
+  L8192     regen last-64 0.0024 (acc 0.1799)   plain last-64 0.0027 (acc 0.1798)   project last-64 0.0027 (acc 0.1798)
+  L131072   regen last-64 0.0010 (acc 0.0132)   plain last-64 0.0010 (acc 0.0132)   project last-64 0.0010 (acc 0.0132)

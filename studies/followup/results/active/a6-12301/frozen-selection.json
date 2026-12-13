@@ -1,0 +1,66 @@
+{
+  "group": "a6",
+  "seed": 12301,
+  "checkpoint_sha256": "7baa92a4dcab1b92be0e1cfa37b13be5f32aa20c106b1ed53d252078e15d0c81",
+  "protocol_sha256": "bd5c8a169b75d14c02ae4f70f77e13bcb3cc90499e8c2a9b4a2361f628d7e320",
+  "source_sha256": "d8d0800c7cbd7c03f32bd0459cdafff07efcbf2bab3f6241dd5f564c37cb2d33",
+  "aalpy_version": "2.0.0",
+  "library_source_sha256": {
+    "LStar.py": "ee009df929bdfffbaf1ca0c44eeb11049b3efa2e88156a3b5ea71b9c67e570cd",
+    "StatePrefixEqOracle.py": "1fe3600d7452917ba62446f230743413c8b8f78fad51a13ae9a971f9928a847b"
+  },
+  "adapter_parity_words": 32,
+  "termination": "logical input positions",
+  "seconds_learning": 52.158918799000276,
+  "queries": {
+    "logical_positions": 1999647,
+    "physical_positions": 25227264,
+    "forward_calls": 6159,
+    "observed_words": 129339,
+    "conflicts": 0
+  },
+  "library_info": null,
+  "methods": {
+    "aalpy": [
+      {
+        "id": "aalpy-1",
+        "K": 360,
+        "missing": 0,
+        "structure_file": "aalpy-1.npz",
+        "native_structure_file": "aalpy-1-native.npz",
+        "native_structure_sha256": "e61d711788f5f439426bee3a161e1e13e4d7ac40fdba017d16ce2e1ba7cbe78d",
+        "queries_before": {
+          "logical_positions": 362544,
+          "physical_positions": 7340032,
+          "forward_calls": 1792,
+          "observed_words": 37632,
+          "conflicts": 0
+        },
+        "equivalence_stopped": "logical input positions",
+        "equivalence_seconds": 37.090919596000276,
+        "queries_after": {
+          "logical_positions": 1999647,
+          "physical_positions": 25227264,
+          "forward_calls": 6159,
+          "observed_words": 129339,
+          "conflicts": 0
+        },
+        "structure_sha256": "5014a0075331c1f72b64721228a180ef22811c60040bf0764ac7267f90ccc647",
+        "teacher_naming": {
+          "named_states": 360,
+          "states": 360,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "selection_agreement": 1.0
+      }
+    ]
+  },
+  "selection": {
+    "aalpy": {
+      "relative": "aalpy-1",
+      "strict": "aalpy-1"
+    }
+  },
+  "native_last_id": "aalpy-1"
+}

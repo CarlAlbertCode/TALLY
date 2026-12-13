@@ -1,0 +1,17 @@
+{
+  "task": "a5xz7",
+  "arm": "orbit-gdp-nh4-sc",
+  "seed": 12312,
+  "command": [
+    "./.venv-fla/bin/python",
+    "tools/product_train.py",
+    "a5xz7",
+    "12312",
+    "1e-3",
+    "128,2048"
+  ],
+  "new_reproduction": true,
+  "start": 1793992961.1615703,
+  "returncode": 0,
+  "seconds": 177.18376517295837
+}

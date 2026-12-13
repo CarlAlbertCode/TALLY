@@ -1,0 +1,19 @@
+{
+  "checkpoint": "PB-a7-orbit-gdp-nh4-lr1e-3-s12313.pt",
+  "certificate": "AXIS-a7-orbit-gdp-nh4-s12313.json",
+  "task": "a7",
+  "seed": 12313,
+  "proved": true,
+  "reachable_states": 2520,
+  "task_states_reached": 2520,
+  "tokens": 5,
+  "transitions_checked": 12600,
+  "bisimulation": true,
+  "conflicts": 0,
+  "one_to_one": true,
+  "readout_wrong_states": 0,
+  "prototypes": 2520,
+  "smallest_readout_margin": 0.35762696015799333,
+  "largest_distance_to_own_prototype": 2.1073424255447017e-08,
+  "seconds_cpu": 2.5924291989940684
+}

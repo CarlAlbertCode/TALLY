@@ -1,0 +1,80 @@
+{
+  "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-sc-s12315.pt",
+  "certificate": "CERT-PROD-a5xa5-orbit-gdp-nh4-sc-s12315.json",
+  "task": "a5xa5",
+  "seed": 12315,
+  "inner_segment": 131072,
+  "lengths": {
+    "128": {
+      "perm": {
+        "hits": 8190,
+        "positions": 8192,
+        "tail64_hits": 4095,
+        "tail64_positions": 4096,
+        "accuracy": 0.999755859375,
+        "tail64": 0.999755859375,
+        "seconds": 1.391045878001023
+      },
+      "plain": {
+        "hits": 8190,
+        "positions": 8192,
+        "tail64_hits": 4095,
+        "tail64_positions": 4096,
+        "accuracy": 0.999755859375,
+        "tail64": 0.999755859375,
+        "seconds": 0.5528340820019366
+      }
+    },
+    "8192": {
+      "perm": {
+        "hits": 262075,
+        "positions": 262144,
+        "tail64_hits": 2045,
+        "tail64_positions": 2048,
+        "accuracy": 0.9997367858886719,
+        "tail64": 0.99853515625,
+        "seconds": 0.5277796760055935
+      },
+      "plain": {
+        "hits": 222966,
+        "positions": 262144,
+        "tail64_hits": 1146,
+        "tail64_positions": 2048,
+        "accuracy": 0.8505477905273438,
+        "tail64": 0.5595703125,
+        "seconds": 0.37103354700957425
+      }
+    },
+    "131072": {
+      "perm": {
+        "hits": 1048297,
+        "positions": 1048576,
+        "tail64_hits": 511,
+        "tail64_positions": 512,
+        "accuracy": 0.9997339248657227,
+        "tail64": 0.998046875,
+        "seconds": 1.2692061790003208
+      },
+      "plain": {
+        "hits": 158064,
+        "positions": 1048576,
+        "tail64_hits": 2,
+        "tail64_positions": 512,
+        "accuracy": 0.1507415771484375,
+        "tail64": 0.00390625,
+        "seconds": 1.2186983399878955
+      }
+    },
+    "1048576": {
+      "perm": {
+        "hits": 2096559,
+        "positions": 2097152,
+        "tail64_hits": 128,
+        "tail64_positions": 128,
+        "accuracy": 0.9997172355651855,
+        "tail64": 1.0,
+        "seconds": 2.5825177309889114
+      }
+    }
+  }
+}

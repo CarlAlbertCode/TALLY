@@ -1,0 +1,6 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+  field 0: subspace_rank=7  invariance_leak_max=0.024397216737270355  codebook_size=>8192  regenerated=False
+  field 1: subspace_rank=8  invariance_leak_max=4.626868133073003e-07  codebook_size=>8192  regenerated=False
+  L2048     plain last-64 0.0767 (acc 0.0789)
+  L8192     plain last-64 0.0269 (acc 0.0508)
+  L131072   plain last-64 0.0391 (acc 0.0380)

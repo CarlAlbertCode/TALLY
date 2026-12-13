@@ -1,0 +1,1541 @@
+{
+  "cells": 20,
+  "certified": 20,
+  "certified_nontrivial": 20,
+  "segment_check_regen_differences": 0,
+  "segment_check_regen_positions": 10485760,
+  "layer0_codebook_sizes_equal_group_order": true,
+  "regen_1m_at_least_99": 20,
+  "project_1m_at_most_10": 20,
+  "plain_131k_median": 0.0107421875,
+  "rows": [
+    {
+      "task": "a5",
+      "seed": 12311,
+      "certified_fields": [
+        0
+      ],
+      "nontrivial_certified_fields": [
+        0
+      ],
+      "segment_check": {
+        "length": 262144,
+        "sequences": 2,
+        "segment": 131072,
+        "modes": {
+          "regen": {
+            "positions": 524288,
+            "differing_predictions": 0,
+            "hits_unsegmented": 524288,
+            "hits_segmented": 524288
+          },
+          "plain": {
+            "positions": 524288,
+            "differing_predictions": 651,
+            "hits_unsegmented": 89803,
+            "hits_segmented": 89799
+          },
+          "project": {
+            "positions": 524288,
+            "differing_predictions": 752,
+            "hits_unsegmented": 80656,
+            "hits_segmented": 80652
+          }
+        }
+      },
+      "codebook_sizes": [
+        60,
+        ">8192"
+      ],
+      "subspace_ranks": [
+        4,
+        8
+      ],
+      "closure_over_margin": [
+        0.020300110364199424,
+        null
+      ],
+      "character_norms": [
+        1.0005688667297363,
+        null
+      ],
+      "element_label_pairs": [
+        60,
+        null
+      ],
+      "last64": {
+        "128": {
+          "regen": 1.0,
+          "plain": 1.0,
+          "project": 1.0
+        },
+        "8192": {
+          "regen": 1.0,
+          "plain": 0.653564453125,
+          "project": 0.65869140625
+        },
+        "131072": {
+          "regen": 1.0,
+          "plain": 0.001953125,
+          "project": 0.0
+        },
+        "1048576": {
+          "regen": 1.0,
+          "project": 0.0
+        }
+      }
+    },
+    {
+      "task": "a5",
+      "seed": 12312,
+      "certified_fields": [
+        0
+      ],
+      "nontrivial_certified_fields": [
+        0
+      ],
+      "segment_check": {
+        "length": 262144,
+        "sequences": 2,
+        "segment": 131072,
+        "modes": {
+          "regen": {
+            "positions": 524288,
+            "differing_predictions": 0,
+            "hits_unsegmented": 524288,
+            "hits_segmented": 524288
+          },
+          "plain": {
+            "positions": 524288,
+            "differing_predictions": 832,
+            "hits_unsegmented": 62910,
+            "hits_segmented": 62931
+          },
+          "project": {
+            "positions": 524288,
+            "differing_predictions": 675,
+            "hits_unsegmented": 90685,
+            "hits_segmented": 90714
+          }
+        }
+      },
+      "codebook_sizes": [
+        60,
+        ">8192"
+      ],
+      "subspace_ranks": [
+        4,
+        8
+      ],
+      "closure_over_margin": [
+        0.01730937607272788,
+        null
+      ],
+      "character_norms": [
+        1.0001343488693237,
+        null
+      ],
+      "element_label_pairs": [
+        60,
+        null
+      ],
+      "last64": {
+        "128": {
+          "regen": 1.0,
+          "plain": 1.0,
+          "project": 1.0
+        },
+        "8192": {
+          "regen": 1.0,
+          "plain": 0.735595703125,
+          "project": 0.778076171875
+        },
+        "131072": {
+          "regen": 1.0,
+          "plain": 0.005859375,
+          "project": 0.0791015625
+        },
+        "1048576": {
+          "regen": 1.0,
+          "project": 0.05859375
+        }
+      }
+    },
+    {
+      "task": "a5",
+      "seed": 12313,
+      "certified_fields": [
+        0
+      ],
+      "nontrivial_certified_fields": [
+        0
+      ],
+      "segment_check": {
+        "length": 262144,
+        "sequences": 2,
+        "segment": 131072,
+        "modes": {
+          "regen": {
+            "positions": 524288,
+            "differing_predictions": 0,
+            "hits_unsegmented": 524288,
+            "hits_segmented": 524288
+          },
+          "plain": {
+            "positions": 524288,
+            "differing_predictions": 737,
+            "hits_unsegmented": 123384,
+            "hits_segmented": 123385
+          },
+          "project": {
+            "positions": 524288,
+            "differing_predictions": 503,
+            "hits_unsegmented": 318212,
+            "hits_segmented": 318223
+          }
+        }
+      },
+      "codebook_sizes": [
+        60,
+        ">8192"
+      ],
+      "subspace_ranks": [
+        4,
+        8
+      ],
+      "closure_over_margin": [
+        0.0073340007968834735,
+        null
+      ],
+      "character_norms": [
+        0.9998065233230591,
+        null
+      ],
+      "element_label_pairs": [
+        60,
+        null
+      ],
+      "last64": {
+        "128": {
+          "regen": 1.0,
+          "plain": 1.0,
+          "project": 1.0
+        },
+        "8192": {
+          "regen": 1.0,
+          "plain": 0.99267578125,
+          "project": 1.0
+        },
+        "131072": {
+          "regen": 1.0,
+          "plain": 0.033203125,
+          "project": 0.2265625
+        },
+        "1048576": {
+          "regen": 1.0,
+          "project": 0.0078125
+        }
+      }
+    },
+    {
+      "task": "a5",
+      "seed": 12314,
+      "certified_fields": [
+        0
+      ],
+      "nontrivial_certified_fields": [
+        0
+      ],
+      "segment_check": {
+        "length": 262144,
+        "sequences": 2,
+        "segment": 131072,
+        "modes": {
+          "regen": {
+            "positions": 524288,
+            "differing_predictions": 0,
+            "hits_unsegmented": 524288,
+            "hits_segmented": 524288
+          },
+          "plain": {
+            "positions": 524288,
+            "differing_predictions": 633,
+            "hits_unsegmented": 40459,
+            "hits_segmented": 40464
+          },
+          "project": {
+            "positions": 524288,
+            "differing_predictions": 330,
+            "hits_unsegmented": 50901,
+            "hits_segmented": 50902
+          }
+        }
+      },
+      "codebook_sizes": [
+        60,
+        ">8192"
+      ],
+      "subspace_ranks": [
+        3,
+        8
+      ],
+      "closure_over_margin": [
+        0.011398753675245914,
+        null
+      ],
+      "character_norms": [
+        0.9996858239173889,
+        null
+      ],
+      "element_label_pairs": [
+        60,
+        null
+      ],
+      "last64": {
+        "128": {
+          "regen": 1.0,
+          "plain": 1.0,
+          "project": 1.0
+        },
+        "8192": {
+          "regen": 1.0,
+          "plain": 0.417724609375,
+          "project": 0.466064453125
+        },
+        "131072": {
+          "regen": 1.0,
+          "plain": 0.0,
+          "project": 0.0
+        },
+        "1048576": {
+          "regen": 1.0,
+          "project": 0.015625
+        }
+      }
+    },
+    {
+      "task": "a5",
+      "seed": 12315,
+      "certified_fields": [
+        0,
+        1
+      ],
+      "nontrivial_certified_fields": [
+        0
+      ],
+      "segment_check": {
+        "length": 262144,
+        "sequences": 2,
+        "segment": 131072,
+        "modes": {
+          "regen": {
+            "positions": 524288,
+            "differing_predictions": 0,
+            "hits_unsegmented": 524288,
+            "hits_segmented": 524288
+          },
+          "plain": {
+            "positions": 524288,
+            "differing_predictions": 794,
+            "hits_unsegmented": 22397,
+            "hits_segmented": 22399
+          },
+          "project": {
+            "positions": 524288,
+            "differing_predictions": 5,
+            "hits_unsegmented": 51971,
+            "hits_segmented": 51971
+          }
+        }
+      },
+      "codebook_sizes": [
+        60,
+        1
+      ],
+      "subspace_ranks": [
+        4,
+        1
+      ],
+      "closure_over_margin": [
+        0.018038967991081237,
+        0.0
+      ],
+      "character_norms": [
+        1.000765323638916,
+        1.0
+      ],
+      "element_label_pairs": [
+        60,
+        60
+      ],
+      "last64": {
+        "128": {
+          "regen": 1.0,
+          "plain": 1.0,
+          "project": 1.0
+        },
+        "8192": {
+          "regen": 1.0,
+          "plain": 0.657958984375,
+          "project": 0.6630859375
+        },
+        "131072": {
+          "regen": 1.0,
+          "plain": 0.0322265625,
+          "project": 0.0
+        },
+        "1048576": {
+          "regen": 1.0,
+          "project": 0.00390625
+        }
+      }
+    },
+    {
+      "task": "a6",
+      "seed": 12311,
+      "certified_fields": [
+        0
+      ],
+      "nontrivial_certified_fields": [
+        0
+      ],
+      "segment_check": {
+        "length": 262144,
+        "sequences": 2,
+        "segment": 131072,
+        "modes": {
+          "regen": {
+            "positions": 524288,
+            "differing_predictions": 0,
+            "hits_unsegmented": 524288,
+            "hits_segmented": 524288
+          },
+          "plain": {
+            "positions": 524288,
+            "differing_predictions": 1286,
+            "hits_unsegmented": 97907,
+            "hits_segmented": 97912
+          },
+          "project": {
+            "positions": 524288,
+            "differing_predictions": 1016,
+            "hits_unsegmented": 121104,
+            "hits_segmented": 121099
+          }
+        }
+      },
+      "codebook_sizes": [
+        360,
+        ">8192"
+      ],
+      "subspace_ranks": [
+        5,
+        8
+      ],
+      "closure_over_margin": [
+        0.012456330079409543,
+        null
+      ],
+      "character_norms": [
+        0.9999305009841919,
+        null
+      ],
+      "element_label_pairs": [
+        360,
+        null
+      ],
+      "last64": {
+        "128": {
+          "regen": 1.0,
+          "plain": 1.0,
+          "project": 1.0
+        },
+        "8192": {
+          "regen": 1.0,
+          "plain": 0.959716796875,
+          "project": 0.955810546875
+        },
+        "131072": {
+          "regen": 1.0,
+          "plain": 0.03515625,
+          "project": 0.0576171875
+        },
+        "1048576": {
+          "regen": 1.0,
+          "project": 0.0
+        }
+      }
+    },
+    {
+      "task": "a6",
+      "seed": 12312,
+      "certified_fields": [
+        0
+      ],
+      "nontrivial_certified_fields": [
+        0
+      ],
+      "segment_check": {
+        "length": 262144,
+        "sequences": 2,
+        "segment": 131072,
+        "modes": {
+          "regen": {
+            "positions": 524288,
+            "differing_predictions": 0,
+            "hits_unsegmented": 524288,
+            "hits_segmented": 524288
+          },
+          "plain": {
+            "positions": 524288,
+            "differing_predictions": 1209,
+            "hits_unsegmented": 82941,
+            "hits_segmented": 82944
+          },
+          "project": {
+            "positions": 524288,
+            "differing_predictions": 1084,
+            "hits_unsegmented": 68533,
+            "hits_segmented": 68530
+          }
+        }
+      },
+      "codebook_sizes": [
+        360,
+        ">8192"
+      ],
+      "subspace_ranks": [
+        5,
+        8
+      ],
+      "closure_over_margin": [
+        0.01352028734971341,
+        null
+      ],
+      "character_norms": [
+        1.0003901720046997,
+        null
+      ],
+      "element_label_pairs": [
+        360,
+        null
+      ],
+      "last64": {
+        "128": {
+          "regen": 1.0,
+          "plain": 1.0,
+          "project": 1.0
+        },
+        "8192": {
+          "regen": 1.0,
+          "plain": 0.840576171875,
+          "project": 0.852294921875
+        },
+        "131072": {
+          "regen": 1.0,
+          "plain": 0.1640625,
+          "project": 0.1171875
+        },
+        "1048576": {
+          "regen": 1.0,
+          "project": 0.0
+        }
+      }
+    },
+    {
+      "task": "a6",
+      "seed": 12313,
+      "certified_fields": [
+        0
+      ],
+      "nontrivial_certified_fields": [
+        0
+      ],
+      "segment_check": {
+        "length": 262144,
+        "sequences": 2,
+        "segment": 131072,
+        "modes": {
+          "regen": {
+            "positions": 524288,
+            "differing_predictions": 0,
+            "hits_unsegmented": 524288,
+            "hits_segmented": 524288
+          },
+          "plain": {
+            "positions": 524288,
+            "differing_predictions": 1191,
+            "hits_unsegmented": 44663,
+            "hits_segmented": 44657
+          },
+          "project": {
+            "positions": 524288,
+            "differing_predictions": 1200,
+            "hits_unsegmented": 53939,
+            "hits_segmented": 53937
+          }
+        }
+      },
+      "codebook_sizes": [
+        360,
+        ">8192"
+      ],
+      "subspace_ranks": [
+        5,
+        8
+      ],
+      "closure_over_margin": [
+        0.013896813004650855,
+        null
+      ],
+      "character_norms": [
+        0.9999788403511047,
+        null
+      ],
+      "element_label_pairs": [
+        360,
+        null
+      ],
+      "last64": {
+        "128": {
+          "regen": 1.0,
+          "plain": 1.0,
+          "project": 1.0
+        },
+        "8192": {
+          "regen": 1.0,
+          "plain": 0.681884765625,
+          "project": 0.690673828125
+        },
+        "131072": {
+          "regen": 1.0,
+          "plain": 0.0087890625,
+          "project": 0.0087890625
+        },
+        "1048576": {
+          "regen": 1.0,
+          "project": 0.0
+        }
+      }
+    },
+    {
+      "task": "a6",
+      "seed": 12314,
+      "certified_fields": [
+        0,
+        1
+      ],
+      "nontrivial_certified_fields": [
+        0
+      ],
+      "segment_check": {
+        "length": 262144,
+        "sequences": 2,
+        "segment": 131072,
+        "modes": {
+          "regen": {
+            "positions": 524288,
+            "differing_predictions": 0,
+            "hits_unsegmented": 524288,
+            "hits_segmented": 524288
+          },
+          "plain": {
+            "positions": 524288,
+            "differing_predictions": 845,
+            "hits_unsegmented": 18958,
+            "hits_segmented": 18956
+          },
+          "project": {
+            "positions": 524288,
+            "differing_predictions": 5,
+            "hits_unsegmented": 21593,
+            "hits_segmented": 21593
+          }
+        }
+      },
+      "codebook_sizes": [
+        360,
+        1
+      ],
+      "subspace_ranks": [
+        6,
+        1
+      ],
+      "closure_over_margin": [
+        0.018771484250491806,
+        0.0
+      ],
+      "character_norms": [
+        1.9997379779815674,
+        1.0
+      ],
+      "element_label_pairs": [
+        360,
+        360
+      ],
+      "last64": {
+        "128": {
+          "regen": 1.0,
+          "plain": 1.0,
+          "project": 1.0
+        },
+        "8192": {
+          "regen": 1.0,
+          "plain": 0.725341796875,
+          "project": 0.72607421875
+        },
+        "131072": {
+          "regen": 1.0,
+          "plain": 0.0,
+          "project": 0.0
+        },
+        "1048576": {
+          "regen": 1.0,
+          "project": 0.00390625
+        }
+      }
+    },
+    {
+      "task": "a6",
+      "seed": 12315,
+      "certified_fields": [
+        0
+      ],
+      "nontrivial_certified_fields": [
+        0
+      ],
+      "segment_check": {
+        "length": 262144,
+        "sequences": 2,
+        "segment": 131072,
+        "modes": {
+          "regen": {
+            "positions": 524288,
+            "differing_predictions": 0,
+            "hits_unsegmented": 524288,
+            "hits_segmented": 524288
+          },
+          "plain": {
+            "positions": 524288,
+            "differing_predictions": 885,
+            "hits_unsegmented": 21103,
+            "hits_segmented": 21095
+          },
+          "project": {
+            "positions": 524288,
+            "differing_predictions": 760,
+            "hits_unsegmented": 22788,
+            "hits_segmented": 22794
+          }
+        }
+      },
+      "codebook_sizes": [
+        360,
+        ">8192"
+      ],
+      "subspace_ranks": [
+        5,
+        8
+      ],
+      "closure_over_margin": [
+        0.022150242642515684,
+        null
+      ],
+      "character_norms": [
+        1.0001070499420166,
+        null
+      ],
+      "element_label_pairs": [
+        360,
+        null
+      ],
+      "last64": {
+        "128": {
+          "regen": 1.0,
+          "plain": 1.0,
+          "project": 1.0
+        },
+        "8192": {
+          "regen": 1.0,
+          "plain": 0.467041015625,
+          "project": 0.51171875
+        },
+        "131072": {
+          "regen": 1.0,
+          "plain": 0.00390625,
+          "project": 0.060546875
+        },
+        "1048576": {
+          "regen": 1.0,
+          "project": 0.0
+        }
+      }
+    },
+    {
+      "task": "a7",
+      "seed": 12311,
+      "certified_fields": [
+        0,
+        1
+      ],
+      "nontrivial_certified_fields": [
+        0
+      ],
+      "segment_check": {
+        "length": 262144,
+        "sequences": 2,
+        "segment": 131072,
+        "modes": {
+          "regen": {
+            "positions": 524288,
+            "differing_predictions": 0,
+            "hits_unsegmented": 524288,
+            "hits_segmented": 524288
+          },
+          "plain": {
+            "positions": 524288,
+            "differing_predictions": 1338,
+            "hits_unsegmented": 30969,
+            "hits_segmented": 30971
+          },
+          "project": {
+            "positions": 524288,
+            "differing_predictions": 1,
+            "hits_unsegmented": 58558,
+            "hits_segmented": 58557
+          }
+        }
+      },
+      "codebook_sizes": [
+        2520,
+        1
+      ],
+      "subspace_ranks": [
+        6,
+        1
+      ],
+      "closure_over_margin": [
+        0.02212060828154365,
+        0.0
+      ],
+      "character_norms": [
+        1.0001635551452637,
+        1.0
+      ],
+      "element_label_pairs": [
+        2520,
+        2520
+      ],
+      "last64": {
+        "128": {
+          "regen": 1.0,
+          "plain": 1.0,
+          "project": 1.0
+        },
+        "8192": {
+          "regen": 1.0,
+          "plain": 0.94189453125,
+          "project": 0.96826171875
+        },
+        "131072": {
+          "regen": 1.0,
+          "plain": 0.06640625,
+          "project": 0.1318359375
+        },
+        "1048576": {
+          "regen": 1.0,
+          "project": 0.0
+        }
+      }
+    },
+    {
+      "task": "a7",
+      "seed": 12312,
+      "certified_fields": [
+        0,
+        1
+      ],
+      "nontrivial_certified_fields": [
+        0
+      ],
+      "segment_check": {
+        "length": 262144,
+        "sequences": 2,
+        "segment": 131072,
+        "modes": {
+          "regen": {
+            "positions": 524288,
+            "differing_predictions": 0,
+            "hits_unsegmented": 524288,
+            "hits_segmented": 524288
+          },
+          "plain": {
+            "positions": 524288,
+            "differing_predictions": 1601,
+            "hits_unsegmented": 27853,
+            "hits_segmented": 27855
+          },
+          "project": {
+            "positions": 524288,
+            "differing_predictions": 397,
+            "hits_unsegmented": 28440,
+            "hits_segmented": 28444
+          }
+        }
+      },
+      "codebook_sizes": [
+        2520,
+        1
+      ],
+      "subspace_ranks": [
+        6,
+        1
+      ],
+      "closure_over_margin": [
+        0.03951853964148599,
+        0.0
+      ],
+      "character_norms": [
+        1.0000691413879395,
+        1.0
+      ],
+      "element_label_pairs": [
+        2520,
+        2520
+      ],
+      "last64": {
+        "128": {
+          "regen": 1.0,
+          "plain": 1.0,
+          "project": 1.0
+        },
+        "8192": {
+          "regen": 1.0,
+          "plain": 0.5791015625,
+          "project": 0.5849609375
+        },
+        "131072": {
+          "regen": 1.0,
+          "plain": 0.0,
+          "project": 0.0
+        },
+        "1048576": {
+          "regen": 1.0,
+          "project": 0.0
+        }
+      }
+    },
+    {
+      "task": "a7",
+      "seed": 12313,
+      "certified_fields": [
+        0
+      ],
+      "nontrivial_certified_fields": [
+        0
+      ],
+      "segment_check": {
+        "length": 262144,
+        "sequences": 2,
+        "segment": 131072,
+        "modes": {
+          "regen": {
+            "positions": 524288,
+            "differing_predictions": 0,
+            "hits_unsegmented": 524287,
+            "hits_segmented": 524287
+          },
+          "plain": {
+            "positions": 524288,
+            "differing_predictions": 971,
+            "hits_unsegmented": 40189,
+            "hits_segmented": 40187
+          },
+          "project": {
+            "positions": 524288,
+            "differing_predictions": 1309,
+            "hits_unsegmented": 40888,
+            "hits_segmented": 40899
+          }
+        }
+      },
+      "codebook_sizes": [
+        2520,
+        ">8192"
+      ],
+      "subspace_ranks": [
+        6,
+        8
+      ],
+      "closure_over_margin": [
+        0.041471220562422535,
+        null
+      ],
+      "character_norms": [
+        1.0001344680786133,
+        null
+      ],
+      "element_label_pairs": [
+        2520,
+        null
+      ],
+      "last64": {
+        "128": {
+          "regen": 1.0,
+          "plain": 1.0,
+          "project": 1.0
+        },
+        "8192": {
+          "regen": 1.0,
+          "plain": 0.54443359375,
+          "project": 0.542236328125
+        },
+        "131072": {
+          "regen": 1.0,
+          "plain": 0.0,
+          "project": 0.0
+        },
+        "1048576": {
+          "regen": 1.0,
+          "project": 0.0
+        }
+      }
+    },
+    {
+      "task": "a7",
+      "seed": 12314,
+      "certified_fields": [
+        0
+      ],
+      "nontrivial_certified_fields": [
+        0
+      ],
+      "segment_check": {
+        "length": 262144,
+        "sequences": 2,
+        "segment": 131072,
+        "modes": {
+          "regen": {
+            "positions": 524288,
+            "differing_predictions": 0,
+            "hits_unsegmented": 524288,
+            "hits_segmented": 524288
+          },
+          "plain": {
+            "positions": 524288,
+            "differing_predictions": 2137,
+            "hits_unsegmented": 23006,
+            "hits_segmented": 22999
+          },
+          "project": {
+            "positions": 524288,
+            "differing_predictions": 2471,
+            "hits_unsegmented": 23739,
+            "hits_segmented": 23746
+          }
+        }
+      },
+      "codebook_sizes": [
+        2520,
+        ">8192"
+      ],
+      "subspace_ranks": [
+        6,
+        8
+      ],
+      "closure_over_margin": [
+        0.055931397132538085,
+        null
+      ],
+      "character_norms": [
+        1.0002797842025757,
+        null
+      ],
+      "element_label_pairs": [
+        2520,
+        null
+      ],
+      "last64": {
+        "128": {
+          "regen": 1.0,
+          "plain": 1.0,
+          "project": 1.0
+        },
+        "8192": {
+          "regen": 1.0,
+          "plain": 0.223876953125,
+          "project": 0.2275390625
+        },
+        "131072": {
+          "regen": 1.0,
+          "plain": 0.0,
+          "project": 0.0
+        },
+        "1048576": {
+          "regen": 1.0,
+          "project": 0.0
+        }
+      }
+    },
+    {
+      "task": "a7",
+      "seed": 12315,
+      "certified_fields": [
+        0,
+        1
+      ],
+      "nontrivial_certified_fields": [
+        0
+      ],
+      "segment_check": {
+        "length": 262144,
+        "sequences": 2,
+        "segment": 131072,
+        "modes": {
+          "regen": {
+            "positions": 524288,
+            "differing_predictions": 0,
+            "hits_unsegmented": 524288,
+            "hits_segmented": 524288
+          },
+          "plain": {
+            "positions": 524288,
+            "differing_predictions": 2961,
+            "hits_unsegmented": 17627,
+            "hits_segmented": 17620
+          },
+          "project": {
+            "positions": 524288,
+            "differing_predictions": 1933,
+            "hits_unsegmented": 18409,
+            "hits_segmented": 18416
+          }
+        }
+      },
+      "codebook_sizes": [
+        2520,
+        1
+      ],
+      "subspace_ranks": [
+        6,
+        1
+      ],
+      "closure_over_margin": [
+        0.04106898436343708,
+        0.0
+      ],
+      "character_norms": [
+        1.000180959701538,
+        1.0
+      ],
+      "element_label_pairs": [
+        2520,
+        2520
+      ],
+      "last64": {
+        "128": {
+          "regen": 1.0,
+          "plain": 1.0,
+          "project": 1.0
+        },
+        "8192": {
+          "regen": 1.0,
+          "plain": 0.4296875,
+          "project": 0.43896484375
+        },
+        "131072": {
+          "regen": 1.0,
+          "plain": 0.0,
+          "project": 0.0
+        },
+        "1048576": {
+          "regen": 1.0,
+          "project": 0.0
+        }
+      }
+    },
+    {
+      "task": "s5",
+      "seed": 12311,
+      "certified_fields": [
+        0,
+        1
+      ],
+      "nontrivial_certified_fields": [
+        0
+      ],
+      "segment_check": {
+        "length": 262144,
+        "sequences": 2,
+        "segment": 131072,
+        "modes": {
+          "regen": {
+            "positions": 524288,
+            "differing_predictions": 0,
+            "hits_unsegmented": 524288,
+            "hits_segmented": 524288
+          },
+          "plain": {
+            "positions": 524288,
+            "differing_predictions": 1120,
+            "hits_unsegmented": 12123,
+            "hits_segmented": 12128
+          },
+          "project": {
+            "positions": 524288,
+            "differing_predictions": 0,
+            "hits_unsegmented": 10731,
+            "hits_segmented": 10731
+          }
+        }
+      },
+      "codebook_sizes": [
+        120,
+        1
+      ],
+      "subspace_ranks": [
+        4,
+        1
+      ],
+      "closure_over_margin": [
+        0.014816668815910816,
+        0.0
+      ],
+      "character_norms": [
+        1.000749945640564,
+        1.0
+      ],
+      "element_label_pairs": [
+        120,
+        120
+      ],
+      "last64": {
+        "128": {
+          "regen": 1.0,
+          "plain": 1.0,
+          "project": 1.0
+        },
+        "8192": {
+          "regen": 1.0,
+          "plain": 0.596435546875,
+          "project": 0.639892578125
+        },
+        "131072": {
+          "regen": 1.0,
+          "plain": 0.033203125,
+          "project": 0.048828125
+        },
+        "1048576": {
+          "regen": 1.0,
+          "project": 0.0
+        }
+      }
+    },
+    {
+      "task": "s5",
+      "seed": 12312,
+      "certified_fields": [
+        0,
+        1
+      ],
+      "nontrivial_certified_fields": [
+        0
+      ],
+      "segment_check": {
+        "length": 262144,
+        "sequences": 2,
+        "segment": 131072,
+        "modes": {
+          "regen": {
+            "positions": 524288,
+            "differing_predictions": 0,
+            "hits_unsegmented": 524288,
+            "hits_segmented": 524288
+          },
+          "plain": {
+            "positions": 524288,
+            "differing_predictions": 1104,
+            "hits_unsegmented": 8986,
+            "hits_segmented": 8988
+          },
+          "project": {
+            "positions": 524288,
+            "differing_predictions": 4,
+            "hits_unsegmented": 12699,
+            "hits_segmented": 12699
+          }
+        }
+      },
+      "codebook_sizes": [
+        120,
+        1
+      ],
+      "subspace_ranks": [
+        4,
+        1
+      ],
+      "closure_over_margin": [
+        0.025094343349337578,
+        0.0
+      ],
+      "character_norms": [
+        0.9986332654953003,
+        1.0
+      ],
+      "element_label_pairs": [
+        120,
+        120
+      ],
+      "last64": {
+        "128": {
+          "regen": 1.0,
+          "plain": 1.0,
+          "project": 1.0
+        },
+        "8192": {
+          "regen": 1.0,
+          "plain": 0.263916015625,
+          "project": 0.299072265625
+        },
+        "131072": {
+          "regen": 1.0,
+          "plain": 0.0126953125,
+          "project": 0.021484375
+        },
+        "1048576": {
+          "regen": 1.0,
+          "project": 0.0
+        }
+      }
+    },
+    {
+      "task": "s5",
+      "seed": 12313,
+      "certified_fields": [
+        0
+      ],
+      "nontrivial_certified_fields": [
+        0
+      ],
+      "segment_check": {
+        "length": 262144,
+        "sequences": 2,
+        "segment": 131072,
+        "modes": {
+          "regen": {
+            "positions": 524288,
+            "differing_predictions": 0,
+            "hits_unsegmented": 524288,
+            "hits_segmented": 524288
+          },
+          "plain": {
+            "positions": 524288,
+            "differing_predictions": 900,
+            "hits_unsegmented": 34863,
+            "hits_segmented": 34857
+          },
+          "project": {
+            "positions": 524288,
+            "differing_predictions": 832,
+            "hits_unsegmented": 33796,
+            "hits_segmented": 33794
+          }
+        }
+      },
+      "codebook_sizes": [
+        120,
+        ">8192"
+      ],
+      "subspace_ranks": [
+        4,
+        8
+      ],
+      "closure_over_margin": [
+        0.019818993285298347,
+        null
+      ],
+      "character_norms": [
+        1.0007797479629517,
+        null
+      ],
+      "element_label_pairs": [
+        120,
+        null
+      ],
+      "last64": {
+        "128": {
+          "regen": 1.0,
+          "plain": 1.0,
+          "project": 1.0
+        },
+        "8192": {
+          "regen": 1.0,
+          "plain": 0.36474609375,
+          "project": 0.384765625
+        },
+        "131072": {
+          "regen": 1.0,
+          "plain": 0.056640625,
+          "project": 0.0
+        },
+        "1048576": {
+          "regen": 1.0,
+          "project": 0.01171875
+        }
+      }
+    },
+    {
+      "task": "s5",
+      "seed": 12314,
+      "certified_fields": [
+        0
+      ],
+      "nontrivial_certified_fields": [
+        0
+      ],
+      "segment_check": {
+        "length": 262144,
+        "sequences": 2,
+        "segment": 131072,
+        "modes": {
+          "regen": {
+            "positions": 524288,
+            "differing_predictions": 0,
+            "hits_unsegmented": 524288,
+            "hits_segmented": 524288
+          },
+          "plain": {
+            "positions": 524288,
+            "differing_predictions": 692,
+            "hits_unsegmented": 49929,
+            "hits_segmented": 49933
+          },
+          "project": {
+            "positions": 524288,
+            "differing_predictions": 571,
+            "hits_unsegmented": 37015,
+            "hits_segmented": 37018
+          }
+        }
+      },
+      "codebook_sizes": [
+        120,
+        ">8192"
+      ],
+      "subspace_ranks": [
+        4,
+        8
+      ],
+      "closure_over_margin": [
+        0.01341284705179018,
+        null
+      ],
+      "character_norms": [
+        1.000000238418579,
+        null
+      ],
+      "element_label_pairs": [
+        120,
+        null
+      ],
+      "last64": {
+        "128": {
+          "regen": 1.0,
+          "plain": 1.0,
+          "project": 1.0
+        },
+        "8192": {
+          "regen": 1.0,
+          "plain": 0.82080078125,
+          "project": 0.85791015625
+        },
+        "131072": {
+          "regen": 1.0,
+          "plain": 0.0625,
+          "project": 0.0439453125
+        },
+        "1048576": {
+          "regen": 1.0,
+          "project": 0.00390625
+        }
+      }
+    },
+    {
+      "task": "s5",
+      "seed": 12315,
+      "certified_fields": [
+        0,
+        1
+      ],
+      "nontrivial_certified_fields": [
+        0
+      ],
+      "segment_check": {
+        "length": 262144,
+        "sequences": 2,
+        "segment": 131072,
+        "modes": {
+          "regen": {
+            "positions": 524288,
+            "differing_predictions": 0,
+            "hits_unsegmented": 524288,
+            "hits_segmented": 524288
+          },
+          "plain": {
+            "positions": 524288,
+            "differing_predictions": 772,
+            "hits_unsegmented": 54450,
+            "hits_segmented": 54447
+          },
+          "project": {
+            "positions": 524288,
+            "differing_predictions": 8,
+            "hits_unsegmented": 32168,
+            "hits_segmented": 32167
+          }
+        }
+      },
+      "codebook_sizes": [
+        120,
+        1
+      ],
+      "subspace_ranks": [
+        4,
+        1
+      ],
+      "closure_over_margin": [
+        0.016398483002095402,
+        0.0
+      ],
+      "character_norms": [
+        1.0003880262374878,
+        1.0
+      ],
+      "element_label_pairs": [
+        120,
+        120
+      ],
+      "last64": {
+        "128": {
+          "regen": 1.0,
+          "plain": 1.0,
+          "project": 1.0
+        },
+        "8192": {
+          "regen": 1.0,
+          "plain": 0.33642578125,
+          "project": 0.377685546875
+        },
+        "131072": {
+          "regen": 1.0,
+          "plain": 0.025390625,
+          "project": 0.0
+        },
+        "1048576": {
+          "regen": 1.0,
+          "project": 0.0078125
+        }
+      }
+    }
+  ]
+}

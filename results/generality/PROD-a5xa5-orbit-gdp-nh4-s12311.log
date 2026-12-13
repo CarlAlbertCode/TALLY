@@ -1,0 +1,61 @@
+
+Train Epoch 4/12: 100%|█████████▉| 312/313 [00:11<00:00, 28.13it/s, loss=0.0584]
+Train Epoch 4/12: 100%|█████████▉| 312/313 [00:11<00:00, 28.13it/s, loss=0.0555]
+Train Epoch 4/12: 100%|██████████| 313/313 [00:11<00:00, 28.10it/s, loss=0.0555]
+
+Validation Epoch 4/12: 100%|██████████| 16/16 [00:00<00:00, 69.71it/s, validation/loss=0.0453, validation/accuracy=1]
+Validation Epoch 4/12: 100%|██████████| 16/16 [00:00<00:00, 69.49it/s, validation/loss=0.0453, validation/accuracy=1]
+
+Train Epoch 5/12: 100%|█████████▉| 312/313 [00:11<00:00, 28.18it/s, loss=0.0402]
+Train Epoch 5/12: 100%|█████████▉| 312/313 [00:11<00:00, 28.18it/s, loss=0.0393]
+Train Epoch 5/12: 100%|██████████| 313/313 [00:11<00:00, 28.22it/s, loss=0.0393]
+
+Validation Epoch 5/12: 100%|██████████| 16/16 [00:00<00:00, 64.19it/s, validation/loss=0.0322, validation/accuracy=1]
+Validation Epoch 5/12: 100%|██████████| 16/16 [00:00<00:00, 63.61it/s, validation/loss=0.0322, validation/accuracy=1]
+
+Train Epoch 6/12: 100%|█████████▉| 312/313 [00:11<00:00, 27.99it/s, loss=0.0305]
+Train Epoch 6/12: 100%|█████████▉| 312/313 [00:11<00:00, 27.99it/s, loss=0.0309]
+Train Epoch 6/12: 100%|██████████| 313/313 [00:11<00:00, 28.15it/s, loss=0.0309]
+
+Validation Epoch 6/12: 100%|██████████| 16/16 [00:00<00:00, 67.34it/s, validation/loss=0.0275, validation/accuracy=1]
+Validation Epoch 6/12: 100%|██████████| 16/16 [00:00<00:00, 66.44it/s, validation/loss=0.0275, validation/accuracy=1]
+
+Train Epoch 7/12: 100%|█████████▉| 312/313 [00:12<00:00, 23.69it/s, loss=0.025]
+Train Epoch 7/12: 100%|█████████▉| 312/313 [00:12<00:00, 23.69it/s, loss=0.0254]
+Train Epoch 7/12: 100%|██████████| 313/313 [00:12<00:00, 25.00it/s, loss=0.0254]
+
+Validation Epoch 7/12: 100%|██████████| 16/16 [00:00<00:00, 50.26it/s, validation/loss=0.0207, validation/accuracy=1]
+Validation Epoch 7/12: 100%|██████████| 16/16 [00:00<00:00, 51.82it/s, validation/loss=0.0207, validation/accuracy=1]
+
+Train Epoch 8/12: 100%|█████████▉| 312/313 [00:13<00:00, 23.36it/s, loss=0.0219]
+Train Epoch 8/12: 100%|█████████▉| 312/313 [00:13<00:00, 23.36it/s, loss=0.0211]
+Train Epoch 8/12: 100%|██████████| 313/313 [00:13<00:00, 23.40it/s, loss=0.0211]
+
+Validation Epoch 8/12: 100%|██████████| 16/16 [00:00<00:00, 56.76it/s, validation/loss=0.0187, validation/accuracy=1]
+Validation Epoch 8/12: 100%|██████████| 16/16 [00:00<00:00, 55.49it/s, validation/loss=0.0187, validation/accuracy=1]
+
+Train Epoch 9/12: 100%|█████████▉| 312/313 [00:11<00:00, 28.35it/s, loss=0.0206]
+Train Epoch 9/12: 100%|█████████▉| 312/313 [00:11<00:00, 28.35it/s, loss=0.0202]
+Train Epoch 9/12: 100%|██████████| 313/313 [00:11<00:00, 26.21it/s, loss=0.0202]
+
+Validation Epoch 9/12: 100%|██████████| 16/16 [00:00<00:00, 67.19it/s, validation/loss=0.0172, validation/accuracy=1]
+Validation Epoch 9/12: 100%|██████████| 16/16 [00:00<00:00, 66.70it/s, validation/loss=0.0172, validation/accuracy=1]
+
+Train Epoch 10/12: 100%|█████████▉| 312/313 [00:12<00:00, 23.89it/s, loss=0.0199]
+Train Epoch 10/12: 100%|█████████▉| 312/313 [00:12<00:00, 23.89it/s, loss=0.0187]
+Train Epoch 10/12: 100%|██████████| 313/313 [00:12<00:00, 25.71it/s, loss=0.0187]
+
+Validation Epoch 10/12: 100%|██████████| 16/16 [00:00<00:00, 51.63it/s, acc=-, loss=-]
+Validation Epoch 10/12: 100%|██████████| 16/16 [00:00<00:00, 51.63it/s, validation/loss=0.0177, validation/accuracy=1]
+Validation Epoch 10/12: 100%|██████████| 16/16 [00:00<00:00, 50.76it/s, validation/loss=0.0177, validation/accuracy=1]
+
+Train Epoch 11/12: 100%|█████████▉| 312/313 [00:12<00:00, 28.46it/s, loss=0.0192]
+Train Epoch 11/12: 100%|█████████▉| 312/313 [00:12<00:00, 28.46it/s, loss=0.0177]
+Train Epoch 11/12: 100%|██████████| 313/313 [00:12<00:00, 24.81it/s, loss=0.0177]
+
+Validation Epoch 11/12: 100%|██████████| 16/16 [00:00<00:00, 68.23it/s, validation/loss=0.0167, validation/accuracy=1]
+Validation Epoch 11/12: 100%|██████████| 16/16 [00:00<00:00, 68.62it/s, validation/loss=0.0167, validation/accuracy=1]
+  saved checkpoint -> <results-dir>/PROD-a5xa5-orbit-gdp-nh4-s12311.pt
+### orbit-gdp-nh4  product a5xa5 (order 3600, 5 tokens)  seed 12311  trained@128  chance 0.00028
+  L128      (    1x)  acc 0.9999   last-64 0.9998 +-0.0005   n=4096   vs chance   3599.6x
+  L2048     (   16x)  acc 0.6403   last-64 0.1790 +-0.0117   n=4096   vs chance   2305.2x

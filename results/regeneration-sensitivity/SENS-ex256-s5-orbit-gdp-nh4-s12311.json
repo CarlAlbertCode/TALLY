@@ -1,0 +1,84 @@
+{
+  "checkpoint": "PB-s5-orbit-gdp-nh4-lr1e-3-s12311.pt",
+  "modes": "regen",
+  "plain_max_length": 131072,
+  "task": "s5",
+  "group_order": 120,
+  "seed": 12311,
+  "tau": 0.5,
+  "rank_floor": 0.05,
+  "max_codebook": 8192,
+  "codebook_examples": 256,
+  "chunk": 65536,
+  "fields": [
+    {
+      "state_eigenvalues": [
+        0.261077,
+        0.248263,
+        0.24659,
+        0.243272,
+        0.000276,
+        0.000268,
+        0.000247,
+        9e-06
+      ],
+      "subspace_rank": 4,
+      "invariance_leak_max": 0.12810048460960388,
+      "codebook_size": 120,
+      "margin_half_min_distance": 1.0,
+      "closure_residual": 0.02542271465063095,
+      "member_residual": 0.1355004757642746,
+      "regenerated": true,
+      "diagnostic_character_norm": 1.0011157989501953,
+      "diagnostic_codebook_label_pairs": 120,
+      "diagnostic_labels_seen": 120
+    },
+    {
+      "state_eigenvalues": [
+        0.892203,
+        0.017133,
+        0.015731,
+        0.015633,
+        0.015419,
+        0.015318,
+        0.01439,
+        0.014174
+      ],
+      "subspace_rank": 1,
+      "invariance_leak_max": 0.6366806626319885,
+      "codebook_size": 1,
+      "margin_half_min_distance": Infinity,
+      "closure_residual": 0.0,
+      "member_residual": 0.22887277603149414,
+      "regenerated": true,
+      "diagnostic_character_norm": 1.0,
+      "diagnostic_codebook_label_pairs": 120,
+      "diagnostic_labels_seen": 120
+    }
+  ],
+  "lengths": {
+    "128": {
+      "regen": {
+        "hits": 2048,
+        "positions": 2048,
+        "tail64_hits": 1024,
+        "tail64_positions": 1024,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.3051507259997379
+      }
+    },
+    "131072": {
+      "regen": {
+        "hits": 524288,
+        "positions": 524288,
+        "tail64_hits": 256,
+        "tail64_positions": 256,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.5106247390003773
+      }
+    }
+  },
+  "inner_segment": 0
+}

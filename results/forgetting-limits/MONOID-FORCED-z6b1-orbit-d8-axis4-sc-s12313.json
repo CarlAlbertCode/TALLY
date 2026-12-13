@@ -1,0 +1,22 @@
+{
+  "checkpoint": "FORCED-z6b1-orbit-d8-axis4-sc-s12313.pt",
+  "task": "z6b1",
+  "seed": 12313,
+  "group_order": 12,
+  "tokens": 3,
+  "radius": 0.25,
+  "states": 121,
+  "gate": [
+    0.9996,
+    0.9996,
+    0.9948
+  ],
+  "margin": 0.057608964748395323,
+  "epsilon": 0.6357898322188107,
+  "certified": false,
+  "cluster_cap": 512,
+  "constant_tokens": [],
+  "permutation_tokens": [],
+  "reason": "epsilon 0.6358 is not below margin/2 0.0288",
+  "seconds_cpu": 0.11702359500031889
+}

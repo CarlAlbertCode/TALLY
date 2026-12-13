@@ -1,0 +1,57 @@
+{
+  "checkpoint_sha256": "c30ee387bcd8c9560f9f4cb5e9e92f84f51ff22916affebbe16ad8e3086baccf",
+  "new_reproduction": true,
+  "source_sha256": "d3486bdac4b66b561791423374d09d6d1b5f0a3581e01ad29284b8b13f16f22b",
+  "training_words": 512,
+  "test_words_per_length": 128,
+  "probes": {
+    "transport_linear": {
+      "128": 0.3599853515625,
+      "2048": 0.2511482238769531
+    },
+    "transport_mlp": {
+      "128": 0.3681640625,
+      "2048": 0.244964599609375
+    },
+    "network_linear": {
+      "128": 1.0,
+      "2048": 0.3000144958496094
+    },
+    "network_mlp": {
+      "128": 0.99993896484375,
+      "2048": 0.29850006103515625
+    }
+  },
+  "full_network": {
+    "128": {
+      "accuracy": 1.0,
+      "tail_accuracy": 1.0
+    },
+    "2048": {
+      "accuracy": 0.2996482849121094,
+      "tail_accuracy": 0.174072265625
+    }
+  },
+  "supervised_center_diagnostic": {
+    "uses_labels_to_construct_states": true,
+    "states": 12,
+    "within_class_radius_max": 1.5633786916732788,
+    "within_class_radius_p95": 0.4989001452922821,
+    "separation_min": 0.012578588910400867,
+    "one_step_target_residual_max": 0.5418773293495178,
+    "center_transition_accuracy": 0.7222222222222222,
+    "initial_label": 0,
+    "finite_table_check": {
+      "passed": false,
+      "reason": "output counterexample",
+      "word": [
+        0
+      ],
+      "predicted": 10,
+      "expected": 2,
+      "reachable_pairs_checked": 3
+    },
+    "interpretation": "A diagnostic using label-defined centres, not blind extraction or a proof of neural execution."
+  },
+  "seconds": 26.789602279663086
+}

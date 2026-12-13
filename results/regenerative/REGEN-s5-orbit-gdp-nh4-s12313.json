@@ -1,0 +1,188 @@
+{
+  "checkpoint": "PB-s5-orbit-gdp-nh4-lr1e-3-s12313.pt",
+  "modes": "regen,plain,project",
+  "plain_max_length": 131072,
+  "task": "s5",
+  "group_order": 120,
+  "seed": 12313,
+  "tau": 0.5,
+  "rank_floor": 0.05,
+  "max_codebook": 8192,
+  "codebook_examples": 1024,
+  "chunk": 65536,
+  "fields": [
+    {
+      "state_eigenvalues": [
+        0.263013,
+        0.250453,
+        0.244255,
+        0.240588,
+        0.000588,
+        0.00053,
+        0.000511,
+        6.4e-05
+      ],
+      "subspace_rank": 4,
+      "invariance_leak_max": 0.18889708817005157,
+      "codebook_size": 120,
+      "margin_half_min_distance": 1.0,
+      "closure_residual": 0.019818993285298347,
+      "member_residual": 0.18175974488258362,
+      "regenerated": true,
+      "diagnostic_character_norm": 1.0007797479629517,
+      "diagnostic_codebook_label_pairs": 120,
+      "diagnostic_labels_seen": 120
+    },
+    {
+      "state_eigenvalues": [
+        0.145776,
+        0.129411,
+        0.128367,
+        0.124679,
+        0.12371,
+        0.118853,
+        0.117576,
+        0.111628
+      ],
+      "subspace_rank": 8,
+      "invariance_leak_max": 1.1826855370600242e-06,
+      "codebook_size": ">8192",
+      "regenerated": false
+    }
+  ],
+  "lengths": {
+    "128": {
+      "regen": {
+        "hits": 8192,
+        "positions": 8192,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.9357790540000224
+      },
+      "plain": {
+        "hits": 8192,
+        "positions": 8192,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.6089864829998533
+      },
+      "project": {
+        "hits": 8192,
+        "positions": 8192,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.5744449649998842
+      }
+    },
+    "8192": {
+      "regen": {
+        "hits": 524288,
+        "positions": 524288,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.981513434000135
+      },
+      "plain": {
+        "hits": 337658,
+        "positions": 524288,
+        "tail64_hits": 1494,
+        "tail64_positions": 4096,
+        "accuracy": 0.6440315246582031,
+        "tail64": 0.36474609375,
+        "seconds": 0.6574666919998435
+      },
+      "project": {
+        "hits": 345177,
+        "positions": 524288,
+        "tail64_hits": 1576,
+        "tail64_positions": 4096,
+        "accuracy": 0.6583728790283203,
+        "tail64": 0.384765625,
+        "seconds": 0.7010798010001054
+      }
+    },
+    "131072": {
+      "regen": {
+        "hits": 2097152,
+        "positions": 2097152,
+        "tail64_hits": 1024,
+        "tail64_positions": 1024,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 2.0952163889999156
+      },
+      "plain": {
+        "hits": 183088,
+        "positions": 2097152,
+        "tail64_hits": 58,
+        "tail64_positions": 1024,
+        "accuracy": 0.08730316162109375,
+        "tail64": 0.056640625,
+        "seconds": 2.1128843730000426
+      },
+      "project": {
+        "hits": 232781,
+        "positions": 2097152,
+        "tail64_hits": 0,
+        "tail64_positions": 1024,
+        "accuracy": 0.11099863052368164,
+        "tail64": 0.0,
+        "seconds": 1.8636780110000473
+      }
+    },
+    "1048576": {
+      "regen": {
+        "hits": 4194304,
+        "positions": 4194304,
+        "tail64_hits": 256,
+        "tail64_positions": 256,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 4.676684506000129
+      },
+      "project": {
+        "hits": 65386,
+        "positions": 4194304,
+        "tail64_hits": 3,
+        "tail64_positions": 256,
+        "accuracy": 0.015589237213134766,
+        "tail64": 0.01171875,
+        "seconds": 4.164465808000159
+      }
+    }
+  },
+  "segment_check": {
+    "length": 262144,
+    "sequences": 2,
+    "segment": 131072,
+    "modes": {
+      "regen": {
+        "positions": 524288,
+        "differing_predictions": 0,
+        "hits_unsegmented": 524288,
+        "hits_segmented": 524288
+      },
+      "plain": {
+        "positions": 524288,
+        "differing_predictions": 900,
+        "hits_unsegmented": 34863,
+        "hits_segmented": 34857
+      },
+      "project": {
+        "positions": 524288,
+        "differing_predictions": 832,
+        "hits_unsegmented": 33796,
+        "hits_segmented": 33794
+      }
+    }
+  },
+  "inner_segment": 131072
+}

@@ -1,0 +1,297 @@
+{
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "other_gpu_processes_at_start": 0,
+  "commit": "9fdbc2e13b71e4de489635d90a1fddeec2625aa7",
+  "git_tree_dirty": false,
+  "warm": 3,
+  "reps": 11,
+  "arms": {
+    "gated-deltaproduct-nh4-ev1-h4": {
+      "parameters": 168240,
+      "train_b64_L128": {
+        "seconds": 0.02286355898831971,
+        "tokens_per_second": 358299.42329560505,
+        "peak_mib": 182.1123046875
+      },
+      "infer_b1_L128": {
+        "seconds": 0.009390699007781222,
+        "tokens_per_second": 13630.508218178218,
+        "peak_mib": 18.83154296875
+      },
+      "infer_b1_L2048": {
+        "seconds": 0.008990700996946543,
+        "tokens_per_second": 227790.91426748032,
+        "peak_mib": 36.10205078125
+      },
+      "infer_b1_L8192": {
+        "seconds": 0.009018939002999105,
+        "tokens_per_second": 908310.8331563037,
+        "peak_mib": 91.36767578125
+      },
+      "relative_to_baseline": {
+        "train_b64_L128": {
+          "time": 1.0,
+          "memory": 1.0
+        },
+        "infer_b1_L128": {
+          "time": 1.0,
+          "memory": 1.0
+        },
+        "infer_b1_L2048": {
+          "time": 1.0,
+          "memory": 1.0
+        },
+        "infer_b1_L8192": {
+          "time": 1.0,
+          "memory": 1.0
+        }
+      }
+    },
+    "orbit-gdp-nh4": {
+      "parameters": 171776,
+      "train_b64_L128": {
+        "seconds": 0.03489339699444827,
+        "tokens_per_second": 234772.2120979907,
+        "peak_mib": 262.6962890625
+      },
+      "infer_b1_L128": {
+        "seconds": 0.012454734009224921,
+        "tokens_per_second": 10277.216671604025,
+        "peak_mib": 19.009765625
+      },
+      "infer_b1_L2048": {
+        "seconds": 0.013159360009012744,
+        "tokens_per_second": 155630.6688621134,
+        "peak_mib": 38.3896484375
+      },
+      "infer_b1_L8192": {
+        "seconds": 0.014168166992021725,
+        "tokens_per_second": 578197.5893291645,
+        "peak_mib": 100.4052734375
+      },
+      "relative_to_baseline": {
+        "train_b64_L128": {
+          "time": 1.5261577172772722,
+          "memory": 1.4424960988401088
+        },
+        "infer_b1_L128": {
+          "time": 1.3262840177184692,
+          "memory": 1.0094640495760625
+        },
+        "infer_b1_L2048": {
+          "time": 1.4636634021620758,
+          "memory": 1.0633647564818698
+        },
+        "infer_b1_L8192": {
+          "time": 1.5709350054713005,
+          "memory": 1.0989146060570434
+        }
+      }
+    },
+    "orbit-gdp-nh4-frozen": {
+      "parameters": 171776,
+      "train_b64_L128": {
+        "seconds": 0.03120715000841301,
+        "tokens_per_second": 262503.9453391787,
+        "peak_mib": 251.4462890625
+      },
+      "infer_b1_L128": {
+        "seconds": 0.012323568997089751,
+        "tokens_per_second": 10386.601481293901,
+        "peak_mib": 19.009765625
+      },
+      "infer_b1_L2048": {
+        "seconds": 0.012314042993239127,
+        "tokens_per_second": 166314.1830123891,
+        "peak_mib": 38.3896484375
+      },
+      "infer_b1_L8192": {
+        "seconds": 0.013164753996534273,
+        "tokens_per_second": 622267.6095699631,
+        "peak_mib": 100.4052734375
+      },
+      "relative_to_baseline": {
+        "train_b64_L128": {
+          "time": 1.364929669276589,
+          "memory": 1.3807210308714468
+        },
+        "infer_b1_L128": {
+          "time": 1.3123164725946732,
+          "memory": 1.0094640495760625
+        },
+        "infer_b1_L2048": {
+          "time": 1.3696421444135747,
+          "memory": 1.0633647564818698
+        },
+        "infer_b1_L8192": {
+          "time": 1.4596787928332307,
+          "memory": 1.0989146060570434
+        }
+      }
+    },
+    "orbit-gdp-nh4-b1p99": {
+      "parameters": 171776,
+      "train_b64_L128": {
+        "seconds": 0.03475359101139475,
+        "tokens_per_second": 235716.6485993942,
+        "peak_mib": 262.6962890625
+      },
+      "infer_b1_L128": {
+        "seconds": 0.014670277989353053,
+        "tokens_per_second": 8725.124370028703,
+        "peak_mib": 19.009765625
+      },
+      "infer_b1_L2048": {
+        "seconds": 0.012996181001653895,
+        "tokens_per_second": 157584.75507069126,
+        "peak_mib": 38.3896484375
+      },
+      "infer_b1_L8192": {
+        "seconds": 0.013420640010735951,
+        "tokens_per_second": 610403.0801397506,
+        "peak_mib": 100.4052734375
+      },
+      "relative_to_baseline": {
+        "train_b64_L128": {
+          "time": 1.5200429219768143,
+          "memory": 1.4424960988401088
+        },
+        "infer_b1_L128": {
+          "time": 1.56221363044403,
+          "memory": 1.0094640495760625
+        },
+        "infer_b1_L2048": {
+          "time": 1.4455136486095699,
+          "memory": 1.0633647564818698
+        },
+        "infer_b1_L8192": {
+          "time": 1.4880508678762692,
+          "memory": 1.0989146060570434
+        }
+      }
+    },
+    "orbit-gdp-nh4-dense": {
+      "parameters": 178016,
+      "train_b64_L128": {
+        "seconds": 0.03306079300818965,
+        "tokens_per_second": 247785.94990055804,
+        "peak_mib": 251.4697265625
+      },
+      "infer_b1_L128": {
+        "seconds": 0.011749507000786252,
+        "tokens_per_second": 10894.074108082536,
+        "peak_mib": 19.080078125
+      },
+      "infer_b1_L2048": {
+        "seconds": 0.012764639992383309,
+        "tokens_per_second": 160443.22450316238,
+        "peak_mib": 38.8115234375
+      },
+      "infer_b1_L8192": {
+        "seconds": 0.008768037005211227,
+        "tokens_per_second": 934302.6261329802,
+        "peak_mib": 101.9521484375
+      },
+      "relative_to_baseline": {
+        "train_b64_L128": {
+          "time": 1.4460037925451323,
+          "memory": 1.3808497289297148
+        },
+        "infer_b1_L128": {
+          "time": 1.2511855604199964,
+          "memory": 1.013197811600591
+        },
+        "infer_b1_L2048": {
+          "time": 1.4197602608204283,
+          "memory": 1.07505038072954
+        },
+        "infer_b1_L8192": {
+          "time": 0.9721805416685438,
+          "memory": 1.1158448276783473
+        }
+      }
+    },
+    "orbit-gdp-nh4-1refl": {
+      "parameters": 171776,
+      "train_b64_L128": {
+        "seconds": 0.033671290992060676,
+        "tokens_per_second": 243293.31482810044,
+        "peak_mib": 253.5712890625
+      },
+      "infer_b1_L128": {
+        "seconds": 0.01196917099878192,
+        "tokens_per_second": 10694.140806662912,
+        "peak_mib": 19.01416015625
+      },
+      "infer_b1_L2048": {
+        "seconds": 0.013579489997937344,
+        "tokens_per_second": 150815.67866768787,
+        "peak_mib": 38.45263671875
+      },
+      "infer_b1_L8192": {
+        "seconds": 0.012490064997109585,
+        "tokens_per_second": 655881.2946046133,
+        "peak_mib": 100.65576171875
+      },
+      "relative_to_baseline": {
+        "train_b64_L128": {
+          "time": 1.472705583993389,
+          "memory": 1.3923896548210828
+        },
+        "infer_b1_L128": {
+          "time": 1.2745772161224793,
+          "memory": 1.0096974097025955
+        },
+        "infer_b1_L2048": {
+          "time": 1.51039279390442,
+          "memory": 1.0651094851021816
+        },
+        "infer_b1_L8192": {
+          "time": 1.3848707694947502,
+          "memory": 1.1016561476264022
+        }
+      }
+    },
+    "lstm-h80": {
+      "parameters": 174720,
+      "train_b64_L128": {
+        "seconds": 0.005232953000813723,
+        "tokens_per_second": 1565464.0885798414,
+        "peak_mib": 155.38720703125
+      },
+      "infer_b1_L128": {
+        "seconds": 0.0018716600025072694,
+        "tokens_per_second": 68388.4892707712,
+        "peak_mib": 26.880859375
+      },
+      "infer_b1_L2048": {
+        "seconds": 0.0024587119987700135,
+        "tokens_per_second": 832956.4426514879,
+        "peak_mib": 42.794921875
+      },
+      "infer_b1_L8192": {
+        "seconds": 0.007915046997368336,
+        "tokens_per_second": 1034990.6959142186,
+        "peak_mib": 93.3955078125
+      },
+      "relative_to_baseline": {
+        "train_b64_L128": {
+          "time": 0.2288774465728226,
+          "memory": 0.8532493578503134
+        },
+        "infer_b1_L128": {
+          "time": 0.1993099769203969,
+          "memory": 1.4274379650996967
+        },
+        "infer_b1_L2048": {
+          "time": 0.27347278033215106,
+          "memory": 1.1853875596791863
+        },
+        "infer_b1_L8192": {
+          "time": 0.8776028970521159,
+          "memory": 1.0221941951998974
+        }
+      }
+    }
+  }
+}

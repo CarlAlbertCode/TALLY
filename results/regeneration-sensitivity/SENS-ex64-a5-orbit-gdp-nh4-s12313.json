@@ -1,0 +1,84 @@
+{
+  "checkpoint": "PB-a5-orbit-gdp-nh4-lr1e-3-s12313.pt",
+  "modes": "regen",
+  "plain_max_length": 131072,
+  "task": "a5",
+  "group_order": 60,
+  "seed": 12313,
+  "tau": 0.5,
+  "rank_floor": 0.05,
+  "max_codebook": 8192,
+  "codebook_examples": 64,
+  "chunk": 65536,
+  "fields": [
+    {
+      "state_eigenvalues": [
+        0.257847,
+        0.252286,
+        0.248974,
+        0.239823,
+        0.000536,
+        0.000488,
+        4.3e-05,
+        0.0
+      ],
+      "subspace_rank": 4,
+      "invariance_leak_max": 0.1360674947500229,
+      "codebook_size": 60,
+      "margin_half_min_distance": 1.2231255769729614,
+      "closure_residual": 0.018488414585590363,
+      "member_residual": 0.047319430857896805,
+      "regenerated": true,
+      "diagnostic_character_norm": 0.9998327493667603,
+      "diagnostic_codebook_label_pairs": 60,
+      "diagnostic_labels_seen": 60
+    },
+    {
+      "state_eigenvalues": [
+        0.150893,
+        0.129068,
+        0.127477,
+        0.126423,
+        0.119751,
+        0.118323,
+        0.115544,
+        0.112519
+      ],
+      "subspace_rank": 8,
+      "invariance_leak_max": 1.3397818747762358e-06,
+      "codebook_size": 7873,
+      "margin_half_min_distance": 0.21288110315799713,
+      "closure_residual": 3.3004612922668457,
+      "member_residual": 0.2492772340774536,
+      "regenerated": false,
+      "diagnostic_character_norm": 1.2821604013442993,
+      "diagnostic_codebook_label_pairs": 7873,
+      "diagnostic_labels_seen": 60
+    }
+  ],
+  "lengths": {
+    "128": {
+      "regen": {
+        "hits": 2048,
+        "positions": 2048,
+        "tail64_hits": 1024,
+        "tail64_positions": 1024,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.2679614100006802
+      }
+    },
+    "131072": {
+      "regen": {
+        "hits": 524288,
+        "positions": 524288,
+        "tail64_hits": 256,
+        "tail64_positions": 256,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.5100074989995846
+      }
+    }
+  },
+  "inner_segment": 0
+}

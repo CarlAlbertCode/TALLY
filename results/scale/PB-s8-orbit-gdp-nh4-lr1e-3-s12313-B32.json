@@ -1,0 +1,180 @@
+{
+  "status": "completed",
+  "arm": "orbit-gdp-nh4",
+  "task": "s8",
+  "seed": 12313,
+  "lr": "1e-3",
+  "lengths": [
+    128,
+    2048
+  ],
+  "commit": "423ba5821323bb66ef9b112941935ac8f1cc5378",
+  "git_tree_dirty": false,
+  "source_sha256": {
+    "tools/iclr_pushback_run.py": "018deb2c88bd3246db502e7ff372739ee72b557dff616e56e6ebf372fdafa34b",
+    "tools/wordproblem_long.py": "861b5282ff98fb3121b15bae18a875315d4e30f8cf17473b26f20180d370d7c3",
+    "tools/wordproblem_regime.py": "61bb071c99893e4f42c7123e2413975765f796bfffaa33dcd874fc345d1ead4b",
+    "zoology/train.py": "2f849aea1719a638e4135b5f48c5a1f336138320ebb97d811dde95ee41f7899d",
+    "zoology/data/word_problems.py": "18d92d550b567ef0411c7dc621bec57152f5a096821cdc5e0c51f7f0bea22362",
+    "zoology/experiments/architectures.py": "4fcfd1ed338c4a61d996224518517b6a073fcddf752c4dabb5e0f602161d1c7d",
+    "zoology/mixers/tally_orbit.py": "171fcc1fa114b1d0e06f535bda726c8d00172b25b5c9594bf0bf439526a118a5",
+    "zoology/mixers/rnn_baselines.py": "bec22e43a2d813f3355b296f1da54923df0f1a16e4533718a672b3ae2e62be53",
+    "zoology/mixers/pdssm.py": "4918bdc6df94ca32b1ce3a21c927c564c45b62f10c7d0ae80436693acfb5dbae",
+    "zoology/mixers/tally_crystal.py": "094b1d4119c255568e3d2073048836148474b863c8e454cd807b05d9f7fb64ad",
+    "zoology/mixers/tally_consistent.py": "897c07bd96e88d70a5b9bf37839889370295c5fb42a064d9627a5a57f0564882",
+    "vendor/pdssm_official_8682e78.py": "76d164120d1f3aeca7a10615a8bdb7e92b42f017ae45d6516e8f78a6178c7420"
+  },
+  "selection": "unchanged minimum L128 validation loss; later ties",
+  "command": [
+    "tools/iclr_pushback_run.py",
+    "--arm",
+    "orbit-gdp-nh4",
+    "--task",
+    "s8",
+    "--seed",
+    "12313",
+    "--lr",
+    "1e-3",
+    "--lengths",
+    "128,2048",
+    "--regime",
+    "B32",
+    "--out-dir",
+    "<results-dir>"
+  ],
+  "evaluation": {
+    "128": {
+      "hits": 4418,
+      "positions": 8192,
+      "tail64_hits": 1277,
+      "tail64_positions": 4096,
+      "accuracy": 0.539306640625,
+      "tail64": 0.311767578125,
+      "printed": {
+        "acc": 0.5393,
+        "tail64": 0.3118
+      },
+      "recount_matches_printed": true
+    },
+    "2048": {
+      "hits": 5508,
+      "positions": 131072,
+      "tail64_hits": 0,
+      "tail64_positions": 4096,
+      "accuracy": 0.042022705078125,
+      "tail64": 0.0,
+      "printed": {
+        "acc": 0.042,
+        "tail64": 0.0
+      },
+      "recount_matches_printed": true
+    }
+  },
+  "regime": {
+    "label": "B32",
+    "REGIME_TRAIN_LENGTHS": null,
+    "REGIME_TRAIN_EXAMPLES": null,
+    "REGIME_BATCH": "32",
+    "REGIME_EPOCHS": null,
+    "REGIME_VAL_LENGTH": null,
+    "REGIME_D_MODEL": null,
+    "REGIME_N_LAYERS": null
+  },
+  "config": {
+    "data": {
+      "train_configs": [
+        {
+          "vocab_size": 65536,
+          "num_examples": 20000,
+          "input_seq_len": 128
+        }
+      ],
+      "validation_configs": [
+        {
+          "vocab_size": 65536,
+          "num_examples": 1000,
+          "input_seq_len": 128
+        }
+      ],
+      "test_configs": [],
+      "batch_size": [
+        32,
+        64,
+        32
+      ],
+      "seed": 12313,
+      "cache_dir": null,
+      "force_cache": false,
+      "num_passes": 1
+    },
+    "model": {
+      "sequence_mixer": {
+        "name": "zoology.mixers.tally_orbit.OrbitField",
+        "kwargs": {
+          "inner": {
+            "name": "zoology.mixers.delta_upgrades.GatedDeltaProduct",
+            "kwargs": {
+              "expand_v": 1.0,
+              "num_heads": 4,
+              "num_v_heads": null,
+              "num_householder": 4,
+              "allow_neg_eigval": true,
+              "use_forget_gate": true,
+              "use_short_conv": true,
+              "conv_size": 4,
+              "pin_beta": null,
+              "reachable_beta": null,
+              "learn_init_state": false,
+              "init_state_mode": "zero",
+              "init_state_sigma": 1.0
+            }
+          },
+          "dim": 8,
+          "operator": "householder2",
+          "beta": 2.0
+        }
+      },
+      "state_mixer": {
+        "name": "zoology.mixers.mlp.MLP",
+        "kwargs": {
+          "hidden_mult": 4
+        }
+      },
+      "d_model": 64,
+      "n_layers": 2,
+      "multiplier": 1,
+      "max_position_embeddings": 0,
+      "learnable_word_embeddings": true,
+      "embedding_init_type": "default",
+      "vocab_size": 65536,
+      "resid_dropout": 0.0,
+      "embed_dropout": 0.1,
+      "drop_path": 0.0,
+      "layer_norm_epsilon": 1e-05,
+      "pad_vocab_size_multiple": 1,
+      "block_type": "TransformerBlock",
+      "name": "orbit-gdp-nh4"
+    },
+    "logger": {
+      "project_name": null,
+      "entity": null
+    },
+    "max_epochs": 12,
+    "loss_type": "ce",
+    "input_type": "discrete",
+    "early_stopping_metric": null,
+    "early_stopping_threshold": 0.99,
+    "selection_metric": "validation/loss",
+    "selection_mode": "min",
+    "slice_keys": [],
+    "learning_rate": 0.001,
+    "weight_decay": 0.1,
+    "seed": 12313,
+    "launch_id": null,
+    "sweep_id": null,
+    "run_id": "PB-s8-orbit-gdp-nh4-lr1e-3-s12313-B32"
+  },
+  "checkpoint_sha256": "433d0ca7e3dd2046cd4e5b06351989f650bce2f84eb90edb977ca920fb95c7b1",
+  "parameters": 4361984,
+  "elapsed_seconds": 612.2870006399999
+}

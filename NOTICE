@@ -1,0 +1,7 @@
+TALLY
+
+The training harness in `zoology/` is derived from HazyResearch's Zoology
+(https://github.com/HazyResearch/zoology), distributed under the Apache License, Version 2.0.
+Local modifications include the orthogonal transport mixer (zoology/mixers/tally_orbit.py),
+the gated DeltaProduct and baseline adapters, the word-problem and counter tasks, strict
+determinism and result provenance, and a registry pruned to the arms reported here.

@@ -1,0 +1,96 @@
+{
+  "checkpoint": "DIST-a5d200-orbit-gdp-nh4-sc-s12315.pt",
+  "modes": "plain",
+  "plain_max_length": 131072,
+  "task": "a5d200",
+  "group_order": 60,
+  "seed": 12315,
+  "tau": 0.5,
+  "rank_floor": 0.05,
+  "max_codebook": 8192,
+  "codebook_examples": 1024,
+  "codebook_seed": 12315,
+  "chunk": 65536,
+  "fields": [
+    {
+      "state_eigenvalues": [
+        0.290763,
+        0.246312,
+        0.240989,
+        0.221216,
+        0.000196,
+        0.000195,
+        0.000184,
+        0.000145
+      ],
+      "subspace_rank": 4,
+      "invariance_leak_max": 0.13113421201705933,
+      "codebook_size": 60,
+      "margin_half_min_distance": 1.2236920595169067,
+      "closure_residual": 0.011178423650562763,
+      "member_residual": 0.03320585563778877,
+      "regenerated": true,
+      "diagnostic_character_norm": 1.0001296997070312,
+      "diagnostic_codebook_label_pairs": 60,
+      "diagnostic_labels_seen": 60
+    },
+    {
+      "state_eigenvalues": [
+        0.302889,
+        0.242254,
+        0.223635,
+        0.197161,
+        0.021289,
+        0.006392,
+        0.006318,
+        6.2e-05
+      ],
+      "subspace_rank": 5,
+      "invariance_leak_max": 0.6337970495223999,
+      "codebook_size": 60,
+      "margin_half_min_distance": 1.2214324474334717,
+      "closure_residual": 0.03510794788599014,
+      "member_residual": 0.20284849405288696,
+      "regenerated": true,
+      "diagnostic_character_norm": 2.0036237239837646,
+      "diagnostic_codebook_label_pairs": 60,
+      "diagnostic_labels_seen": 60
+    }
+  ],
+  "lengths": {
+    "2048": {
+      "plain": {
+        "hits": 102244,
+        "positions": 131072,
+        "tail64_hits": 1612,
+        "tail64_positions": 4096,
+        "accuracy": 0.780059814453125,
+        "tail64": 0.3935546875,
+        "seconds": 0.7002720799937379
+      }
+    },
+    "8192": {
+      "plain": {
+        "hits": 89341,
+        "positions": 262144,
+        "tail64_hits": 173,
+        "tail64_positions": 2048,
+        "accuracy": 0.3408088684082031,
+        "tail64": 0.08447265625,
+        "seconds": 0.32991944400419015
+      }
+    },
+    "131072": {
+      "plain": {
+        "hits": 59176,
+        "positions": 1048576,
+        "tail64_hits": 35,
+        "tail64_positions": 512,
+        "accuracy": 0.05643463134765625,
+        "tail64": 0.068359375,
+        "seconds": 1.1123159910057439
+      }
+    }
+  },
+  "inner_segment": 0
+}

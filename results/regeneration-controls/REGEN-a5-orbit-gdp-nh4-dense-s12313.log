@@ -1,0 +1,5 @@
+  field 0: subspace_rank=4  invariance_leak_max=241457119232.0  codebook_size=>8192  regenerated=False
+  field 1: subspace_rank=4  invariance_leak_max=9701.8984375  codebook_size=>8192  regenerated=False
+  L128      regen last-64 0.0178 (acc 0.1488)   plain last-64 0.0178 (acc 0.1488)   project last-64 0.0178 (acc 0.1488)
+  L8192     regen last-64 0.0122 (acc 0.0185)   plain last-64 0.0122 (acc 0.0185)   project last-64 0.0122 (acc 0.0185)
+  L131072   regen last-64 0.0166 (acc 0.0170)   plain last-64 0.0166 (acc 0.0170)   project last-64 0.0166 (acc 0.0170)

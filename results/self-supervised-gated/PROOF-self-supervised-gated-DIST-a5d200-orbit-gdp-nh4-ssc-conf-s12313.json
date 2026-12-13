@@ -1,0 +1,19 @@
+{
+  "checkpoint": "DIST-a5d200-orbit-gdp-nh4-ssc-conf-s12313.pt",
+  "certificate": "CERT-DIST-a5d200-orbit-gdp-nh4-ssc-conf-s12313.json",
+  "task": "a5d200",
+  "seed": 12313,
+  "proved": true,
+  "reachable_states": 60,
+  "task_states_reached": 60,
+  "tokens": 203,
+  "transitions_checked": 12180,
+  "bisimulation": true,
+  "conflicts": 0,
+  "one_to_one": true,
+  "readout_wrong_states": 0,
+  "prototypes": 60,
+  "smallest_readout_margin": 0.43214846519166983,
+  "largest_distance_to_own_prototype": 2.1073424255447017e-08,
+  "seconds_cpu": 2.6565093059907667
+}

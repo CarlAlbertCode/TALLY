@@ -1,0 +1,253 @@
+{
+  "group": "a7",
+  "seed": 12302,
+  "order": 2520,
+  "teacher": {
+    "2048": {
+      "errors": 17886,
+      "tail_errors": 1408,
+      "positions": 131072,
+      "tail_positions": 4096,
+      "agree_teacher": 1.0
+    },
+    "131072": {
+      "errors": 2023892,
+      "tail_errors": 1024,
+      "positions": 2097152,
+      "tail_positions": 1024,
+      "agree_teacher": 1.0
+    }
+  },
+  "arms": {
+    "internal_k1b": {
+      "rule": "k1b",
+      "tokens": 233472,
+      "wall_s": 122.02968371802126,
+      "reads_weights": true,
+      "tol": 0.05736152510448681,
+      "K": 2520,
+      "verification": {
+        "K": 2520,
+        "tokens_are_permutations": true,
+        "identity_tokens": [
+          0
+        ],
+        "group_order": 2520,
+        "regular": true,
+        "transitive": true,
+        "latin_square": true,
+        "identity_is_start": true
+      },
+      "structure": {
+        "bijective": true,
+        "transitions_correct": 1.0,
+        "start_correct": true
+      },
+      "status": "ok",
+      "storage_bytes": 1603973,
+      "2048": {
+        "errors": 109,
+        "tail_errors": 4,
+        "positions": 131072,
+        "tail_positions": 4096,
+        "agree_teacher": 0.8638687133789062,
+        "inference_s_per_seq": 0.009845025578215427
+      },
+      "131072": {
+        "errors": 1649,
+        "tail_errors": 0,
+        "positions": 2097152,
+        "tail_positions": 1024,
+        "agree_teacher": 0.034940242767333984,
+        "inference_s_per_seq": 0.1303508169376073
+      }
+    },
+    "internal_relative": {
+      "rule": "relative",
+      "tokens": 233472,
+      "wall_s": 122.02968371802126,
+      "reads_weights": true,
+      "tol": 0.05736152510448681,
+      "K": 2520,
+      "verification": {
+        "K": 2520,
+        "tokens_are_permutations": true,
+        "identity_tokens": [
+          0
+        ],
+        "group_order": 2520,
+        "regular": true,
+        "transitive": true,
+        "latin_square": true,
+        "identity_is_start": true
+      },
+      "structure": {
+        "bijective": true,
+        "transitions_correct": 1.0,
+        "start_correct": true
+      },
+      "status": "ok",
+      "storage_bytes": 1603973,
+      "2048": {
+        "errors": 109,
+        "tail_errors": 4,
+        "positions": 131072,
+        "tail_positions": 4096,
+        "agree_teacher": 0.8638687133789062,
+        "inference_s_per_seq": 0.009263757249982518
+      },
+      "131072": {
+        "errors": 1649,
+        "tail_errors": 0,
+        "positions": 2097152,
+        "tail_positions": 1024,
+        "agree_teacher": 0.034940242767333984,
+        "inference_s_per_seq": 0.1275773271881917
+      }
+    },
+    "robust_k1b": {
+      "rule": "k1b",
+      "tokens": 44165196,
+      "rows": 42642,
+      "wall_s": 18.851509098996758,
+      "peak_rss_mb": 1911.28515625,
+      "peak_cuda_mb": 275.275390625,
+      "candidates": [
+        {
+          "rho": 0.02,
+          "K": null,
+          "status": "over budget",
+          "consistency": null,
+          "missing": null,
+          "agree": null
+        },
+        {
+          "rho": 0.05,
+          "K": null,
+          "status": "over budget",
+          "consistency": null,
+          "missing": null,
+          "agree": null
+        },
+        {
+          "rho": 0.1,
+          "K": null,
+          "status": "over budget",
+          "consistency": null,
+          "missing": null,
+          "agree": null
+        },
+        {
+          "rho": 0.2,
+          "K": null,
+          "status": "over budget",
+          "consistency": null,
+          "missing": null,
+          "agree": null
+        },
+        {
+          "rho": 0.3,
+          "K": null,
+          "status": "over budget",
+          "consistency": null,
+          "missing": null,
+          "agree": null
+        }
+      ],
+      "reads_weights": false,
+      "status": "no table selected"
+    },
+    "robust_relative": {
+      "rule": "relative",
+      "tokens": 44165196,
+      "rows": 42642,
+      "wall_s": 18.851509098996758,
+      "peak_rss_mb": 1911.28515625,
+      "peak_cuda_mb": 275.275390625,
+      "candidates": [
+        {
+          "rho": 0.02,
+          "K": null,
+          "status": "over budget",
+          "consistency": null,
+          "missing": null,
+          "agree": null
+        },
+        {
+          "rho": 0.05,
+          "K": null,
+          "status": "over budget",
+          "consistency": null,
+          "missing": null,
+          "agree": null
+        },
+        {
+          "rho": 0.1,
+          "K": null,
+          "status": "over budget",
+          "consistency": null,
+          "missing": null,
+          "agree": null
+        },
+        {
+          "rho": 0.2,
+          "K": null,
+          "status": "over budget",
+          "consistency": null,
+          "missing": null,
+          "agree": null
+        },
+        {
+          "rho": 0.3,
+          "K": null,
+          "status": "over budget",
+          "consistency": null,
+          "missing": null,
+          "agree": null
+        }
+      ],
+      "reads_weights": false,
+      "status": "no table selected"
+    },
+    "faithful_k1b": {
+      "rule": "k1b",
+      "tokens": 44165196,
+      "rows": 42642,
+      "wall_s": 21.1270548110042,
+      "peak_rss_mb": 2011.703125,
+      "peak_cuda_mb": 367.0751953125,
+      "candidates": [
+        {
+          "rho": 0.0,
+          "K": null,
+          "status": "over budget",
+          "consistency": null,
+          "missing": null,
+          "agree": null
+        }
+      ],
+      "reads_weights": false,
+      "status": "no table selected"
+    },
+    "faithful_relative": {
+      "rule": "relative",
+      "tokens": 44165196,
+      "rows": 42642,
+      "wall_s": 21.1270548110042,
+      "peak_rss_mb": 2011.703125,
+      "peak_cuda_mb": 367.0751953125,
+      "candidates": [
+        {
+          "rho": 0.0,
+          "K": null,
+          "status": "over budget",
+          "consistency": null,
+          "missing": null,
+          "agree": null
+        }
+      ],
+      "reads_weights": false,
+      "status": "no table selected"
+    }
+  }
+}

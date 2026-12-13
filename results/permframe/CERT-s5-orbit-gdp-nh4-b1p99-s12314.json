@@ -1,0 +1,19 @@
+{
+  "checkpoint": "PB-s5-orbit-gdp-nh4-b1p99-lr1e-3-s12314.pt",
+  "task": "s5",
+  "seed": 12314,
+  "group_order": 120,
+  "tokens": 4,
+  "subspace_rank": 5,
+  "rank_floor": 0.05,
+  "examples": 256,
+  "frame_search": {
+    "pool": 584,
+    "distinct_fixed_subspaces": 13,
+    "candidates": 2,
+    "reason": "no candidate direction closes on a regular simplex of r + 1 vertices"
+  },
+  "certified": false,
+  "reason": "no candidate direction closes on a regular simplex of r + 1 vertices",
+  "seconds_cpu": 2.9377870230000553
+}

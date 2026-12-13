@@ -1,0 +1,84 @@
+{
+  "checkpoint": "PB-a6-orbit-gdp-nh4-lr1e-3-s12314.pt",
+  "modes": "regen",
+  "plain_max_length": 131072,
+  "task": "a6",
+  "group_order": 360,
+  "seed": 12314,
+  "tau": 0.5,
+  "rank_floor": 0.05,
+  "max_codebook": 8192,
+  "codebook_examples": 64,
+  "chunk": 65536,
+  "fields": [
+    {
+      "state_eigenvalues": [
+        0.210248,
+        0.201975,
+        0.196615,
+        0.19316,
+        0.18504,
+        0.012692,
+        0.000145,
+        0.000126
+      ],
+      "subspace_rank": 6,
+      "invariance_leak_max": 0.07775924354791641,
+      "codebook_size": 360,
+      "margin_half_min_distance": 1.2163499593734741,
+      "closure_residual": 0.06831398606300354,
+      "member_residual": 0.11761130392551422,
+      "regenerated": true,
+      "diagnostic_character_norm": 1.9980703592300415,
+      "diagnostic_codebook_label_pairs": 360,
+      "diagnostic_labels_seen": 360
+    },
+    {
+      "state_eigenvalues": [
+        0.926319,
+        0.013021,
+        0.011461,
+        0.01108,
+        0.01082,
+        0.01044,
+        0.009331,
+        0.007526
+      ],
+      "subspace_rank": 1,
+      "invariance_leak_max": 0.3240271508693695,
+      "codebook_size": 1,
+      "margin_half_min_distance": Infinity,
+      "closure_residual": 0.0,
+      "member_residual": 0.05395197868347168,
+      "regenerated": true,
+      "diagnostic_character_norm": 1.0,
+      "diagnostic_codebook_label_pairs": 360,
+      "diagnostic_labels_seen": 360
+    }
+  ],
+  "lengths": {
+    "128": {
+      "regen": {
+        "hits": 2048,
+        "positions": 2048,
+        "tail64_hits": 1024,
+        "tail64_positions": 1024,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.3091932320003252
+      }
+    },
+    "131072": {
+      "regen": {
+        "hits": 524288,
+        "positions": 524288,
+        "tail64_hits": 256,
+        "tail64_positions": 256,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.6427761240001928
+      }
+    }
+  },
+  "inner_segment": 0
+}

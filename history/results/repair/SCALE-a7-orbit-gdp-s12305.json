@@ -1,0 +1,215 @@
+{
+  "checkpoint": "checkpoints/orbit-gdp-a7-lr3e-4-s12305.pt",
+  "group": "a7",
+  "seed": 12305,
+  "kmax": 8192,
+  "O128": [
+    0.979248046875,
+    0.977783203125,
+    25,
+    64
+  ],
+  "O131072": [
+    0.05878877639770508,
+    0.0,
+    0,
+    16
+  ],
+  "extraction_log": [
+    {
+      "tol": 1e-06,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 1.6102620275609392e-06,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 2.592943797404667e-06,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 4.1753189365604e-06,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 6.723357536499335e-06,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 1.082636733874054e-05,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 1.7433288221999873e-05,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 2.8072162039411757e-05,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 4.520353656360241e-05,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 7.278953843983146e-05,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.00011721022975334806,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.00018873918221350977,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.0003039195382313198,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.0004893900918477494,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.0007880462815669912,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.0012689610031679222,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.0020433597178569417,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.0032903445623126675,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.005298316906283708,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.008531678524172805,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.013738237958832637,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.022122162910704502,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.03562247890262444,
+      "K": 2523,
+      "status": "inconsistent"
+    },
+    {
+      "tol": 0.05736152510448681,
+      "K": 2520,
+      "status": "ok",
+      "agree": 0.991180419921875
+    },
+    {
+      "tol": 0.09236708571873865,
+      "K": 2520,
+      "status": "ok",
+      "agree": 0.991180419921875
+    },
+    {
+      "tol": 0.14873521072935117,
+      "K": 2520,
+      "status": "ok",
+      "agree": 0.991180419921875
+    },
+    {
+      "tol": 0.2395026619987486,
+      "K": 2520,
+      "status": "ok",
+      "agree": 0.991180419921875
+    },
+    {
+      "tol": 0.38566204211634725,
+      "K": 837,
+      "status": "inconsistent"
+    },
+    {
+      "tol": 0.6210169418915616,
+      "K": 1,
+      "status": "ok",
+      "agree": 0.01678466796875
+    },
+    {
+      "tol": 1.0,
+      "K": 1,
+      "status": "ok",
+      "agree": 0.01678466796875
+    }
+  ],
+  "stage_failed": "extraction",
+  "blackbox": "over budget",
+  "stages": {
+    "eval_O_L128": {
+      "wall_s": 0.7820890459988732,
+      "rss_start_mb": 932.21875,
+      "peak_rss_mb": 1453.6875,
+      "hwm_reset": true,
+      "peak_cuda_mb": 49.841796875
+    },
+    "eval_O_L131072": {
+      "wall_s": 3.5911860640044324,
+      "rss_start_mb": 1453.6875,
+      "peak_rss_mb": 1492.01953125,
+      "hwm_reset": true,
+      "peak_cuda_mb": 866.5546875
+    },
+    "operators": {
+      "wall_s": 0.0735079399892129,
+      "rss_start_mb": 1476.0234375,
+      "peak_rss_mb": 1560.5859375,
+      "hwm_reset": true,
+      "peak_cuda_mb": 99.794921875
+    },
+    "control_extraction": {
+      "wall_s": 15.185520557992277,
+      "rss_start_mb": 1560.9296875,
+      "peak_rss_mb": 1650.99609375,
+      "hwm_reset": true,
+      "peak_cuda_mb": 273.58837890625
+    },
+    "blackbox_extraction": {
+      "wall_s": 16.98333971700049,
+      "rss_start_mb": 1605.94921875,
+      "peak_rss_mb": 1789.90625,
+      "hwm_reset": true,
+      "peak_cuda_mb": 55.3828125
+    }
+  }
+}

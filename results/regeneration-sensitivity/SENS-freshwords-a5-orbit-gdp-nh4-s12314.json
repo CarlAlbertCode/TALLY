@@ -1,0 +1,79 @@
+{
+  "checkpoint": "PB-a5-orbit-gdp-nh4-lr1e-3-s12314.pt",
+  "modes": "regen",
+  "plain_max_length": 131072,
+  "task": "a5",
+  "group_order": 60,
+  "seed": 12314,
+  "tau": 0.5,
+  "rank_floor": 0.05,
+  "max_codebook": 8192,
+  "codebook_examples": 1024,
+  "codebook_seed": 99991,
+  "chunk": 65536,
+  "fields": [
+    {
+      "state_eigenvalues": [
+        0.343056,
+        0.330169,
+        0.325323,
+        0.000702,
+        0.000659,
+        7.3e-05,
+        1.4e-05,
+        0.0
+      ],
+      "subspace_rank": 3,
+      "invariance_leak_max": 0.18663421273231506,
+      "codebook_size": 60,
+      "margin_half_min_distance": 0.8292348980903625,
+      "closure_residual": 0.010022388771176338,
+      "member_residual": 0.16860122978687286,
+      "regenerated": true,
+      "diagnostic_character_norm": 0.9997004866600037,
+      "diagnostic_codebook_label_pairs": 60,
+      "diagnostic_labels_seen": 60
+    },
+    {
+      "state_eigenvalues": [
+        0.649312,
+        0.056794,
+        0.051894,
+        0.051477,
+        0.050854,
+        0.050245,
+        0.048787,
+        0.040637
+      ],
+      "subspace_rank": 8,
+      "invariance_leak_max": 1.0881582284127944e-06,
+      "codebook_size": ">8192",
+      "regenerated": false
+    }
+  ],
+  "lengths": {
+    "128": {
+      "regen": {
+        "hits": 2048,
+        "positions": 2048,
+        "tail64_hits": 1024,
+        "tail64_positions": 1024,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.2450108969997018
+      }
+    },
+    "131072": {
+      "regen": {
+        "hits": 524288,
+        "positions": 524288,
+        "tail64_hits": 256,
+        "tail64_positions": 256,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.506112328999734
+      }
+    }
+  },
+  "inner_segment": 0
+}

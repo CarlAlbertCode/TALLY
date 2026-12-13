@@ -1,0 +1,5 @@
+  field 0: subspace_rank=4  invariance_leak_max=inf  codebook_size=>8192  regenerated=False
+  field 1: non_finite_transport=True  codebook_size=None  regenerated=False
+  L128      regen last-64 0.3442 (acc 0.5334)   plain last-64 0.3442 (acc 0.5334)   project last-64 0.3442 (acc 0.5334)
+  L8192     regen last-64 0.0081 (acc 0.0165)   plain last-64 0.0081 (acc 0.0165)   project last-64 0.0081 (acc 0.0165)
+  L131072   regen last-64 0.0068 (acc 0.0089)   plain last-64 0.0068 (acc 0.0089)   project last-64 0.0068 (acc 0.0089)

@@ -1,0 +1,20 @@
+SlidingAttn: d_model=64, block_size=8
+SlidingAttn: d_model=64, block_size=8
+{
+ "checkpoint": "FORCED-z6b1-orbit-d8-sc-s12313.pt",
+ "task": "z6b1",
+ "seed": 12313,
+ "group_order": 12,
+ "tokens": 3,
+ "radius": 0.25,
+ "states": 234,
+ "margin": 0.1649888972334532,
+ "epsilon": 1.0391554438793138,
+ "certified": false,
+ "cluster_cap": 512,
+ "constant_tokens": [],
+ "permutation_tokens": [],
+ "reason": "epsilon 1.0392 is not below margin/2 0.0825",
+ "seconds_cpu": 0.1124799979997988
+}
+  gate per token: [1.0, 1.0, 1.0]

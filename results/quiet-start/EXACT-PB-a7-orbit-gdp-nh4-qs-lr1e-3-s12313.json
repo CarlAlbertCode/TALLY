@@ -1,0 +1,114 @@
+{
+  "task": "a7",
+  "seed": 12313,
+  "steps": 400,
+  "lr": 0.0001,
+  "batch": 32,
+  "frame_weight": 1.0,
+  "from_scratch": false,
+  "checkpoint": "PB-a7-orbit-gdp-nh4-qs-lr1e-3-s12313.pt",
+  "frame_axes": 1,
+  "original": {
+    "128": {
+      "hits": 8192,
+      "positions": 8192,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "8192": {
+      "hits": 48118,
+      "positions": 262144,
+      "tail64": 0.0,
+      "accuracy": 0.18355560302734375
+    },
+    "131072": {
+      "hits": 12728,
+      "positions": 1048576,
+      "tail64": 0.001953125,
+      "accuracy": 0.01213836669921875
+    },
+    "1048576": {
+      "hits": 3874,
+      "positions": 2097152,
+      "tail64": 0.0,
+      "accuracy": 0.0018472671508789062
+    }
+  },
+  "installed": {
+    "128": {
+      "hits": 8192,
+      "positions": 8192,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "8192": {
+      "hits": 46974,
+      "positions": 262144,
+      "tail64": 0.00048828125,
+      "accuracy": 0.17919158935546875
+    },
+    "131072": {
+      "hits": 12448,
+      "positions": 1048576,
+      "tail64": 0.0,
+      "accuracy": 0.011871337890625
+    },
+    "1048576": {
+      "hits": 3514,
+      "positions": 2097152,
+      "tail64": 0.0,
+      "accuracy": 0.0016756057739257812
+    }
+  },
+  "snap_residual_installed": 1.9431530612346037e-06,
+  "fine_tune_seconds": 12.336885545999394,
+  "loss_first_last": [
+    0.00932311750948429,
+    0.0040011016186326746
+  ],
+  "fine_tuned": {
+    "128": {
+      "hits": 8192,
+      "positions": 8192,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "8192": {
+      "hits": 52619,
+      "positions": 262144,
+      "tail64": 0.00048828125,
+      "accuracy": 0.20072555541992188
+    },
+    "131072": {
+      "hits": 13697,
+      "positions": 1048576,
+      "tail64": 0.0,
+      "accuracy": 0.013062477111816406
+    },
+    "1048576": {
+      "hits": 3759,
+      "positions": 2097152,
+      "tail64": 0.0,
+      "accuracy": 0.0017924308776855469
+    }
+  },
+  "snap_residual_fine_tuned": 9.420534714710271e-05,
+  "certified_states_after": 1,
+  "token_maps_after": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ]
+}

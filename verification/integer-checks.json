@@ -1,0 +1,373 @@
+[
+  {
+    "file": "PROOF-state-collapse-DIST-a5d200-orbit-gdp-nh4-sc-s12311.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 12180,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-state-collapse-DIST-a5d200-orbit-gdp-nh4-sc-s12312.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 12180,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-state-collapse-DIST-a5d200-orbit-gdp-nh4-sc-s12314.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 12180,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-state-collapse-PB-a5-orbit-gdp-nh4-sc-lr1e-3-s12311.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 180,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-state-collapse-PB-a5-orbit-gdp-nh4-sc-lr1e-3-s12312.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 180,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-state-collapse-PB-a5-orbit-gdp-nh4-sc-lr1e-3-s12313.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 180,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-state-collapse-PROD-a5xa5-orbit-gdp-nh4-sc-s12311.json",
+    "proved": true,
+    "reachable_states": 3600,
+    "transitions_checked": 18000,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-state-collapse-PROD-a5xa5-orbit-gdp-nh4-sc-s12312.json",
+    "proved": true,
+    "reachable_states": 3600,
+    "transitions_checked": 18000,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-state-collapse-DIST-a5d200-orbit-gdp-nh4-sc-s12318.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 12180,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-state-collapse-DIST-a5d200-orbit-gdp-nh4-sc-s12320.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 12180,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-state-collapse-DIST-s5d200-orbit-gdp-nh4-sc-s12311.json",
+    "proved": true,
+    "reachable_states": 120,
+    "transitions_checked": 24480,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-state-collapse-DIST-s5d200-orbit-gdp-nh4-sc-s12312.json",
+    "proved": true,
+    "reachable_states": 120,
+    "transitions_checked": 24480,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-state-collapse-DIST-s5d200-orbit-gdp-nh4-sc-s12313.json",
+    "proved": true,
+    "reachable_states": 120,
+    "transitions_checked": 24480,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-state-collapse-PB-a6-orbit-gdp-nh4-sc-lr1e-3-s12311.json",
+    "proved": true,
+    "reachable_states": 360,
+    "transitions_checked": 1440,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-state-collapse-PB-a6-orbit-gdp-nh4-sc-lr1e-3-s12312.json",
+    "proved": true,
+    "reachable_states": 360,
+    "transitions_checked": 1440,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-state-collapse-PB-a7-orbit-gdp-nh4-sc-lr1e-3-s12311.json",
+    "proved": true,
+    "reachable_states": 2520,
+    "transitions_checked": 12600,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-state-collapse-PB-a7-orbit-gdp-nh4-sc-lr1e-3-s12312.json",
+    "proved": true,
+    "reachable_states": 2520,
+    "transitions_checked": 12600,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-state-collapse-PB-s5-orbit-gdp-nh4-sc-lr1e-3-s12311.json",
+    "proved": true,
+    "reachable_states": 120,
+    "transitions_checked": 480,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-state-collapse-PB-s5-orbit-gdp-nh4-sc-lr1e-3-s12312.json",
+    "proved": true,
+    "reachable_states": 120,
+    "transitions_checked": 480,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-state-collapse-PROD-a5xa5-orbit-gdp-nh4-sc-s12314.json",
+    "proved": true,
+    "reachable_states": 3600,
+    "transitions_checked": 18000,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-state-collapse-PROD-a5xa5-orbit-gdp-nh4-sc-s12315.json",
+    "proved": true,
+    "reachable_states": 3600,
+    "transitions_checked": 18000,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-state-collapse-PROD-a5xa5-orbit-gdp-nh4-sc-s12316.json",
+    "proved": true,
+    "reachable_states": 3600,
+    "transitions_checked": 18000,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-state-collapse-DIST-a5d200-orbit-gdp-nh4-sc-s12325.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 12180,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-state-collapse-PROD-a5xa5-orbit-gdp-nh4-sc-s12317.json",
+    "proved": true,
+    "reachable_states": 3600,
+    "transitions_checked": 18000,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-state-collapse-PROD-a5xa5-orbit-gdp-nh4-sc-s12320.json",
+    "proved": true,
+    "reachable_states": 3600,
+    "transitions_checked": 18000,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-self-supervised-DIST-a5d200-orbit-gdp-nh4-ssc-s12312.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 12180,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-self-supervised-DIST-a5d200-orbit-gdp-nh4-ssc-s12315.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 12180,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-self-supervised-PB-a5-orbit-gdp-nh4-ssc-lr1e-3-s12311.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 180,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a5-orbit-gdp-nh4-lr1e-3-s12311.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 180,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a5-orbit-gdp-nh4-lr1e-3-s12312.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 180,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a5-orbit-gdp-nh4-lr1e-3-s12313.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 180,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a5-orbit-gdp-nh4-lr1e-3-s12314.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 180,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a5-orbit-gdp-nh4-lr1e-3-s12315.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 180,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a6-orbit-gdp-nh4-lr1e-3-s12311.json",
+    "proved": true,
+    "reachable_states": 360,
+    "transitions_checked": 1440,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a6-orbit-gdp-nh4-lr1e-3-s12312.json",
+    "proved": true,
+    "reachable_states": 360,
+    "transitions_checked": 1440,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a6-orbit-gdp-nh4-lr1e-3-s12313.json",
+    "proved": true,
+    "reachable_states": 360,
+    "transitions_checked": 1440,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a6-orbit-gdp-nh4-lr1e-3-s12314.json",
+    "proved": true,
+    "reachable_states": 360,
+    "transitions_checked": 1440,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a6-orbit-gdp-nh4-lr1e-3-s12315.json",
+    "proved": true,
+    "reachable_states": 360,
+    "transitions_checked": 1440,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a7-orbit-gdp-nh4-lr1e-3-s12311.json",
+    "proved": true,
+    "reachable_states": 2520,
+    "transitions_checked": 12600,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a7-orbit-gdp-nh4-lr1e-3-s12312.json",
+    "proved": true,
+    "reachable_states": 2520,
+    "transitions_checked": 12600,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a7-orbit-gdp-nh4-lr1e-3-s12313.json",
+    "proved": true,
+    "reachable_states": 2520,
+    "transitions_checked": 12600,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a7-orbit-gdp-nh4-lr1e-3-s12314.json",
+    "proved": true,
+    "reachable_states": 2520,
+    "transitions_checked": 12600,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-a7-orbit-gdp-nh4-lr1e-3-s12315.json",
+    "proved": true,
+    "reachable_states": 2520,
+    "transitions_checked": 12600,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-s5-orbit-gdp-nh4-lr1e-3-s12311.json",
+    "proved": true,
+    "reachable_states": 120,
+    "transitions_checked": 480,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-s5-orbit-gdp-nh4-lr1e-3-s12312.json",
+    "proved": true,
+    "reachable_states": 120,
+    "transitions_checked": 480,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-s5-orbit-gdp-nh4-lr1e-3-s12313.json",
+    "proved": true,
+    "reachable_states": 120,
+    "transitions_checked": 480,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-s5-orbit-gdp-nh4-lr1e-3-s12314.json",
+    "proved": true,
+    "reachable_states": 120,
+    "transitions_checked": 480,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-confirmation-PB-s5-orbit-gdp-nh4-lr1e-3-s12315.json",
+    "proved": true,
+    "reachable_states": 120,
+    "transitions_checked": 480,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-scale-PB-a8-orbit-gdp-nh4-lr1e-3-s12311.json",
+    "proved": true,
+    "reachable_states": 20160,
+    "transitions_checked": 120960,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-scale-PB-a8-orbit-gdp-nh4-lr1e-3-s12312.json",
+    "proved": true,
+    "reachable_states": 20160,
+    "transitions_checked": 120960,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-scale-PB-a8-orbit-gdp-nh4-lr1e-3-s12313.json",
+    "proved": true,
+    "reachable_states": 20160,
+    "transitions_checked": 120960,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-scale-PB-s8-orbit-gdp-nh4-lr1e-3-s12311-B32.json",
+    "proved": true,
+    "reachable_states": 40320,
+    "transitions_checked": 282240,
+    "one_to_one": true
+  },
+  {
+    "file": "PROOF-scale-PB-s8-orbit-gdp-nh4-lr1e-3-s12312-B32.json",
+    "proved": true,
+    "reachable_states": 40320,
+    "transitions_checked": 282240,
+    "one_to_one": true
+  }
+]

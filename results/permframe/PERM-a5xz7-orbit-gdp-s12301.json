@@ -1,0 +1,80 @@
+{
+  "checkpoint": "orbit-gdp-a5xz7-lr1e-3-s12301.pt",
+  "certificate": "CERT-a5xz7-orbit-gdp-s12301.json",
+  "task": "a5xz7",
+  "seed": 12301,
+  "inner_segment": 131072,
+  "lengths": {
+    "128": {
+      "perm": {
+        "hits": 7969,
+        "positions": 8192,
+        "tail64_hits": 3883,
+        "tail64_positions": 4096,
+        "accuracy": 0.9727783203125,
+        "tail64": 0.947998046875,
+        "seconds": 1.1488967529999172
+      },
+      "plain": {
+        "hits": 7969,
+        "positions": 8192,
+        "tail64_hits": 3883,
+        "tail64_positions": 4096,
+        "accuracy": 0.9727783203125,
+        "tail64": 0.947998046875,
+        "seconds": 0.5534173159999227
+      }
+    },
+    "8192": {
+      "perm": {
+        "hits": 68553,
+        "positions": 524288,
+        "tail64_hits": 433,
+        "tail64_positions": 4096,
+        "accuracy": 0.1307544708251953,
+        "tail64": 0.105712890625,
+        "seconds": 0.6336215349999748
+      },
+      "plain": {
+        "hits": 65039,
+        "positions": 524288,
+        "tail64_hits": 389,
+        "tail64_positions": 4096,
+        "accuracy": 0.12405204772949219,
+        "tail64": 0.094970703125,
+        "seconds": 0.6051657929999692
+      }
+    },
+    "131072": {
+      "perm": {
+        "hits": 239512,
+        "positions": 2097152,
+        "tail64_hits": 119,
+        "tail64_positions": 1024,
+        "accuracy": 0.11420822143554688,
+        "tail64": 0.1162109375,
+        "seconds": 1.6674114679999548
+      },
+      "plain": {
+        "hits": 71431,
+        "positions": 2097152,
+        "tail64_hits": 1,
+        "tail64_positions": 1024,
+        "accuracy": 0.03406095504760742,
+        "tail64": 0.0009765625,
+        "seconds": 1.7984393120000277
+      }
+    },
+    "1048576": {
+      "perm": {
+        "hits": 474083,
+        "positions": 4194304,
+        "tail64_hits": 21,
+        "tail64_positions": 256,
+        "accuracy": 0.11303019523620605,
+        "tail64": 0.08203125,
+        "seconds": 3.5482421449999038
+      }
+    }
+  }
+}

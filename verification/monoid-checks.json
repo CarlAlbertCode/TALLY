@@ -1,0 +1,240 @@
+[
+  {
+    "file": "MONOID-RESET-a5ff-orbit-gdp-nh4-set4-sc-s12311.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 300,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a5ff-orbit-gdp-nh4-set4-sc-s12312.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 300,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a5ff-orbit-gdp-nh4-set4-sc-s12313.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 300,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a5ff-orbit-gdp-nh4-set4-sc-s12314.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 300,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a5ff-orbit-gdp-nh4-set4-sc-s12315.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 300,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a5r1-orbit-gdp-nh4-reset-s12311.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 240,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a5r1-orbit-gdp-nh4-reset-s12313.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 240,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a5r1-orbit-gdp-nh4-reset-s12314.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 240,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a5r1-orbit-gdp-nh4-reset-s12315.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 240,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a5r1-orbit-gdp-nh4-reset-s12316.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 240,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a5r1-orbit-gdp-nh4-reset-s12317.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 240,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a5r1-orbit-gdp-nh4-reset-s12318.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 240,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a5r1-orbit-gdp-nh4-reset-s12319.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 240,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a5r1-orbit-gdp-nh4-reset-s12320.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 240,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a5r1-orbit-gdp-nh4-reset-sc-s12311.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 240,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a5r1-orbit-gdp-nh4-reset-sc-s12312.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 240,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a5r1-orbit-gdp-nh4-reset-sc-s12313.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 240,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a5r1-orbit-gdp-nh4-reset-sc-s12314.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 240,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a5r1-orbit-gdp-nh4-reset-sc-s12315.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 240,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a5r1-orbit-gdp-nh4-reset-sc-s12316.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 240,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a5r1-orbit-gdp-nh4-reset-sc-s12317.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 240,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a5r1-orbit-gdp-nh4-reset-sc-s12318.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 240,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a5r1-orbit-gdp-nh4-reset-sc-s12319.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 240,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a5r1-orbit-gdp-nh4-reset-sc-s12320.json",
+    "proved": true,
+    "reachable_states": 60,
+    "transitions_checked": 240,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a6r1-orbit-gdp-nh4-reset-sc-s12311.json",
+    "proved": true,
+    "reachable_states": 360,
+    "transitions_checked": 1800,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a6r1-orbit-gdp-nh4-reset-sc-s12312.json",
+    "proved": true,
+    "reachable_states": 360,
+    "transitions_checked": 1800,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a6r1-orbit-gdp-nh4-reset-sc-s12313.json",
+    "proved": true,
+    "reachable_states": 360,
+    "transitions_checked": 1800,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a6r1-orbit-gdp-nh4-reset-sc-s12314.json",
+    "proved": true,
+    "reachable_states": 360,
+    "transitions_checked": 1800,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-a6r1-orbit-gdp-nh4-reset-sc-s12315.json",
+    "proved": true,
+    "reachable_states": 360,
+    "transitions_checked": 1800,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-s5r1-orbit-gdp-nh4-reset-sc-s12311.json",
+    "proved": true,
+    "reachable_states": 120,
+    "transitions_checked": 600,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-s5r1-orbit-gdp-nh4-reset-sc-s12312.json",
+    "proved": true,
+    "reachable_states": 120,
+    "transitions_checked": 600,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-s5r1-orbit-gdp-nh4-reset-sc-s12313.json",
+    "proved": true,
+    "reachable_states": 120,
+    "transitions_checked": 600,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-s5r1-orbit-gdp-nh4-reset-sc-s12314.json",
+    "proved": true,
+    "reachable_states": 120,
+    "transitions_checked": 600,
+    "one_to_one": true
+  },
+  {
+    "file": "MONOID-RESET-s5r1-orbit-gdp-nh4-reset-sc-s12315.json",
+    "proved": true,
+    "reachable_states": 120,
+    "transitions_checked": 600,
+    "one_to_one": true
+  }
+]

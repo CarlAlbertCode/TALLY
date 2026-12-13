@@ -1,0 +1,26 @@
+[
+  {
+    "id": "aalpy-1",
+    "K": 360,
+    "missing": 0,
+    "structure_file": "aalpy-1.npz",
+    "native_structure_file": "aalpy-1-native.npz",
+    "native_structure_sha256": "e61d711788f5f439426bee3a161e1e13e4d7ac40fdba017d16ce2e1ba7cbe78d",
+    "queries_before": {
+      "logical_positions": 362544,
+      "physical_positions": 7340032,
+      "forward_calls": 1792,
+      "observed_words": 37632,
+      "conflicts": 0
+    },
+    "equivalence_stopped": "logical input positions",
+    "equivalence_seconds": 37.090919596000276,
+    "queries_after": {
+      "logical_positions": 1999647,
+      "physical_positions": 25227264,
+      "forward_calls": 6159,
+      "observed_words": 129339,
+      "conflicts": 0
+    }
+  }
+]

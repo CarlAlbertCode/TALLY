@@ -1,0 +1,19 @@
+{
+  "checkpoint": "PB-s5-orbit-gdp-nh4-sc-lr1e-3-s12311.pt",
+  "certificate": "CERT-PB-s5-orbit-gdp-nh4-sc-lr1e-3-s12311.json",
+  "task": "s5",
+  "seed": 12311,
+  "proved": true,
+  "reachable_states": 120,
+  "task_states_reached": 120,
+  "tokens": 4,
+  "transitions_checked": 480,
+  "bisimulation": true,
+  "conflicts": 0,
+  "one_to_one": true,
+  "readout_wrong_states": 0,
+  "prototypes": 120,
+  "smallest_readout_margin": 0.41998181620686625,
+  "largest_distance_to_own_prototype": 2.1073424255447017e-08,
+  "seconds_cpu": 4.011779298001784
+}

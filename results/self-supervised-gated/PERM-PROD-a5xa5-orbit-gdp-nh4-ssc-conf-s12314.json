@@ -1,0 +1,80 @@
+{
+  "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-ssc-conf-s12314.pt",
+  "certificate": "CERT-PROD-a5xa5-orbit-gdp-nh4-ssc-conf-s12314.json",
+  "task": "a5xa5",
+  "seed": 12314,
+  "inner_segment": 131072,
+  "lengths": {
+    "128": {
+      "perm": {
+        "hits": 8192,
+        "positions": 8192,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 1.4810494520061184
+      },
+      "plain": {
+        "hits": 8192,
+        "positions": 8192,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.7923383150045993
+      }
+    },
+    "8192": {
+      "perm": {
+        "hits": 29461,
+        "positions": 262144,
+        "tail64_hits": 45,
+        "tail64_positions": 2048,
+        "accuracy": 0.11238479614257812,
+        "tail64": 0.02197265625,
+        "seconds": 0.5757296009978745
+      },
+      "plain": {
+        "hits": 29384,
+        "positions": 262144,
+        "tail64_hits": 55,
+        "tail64_positions": 2048,
+        "accuracy": 0.112091064453125,
+        "tail64": 0.02685546875,
+        "seconds": 0.46450893000292126
+      }
+    },
+    "131072": {
+      "perm": {
+        "hits": 30384,
+        "positions": 1048576,
+        "tail64_hits": 16,
+        "tail64_positions": 512,
+        "accuracy": 0.0289764404296875,
+        "tail64": 0.03125,
+        "seconds": 1.2342409580014646
+      },
+      "plain": {
+        "hits": 11336,
+        "positions": 1048576,
+        "tail64_hits": 3,
+        "tail64_positions": 512,
+        "accuracy": 0.01081085205078125,
+        "tail64": 0.005859375,
+        "seconds": 1.2066318430006504
+      }
+    },
+    "1048576": {
+      "perm": {
+        "hits": 48978,
+        "positions": 2097152,
+        "tail64_hits": 0,
+        "tail64_positions": 128,
+        "accuracy": 0.023354530334472656,
+        "tail64": 0.0,
+        "seconds": 2.567995997989783
+      }
+    }
+  }
+}

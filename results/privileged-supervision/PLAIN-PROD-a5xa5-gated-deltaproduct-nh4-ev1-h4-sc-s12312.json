@@ -1,0 +1,51 @@
+{
+  "checkpoint": "PROD-a5xa5-gated-deltaproduct-nh4-ev1-h4-sc-s12312.pt",
+  "modes": "plain",
+  "plain_max_length": 131072,
+  "task": "a5xa5",
+  "group_order": 3600,
+  "seed": 12312,
+  "tau": 0.5,
+  "rank_floor": 0.05,
+  "max_codebook": 8192,
+  "codebook_examples": 1024,
+  "codebook_seed": 12312,
+  "chunk": 65536,
+  "fields": [],
+  "lengths": {
+    "2048": {
+      "plain": {
+        "hits": 90496,
+        "positions": 131072,
+        "tail64_hits": 298,
+        "tail64_positions": 4096,
+        "accuracy": 0.6904296875,
+        "tail64": 0.07275390625,
+        "seconds": 0.45119356499344576
+      }
+    },
+    "8192": {
+      "plain": {
+        "hits": 45788,
+        "positions": 262144,
+        "tail64_hits": 0,
+        "tail64_positions": 2048,
+        "accuracy": 0.1746673583984375,
+        "tail64": 0.0,
+        "seconds": 0.2862869939999655
+      }
+    },
+    "131072": {
+      "plain": {
+        "hits": 11881,
+        "positions": 1048576,
+        "tail64_hits": 0,
+        "tail64_positions": 512,
+        "accuracy": 0.011330604553222656,
+        "tail64": 0.0,
+        "seconds": 0.6952727340103593
+      }
+    }
+  },
+  "inner_segment": 0
+}

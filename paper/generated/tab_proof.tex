@@ -1,0 +1,11 @@
+\begin{tabular}{@{}L{0.38\linewidth}crrc@{}}
+\toprule
+checkpoints & $n$ & \shortstack{reachable\\states} & \shortstack{transitions\\checked} & \textbf{proved} \\
+\midrule
+standard training (confirmation) & 20 & 60--2{,}520 & 73{,}500 & \textbf{20/20} \\
+state collapse & 25 & 60--3{,}600 & 302{,}100 & \textbf{25/25} \\
+prediction-based collapse & 3 & 60 & 24{,}540 & \textbf{3/3} \\
+$A_8$, $S_8$ (standard training) & 5 & 20{,}160--40{,}320 & 927{,}360 & \textbf{5/5} \\
+controls: wrong state count & 4 & 1--180 & 1{,}117 & \textbf{0/4} \\
+\bottomrule
+\end{tabular}

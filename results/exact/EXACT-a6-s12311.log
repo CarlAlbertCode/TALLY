@@ -1,0 +1,5 @@
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:822.)
+  original    L128: 1.0000  L8192: 0.9365  L131072: 0.0703  L1048576: 0.0000
+  installed   L128: 1.0000  L8192: 1.0000  L131072: 1.0000  L1048576: 1.0000
+  fine_tuned  L128: 1.0000  L8192: 1.0000  L131072: 1.0000  L1048576: 1.0000
+  loss 0.0026 -> 0.0007; snap residual 0.0101 -> 0.0085

@@ -1,0 +1,33 @@
+{
+  "group": "a7",
+  "seed": 12301,
+  "checkpoint_sha256": "687ca15f29f9bf514931f7f5820795b19134f7d4e586449087453f7a6be6c2c9",
+  "protocol_sha256": "bd5c8a169b75d14c02ae4f70f77e13bcb3cc90499e8c2a9b4a2361f628d7e320",
+  "source_sha256": "d8d0800c7cbd7c03f32bd0459cdafff07efcbf2bab3f6241dd5f564c37cb2d33",
+  "aalpy_version": "2.0.0",
+  "library_source_sha256": {
+    "LStar.py": "ee009df929bdfffbaf1ca0c44eeb11049b3efa2e88156a3b5ea71b9c67e570cd",
+    "StatePrefixEqOracle.py": "1fe3600d7452917ba62446f230743413c8b8f78fad51a13ae9a971f9928a847b"
+  },
+  "adapter_parity_words": 32,
+  "termination": "logical input positions",
+  "seconds_learning": 70.61453337800049,
+  "queries": {
+    "logical_positions": 1999920,
+    "physical_positions": 28323840,
+    "forward_calls": 6915,
+    "observed_words": 214365,
+    "conflicts": 0
+  },
+  "library_info": null,
+  "methods": {
+    "aalpy": []
+  },
+  "selection": {
+    "aalpy": {
+      "relative": null,
+      "strict": null
+    }
+  },
+  "native_last_id": null
+}

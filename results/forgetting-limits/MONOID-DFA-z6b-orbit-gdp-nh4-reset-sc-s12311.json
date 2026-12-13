@@ -1,0 +1,22 @@
+{
+  "checkpoint": "DFA-z6b-orbit-gdp-nh4-reset-sc-s12311.pt",
+  "task": "z6b",
+  "seed": 12311,
+  "group_order": 12,
+  "tokens": 3,
+  "radius": 0.25,
+  "states": 308,
+  "gate": [
+    0.9956,
+    0.9983,
+    0.6709
+  ],
+  "margin": 0.10718664528313697,
+  "epsilon": 0.2934596857977814,
+  "certified": false,
+  "cluster_cap": 512,
+  "constant_tokens": [],
+  "permutation_tokens": [],
+  "reason": "epsilon 0.2935 is not below margin/2 0.0536",
+  "seconds_cpu": 2.3027954720000707
+}

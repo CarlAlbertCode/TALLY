@@ -1,0 +1,35 @@
+{
+  "checkpoint": "DIST-a5d200-orbit-gdp-nh4-sc-s12314.pt",
+  "task": "a5d200",
+  "seed": 12314,
+  "group_order": 60,
+  "labels_seen": 60,
+  "smallest_prototype_gap": 0.4291553354722246,
+  "lengths": {
+    "128": {
+      "hits": 8192,
+      "positions": 8192,
+      "accuracy": 1.0,
+      "tail64": 1.0
+    },
+    "8192": {
+      "hits": 262144,
+      "positions": 262144,
+      "accuracy": 1.0,
+      "tail64": 1.0
+    },
+    "131072": {
+      "hits": 1048576,
+      "positions": 1048576,
+      "accuracy": 1.0,
+      "tail64": 1.0
+    },
+    "1048576": {
+      "hits": 2097152,
+      "positions": 2097152,
+      "accuracy": 1.0,
+      "tail64": 1.0
+    }
+  },
+  "seconds_cpu": 6.6449382249993505
+}

@@ -1,0 +1,49 @@
+cohort	checkpoint	sha256	bytes
+state collapse	results/checkpoints/state_collapse/DIST-a5d200-orbit-gdp-nh4-sc-s12311.pt	7af171681d730c14a245ddb275f0c35b43f1c3e5f51572037ae0668a69238554	764914
+state collapse	results/checkpoints/state_collapse/DIST-a5d200-orbit-gdp-nh4-sc-s12312.pt	2c714ce46acd6eb93f434389cf2f0b52595b703678a1e4de837a519d5db9dc73	764914
+state collapse	results/checkpoints/state_collapse/DIST-a5d200-orbit-gdp-nh4-sc-s12314.pt	5c44398ac8601642e5ac0ab6150e82ce957f83ef3196ba608b34559f92e611a9	764914
+state collapse	results/checkpoints/state_collapse/PB-a5-orbit-gdp-nh4-sc-lr1e-3-s12311.pt	f688c8eaf85eb2ec398a705244864e6df1693d5495bb2367b2179924d139e21d	728529
+state collapse	results/checkpoints/state_collapse/PB-a5-orbit-gdp-nh4-sc-lr1e-3-s12312.pt	936e6334b90a8bcd641fac3235086631f2688b0be0ad80571bd22cf2db54e5ac	728529
+state collapse	results/checkpoints/state_collapse/PB-a5-orbit-gdp-nh4-sc-lr1e-3-s12313.pt	3b3200accd04f214b2b1aff186cad16b58a5eaec1680256d6ae160b25876b850	728529
+state collapse	results/checkpoints/state_collapse/PROD-a5xa5-orbit-gdp-nh4-sc-s12311.pt	21ad83122cba3a499c72e436fa4736b4f67c356e5359575751137067f55066ca	1747885
+state collapse	results/checkpoints/state_collapse/PROD-a5xa5-orbit-gdp-nh4-sc-s12312.pt	084cd44a4d53b7f2da30acd28baa54d1b0eadb822ac2d6d98026835dee3f9d5b	1747885
+state collapse	results/checkpoints/state_collapse/DIST-a5d200-orbit-gdp-nh4-sc-s12318.pt	eb1b3ebf5eb63e49f80b9bc1607f0ee70a50244d96359eca3f4cbc74ed8b889d	764914
+state collapse	results/checkpoints/state_collapse/DIST-a5d200-orbit-gdp-nh4-sc-s12320.pt	3c01292dd1802e00bdc1dd24b8344bca4c7c018154bea9aa17d2ec98b106b6a0	764914
+state collapse	results/checkpoints/state_collapse/DIST-s5d200-orbit-gdp-nh4-sc-s12311.pt	e32f9623d5005121bbd0b4a5418b95b0c3522b63e3a3df8afe38a7555d380c92	764914
+state collapse	results/checkpoints/state_collapse/DIST-s5d200-orbit-gdp-nh4-sc-s12312.pt	e0bc4b7c9eac70e36f152b6bf8eec1ddaa56a43412d317633ad369c6b61e036f	764914
+state collapse	results/checkpoints/state_collapse/DIST-s5d200-orbit-gdp-nh4-sc-s12313.pt	cd2f8bc15b471a92a10190819f52e236c9d46efbe8d01b8cdfa15a1b823c5209	764914
+state collapse	results/checkpoints/state_collapse/PB-a6-orbit-gdp-nh4-sc-lr1e-3-s12311.pt	902463b5857e8aa867c235abdc5a1decdad8148ec3419ffe81c42d72936e88df	957905
+state collapse	results/checkpoints/state_collapse/PB-a6-orbit-gdp-nh4-sc-lr1e-3-s12312.pt	b6a48877ea7aa2ab5f24c7f54d4ed8b5770362b5a7e27c613bb04e73780b91df	957905
+state collapse	results/checkpoints/state_collapse/PB-a7-orbit-gdp-nh4-sc-lr1e-3-s12311.pt	ae86a8d7b31cebdfa7c836d8b461ae30513c70f1891a2a35071a7abb40168d5f	2792913
+state collapse	results/checkpoints/state_collapse/PB-a7-orbit-gdp-nh4-sc-lr1e-3-s12312.pt	0881ff2d3ce28846f26c0027eeb385aedd0a4f5152a21253c31338d8019539d4	2792913
+state collapse	results/checkpoints/state_collapse/PB-s5-orbit-gdp-nh4-sc-lr1e-3-s12311.pt	1739c5b83f42c5136de14bac5ff680b4321173ede110d2f2f6b76b46ceded6af	761297
+state collapse	results/checkpoints/state_collapse/PB-s5-orbit-gdp-nh4-sc-lr1e-3-s12312.pt	64098ba5891f1bed27522baeece36d1894d00dddbae3110970605c2a2201e88d	761297
+state collapse	results/checkpoints/state_collapse/PROD-a5xa5-orbit-gdp-nh4-sc-s12314.pt	a491c378e87d429908340467415238a7acc177e11fa0acd65b90e87c55c86a63	1747885
+state collapse	results/checkpoints/state_collapse/PROD-a5xa5-orbit-gdp-nh4-sc-s12315.pt	ab7ad65479751114661f26cc1e422c860693b63eef83011195857a5a4e4077d3	1747885
+state collapse	results/checkpoints/state_collapse/PROD-a5xa5-orbit-gdp-nh4-sc-s12316.pt	6c597f53988a6f485e1360278b54b12d2c7b9fdcfd9883dfdff8cd33ce58a5c9	1747885
+state collapse	results/checkpoints/state_collapse/DIST-a5d200-orbit-gdp-nh4-sc-s12325.pt	78365196742197037bc569c6194be87a74ffcbf5d225f7cbd29a358fbc4c17a1	764914
+state collapse	results/checkpoints/state_collapse/PROD-a5xa5-orbit-gdp-nh4-sc-s12317.pt	55d518cfa3368db67301c14563a9ecc1a8c8e8c91241a8c419b9556eaa0ff9c6	1747885
+state collapse	results/checkpoints/state_collapse/PROD-a5xa5-orbit-gdp-nh4-sc-s12320.pt	27674f456f62c30a4546735e4635ac2faac1321d4951bc05d946943fb8f52065	1747885
+prediction-based	results/checkpoints/prediction_based/DIST-a5d200-orbit-gdp-nh4-ssc-s12312.pt	dfd5390a9e7632646e9077be322a854ae884f3e4373404ffd08a4a5b315cf95a	765047
+prediction-based	results/checkpoints/prediction_based/DIST-a5d200-orbit-gdp-nh4-ssc-s12315.pt	7be2cf533302ed02aaf7ca701063f88d0699523e8eed5009435c87bcbbfc3d60	765047
+prediction-based	results/checkpoints/prediction_based/PB-a5-orbit-gdp-nh4-ssc-lr1e-3-s12311.pt	868b0eec1bbd2036c19fc52e01cc07c8ac39e4f61e61d8eed9b57c058df162d9	728663
+confirmation	results/pushback/PB-a5-orbit-gdp-nh4-lr1e-3-s12311.pt	a1c7499b414ce1a7ac147ad4e94ed974ca02421f7c82bceb118cb772441938fa	728255
+confirmation	results/pushback/PB-a5-orbit-gdp-nh4-lr1e-3-s12312.pt	c536327274ff52b9888d8d492e91863ed0ee85997965e6e90f656f72e8c07139	728255
+confirmation	results/pushback/PB-a5-orbit-gdp-nh4-lr1e-3-s12313.pt	d041a2a121287a904c47c33d0fa157dc1389bc87578a6af667690d84e67da340	728255
+confirmation	results/pushback/PB-a5-orbit-gdp-nh4-lr1e-3-s12314.pt	68ab9cf4d97ce787937f34ca7f515e22615344bd95da19d806f028041e852ed4	728255
+confirmation	results/pushback/PB-a5-orbit-gdp-nh4-lr1e-3-s12315.pt	f7ab81846fdefdbe9f4a787442a03d9fe747c57515e8b7b0dafdcfec7c38452f	728255
+confirmation	results/pushback/PB-a6-orbit-gdp-nh4-lr1e-3-s12311.pt	166bed3c10ca2d9219ae182f7b5c3e358357bae219868d3d25e5dd8acada3c11	957631
+confirmation	results/pushback/PB-a6-orbit-gdp-nh4-lr1e-3-s12312.pt	4942031dcc077aab52e31f78443f1d8a21e0214edc112b2b6ed5937db22cb84a	957631
+confirmation	results/pushback/PB-a6-orbit-gdp-nh4-lr1e-3-s12313.pt	0ab3a85be253f8ec3c2129c30ac14216f8f78a0130957a4002bc4dba11e7a5cd	957631
+confirmation	results/pushback/PB-a6-orbit-gdp-nh4-lr1e-3-s12314.pt	861476e61c67998582df4b0122584557758801a519be9798a399c1706dcfe721	957631
+confirmation	results/pushback/PB-a6-orbit-gdp-nh4-lr1e-3-s12315.pt	dd78f93e7a2b770f714f448b43f9369ead7ab9cb22713170b967234564e1db9d	957631
+confirmation	results/pushback/PB-a7-orbit-gdp-nh4-lr1e-3-s12311.pt	ef7740d9a92bf3454fadd145b085b7b3043a7044bf591e065073077dbb3cb986	2792639
+confirmation	results/pushback/PB-a7-orbit-gdp-nh4-lr1e-3-s12312.pt	d2821de302ba222e48cd649c6bed8f7aa3fcaff695f0098e2430cd0169d0cd63	2792639
+confirmation	results/pushback/PB-a7-orbit-gdp-nh4-lr1e-3-s12313.pt	8c28ac5880904adfbad89a59b732182413249cfa1623f13117ffcd81722407ab	2792639
+confirmation	results/pushback/PB-a7-orbit-gdp-nh4-lr1e-3-s12314.pt	79f9a771361e6ed847d4bfe5fbc06692f5f465aca1e544e29fb579c23694739b	2792639
+confirmation	results/pushback/PB-a7-orbit-gdp-nh4-lr1e-3-s12315.pt	c0610640be6c6f9d333feb381cb99a2f3d7bc3641cb7a7811ae2ed60081b9e3b	2792639
+confirmation	results/pushback/PB-s5-orbit-gdp-nh4-lr1e-3-s12311.pt	ed3df36e5e649c920bbfc88c661a06f2cd83e8cd7459068bb10fca0ea32e0757	761023
+confirmation	results/pushback/PB-s5-orbit-gdp-nh4-lr1e-3-s12312.pt	7087fccd7d6716b47fa62eb0e1de15168c61b98f3ec9827a0c5a1b0dc623c6e7	761023
+confirmation	results/pushback/PB-s5-orbit-gdp-nh4-lr1e-3-s12313.pt	99964916837e44d35e42c8169a3a3c4394515c03ce821ec843fe57acc45725e5	761023
+confirmation	results/pushback/PB-s5-orbit-gdp-nh4-lr1e-3-s12314.pt	c7d89d86d65bdb0fc1caef08725bd8b26bf79cc8db33ab1db2f916ae13a54dbf	761023
+confirmation	results/pushback/PB-s5-orbit-gdp-nh4-lr1e-3-s12315.pt	4b2e01fe497679bd45fa63dd4b3dafbed24194f63c6131fa59a64aadd1b8d983	761023

@@ -1,0 +1,21 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+<path> UserWarning: Triton is not supported on current platform, roll back to CPU.
+  _cpu_device_warning()
+{
+ "checkpoint": "DFA-z6b-orbit-gdp-nh4-reset-sc-s12312.pt",
+ "task": "z6b",
+ "seed": 12312,
+ "group_order": 12,
+ "tokens": 3,
+ "radius": 0.25,
+ "states": 174,
+ "margin": 0.11888986719767047,
+ "epsilon": 0.24627319257373242,
+ "certified": false,
+ "cluster_cap": 512,
+ "constant_tokens": [],
+ "permutation_tokens": [],
+ "reason": "epsilon 0.2463 is not below margin/2 0.0594",
+ "seconds_cpu": 2.337867148999976
+}
+  gate per token: [0.9981, 0.9981, 0.6454]

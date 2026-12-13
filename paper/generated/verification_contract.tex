@@ -1,0 +1,54 @@
+\section{Finite verification contract}
+\label{app:verification}
+The guarantee concerns a frozen finite executor and its exported output table. Let $\mathcal S$ be its reachable
+states, $s_0$ its start, $f_a:\mathcal S\to\mathcal S$ its transition for each allowed token $a\in\Sigma$, and
+$r$ its output map. The task has states $\mathcal Q$, start $e$, transitions $\delta(g,a)$ and outputs $\ell(g)$.
+The alphabet, start state, transitions and outputs are all part of the checked specification. The following
+statement is the standard induction used by the checker, retained here to make every premise explicit.
+
+\begin{proposition}[Finite state correctness]\label{prop:bisim}
+Suppose an exhaustive search from $(s_0,e)$ produces a map $h:\mathcal S\to\mathcal Q$ such that
+$h(s_0)=e$ and, for every reachable $s$ and allowed token $a$,
+$h(f_a(s))=\delta(h(s),a)$. If $r(s)=\ell(h(s))$ for every reachable $s$, then the executor's readout is correct
+after every prefix of every finite word over the checked alphabet.
+\end{proposition}
+\begin{proof}
+For the empty prefix, the start and output conditions give the correct task state and answer.
+Suppose the executor and task are paired by $h$ after a prefix. After the next token $a$, the transition condition
+pairs $f_a(s)$ with $\delta(h(s),a)$. The output condition gives the correct answer there. Induction covers every
+finite prefix because every allowed successor of every reachable state has been checked.
+\end{proof}
+
+\paragraph{Reachable pairs and redundant states.}
+More generally, an exhaustive search can retain a relation $\mathcal R\subseteq\mathcal S\times\mathcal Q$.
+It starts with $(s_0,e)$, checks $r(s)=\ell(g)$ at each visited pair $(s,g)$, and visits
+$(f_a(s),\delta(g,a))$ for every allowed token. If this finite search completes without a missing transition or
+output disagreement, the same induction proves correctness for all words. A failed output check supplies a word
+leading to the disagreement. Reaching a resource cap gives no certificate. The comparison scorer in
+\texttt{matched\_extraction.py} uses this reachable-pair procedure. At most
+$|\mathcal S||\mathcal Q||\Sigma|$ pair transitions need checking.
+
+The independent integer checker, \texttt{verify\_finite\_machine.py}, instead stores one task partner $h(s)$
+per executor state and rejects conflicting assignments. It still permits several executor states to have the
+same task partner; it does not require a bijection. In the reported state-output tasks, $\ell(g)$ is the full
+task state label. A correct deterministic readout therefore cannot assign one executor state to two different
+task states, so the single-partner check is sufficient for these tasks. It checks at most
+$|\mathcal S||\Sigma|$ transitions. For tasks with noninjective output labels, the general pair relation can be
+more permissive than this implementation.
+
+The original 53-model cohort additionally requires $h$ to be bijective onto the reachable task states.
+This gives a finite bisimulation in the deterministic setting \citep{milner1989}, but is stronger than output
+correctness requires. The additional extraction comparisons retain redundant states and report transition recovery
+separately from the correctness of the constructed readout. For the active learner's native Mealy outputs,
+the checker compares the emitted outputs on each reachable pair and token instead of checking a state output.
+The induction then covers every nonempty prefix; that interface has no output for the empty word.
+
+\paragraph{What the integer check establishes.}
+The checker consumes frozen transition indices and output labels. It establishes correctness against the supplied
+task table, whose validity remains an assumption about the benchmark specification. Signed permutations rearrange
+and negate fixed coordinates; exact stored float64 tuples identify their reachable states without tolerance based
+merging. Geometric extraction, coordinate reconstruction and prototype distances are numerical calculations.
+The checked outputs are exported as integer labels, so the deployed finite table uses integer indexing and does
+not repeat those distance calculations. The guarantee applies to this table and the checked alphabet. It does not
+certify real arithmetic in the extraction stage, another numerical implementation of the prototype readout,
+or the unchanged neural decoder.

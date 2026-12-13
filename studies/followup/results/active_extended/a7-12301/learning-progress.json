@@ -1,0 +1,71 @@
+[
+  {
+    "id": "aalpy-1",
+    "K": 2550,
+    "missing": 0,
+    "structure_file": "aalpy-1.npz",
+    "native_structure_file": "aalpy-1-native.npz",
+    "native_structure_sha256": "675c215daf863bcbe7728584d026431495368ef7c628c886546a93d71cca1550",
+    "queries_before": {
+      "logical_positions": 7698600,
+      "physical_positions": 88576000,
+      "forward_calls": 21625,
+      "observed_words": 670375,
+      "conflicts": 0
+    },
+    "counterexample": [
+      1,
+      1,
+      2,
+      1,
+      2,
+      1,
+      3,
+      4,
+      2,
+      1,
+      1,
+      2,
+      2,
+      0,
+      3,
+      4,
+      0,
+      2,
+      2,
+      1
+    ],
+    "equivalence_seconds": 0.19641486999898916,
+    "queries_after": {
+      "logical_positions": 7707957,
+      "physical_positions": 88633344,
+      "forward_calls": 21639,
+      "observed_words": 670809,
+      "conflicts": 0
+    }
+  },
+  {
+    "id": "aalpy-2",
+    "K": 2555,
+    "missing": 0,
+    "structure_file": "aalpy-2.npz",
+    "native_structure_file": "aalpy-2-native.npz",
+    "native_structure_sha256": "6210e1e45b7d99f5cab2bba6fc261d8c7a6cdab4f3905ddf75483956175463e5",
+    "queries_before": {
+      "logical_positions": 9066123,
+      "physical_positions": 102948864,
+      "forward_calls": 25134,
+      "observed_words": 779154,
+      "conflicts": 0
+    },
+    "equivalence_stopped": "logical input positions",
+    "equivalence_seconds": 13.191568221000125,
+    "queries_after": {
+      "logical_positions": 9999768,
+      "physical_positions": 108761088,
+      "forward_calls": 26553,
+      "observed_words": 823143,
+      "conflicts": 0
+    }
+  }
+]

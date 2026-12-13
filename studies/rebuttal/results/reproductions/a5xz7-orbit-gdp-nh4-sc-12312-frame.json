@@ -1,0 +1,22 @@
+{
+  "checkpoint": "a5xz7-orbit-gdp-nh4-sc-12312.pt",
+  "task": "a5xz7",
+  "seed": 12312,
+  "group_order": 420,
+  "tokens": 4,
+  "subspace_rank": 6,
+  "rank_floor": 0.05,
+  "examples": 256,
+  "frame_kind": "axis",
+  "frame_search": {
+    "pool": 584,
+    "axis_candidates": 4,
+    "distinct_fixed_subspaces": 10,
+    "invertible_tokens": 4,
+    "tokens": 4,
+    "reason": "no orbit or union of orbits spans R^r within the cap"
+  },
+  "certified": false,
+  "reason": "no orbit or union of orbits spans R^r within the cap",
+  "seconds_cpu": 2.8733042800004114
+}

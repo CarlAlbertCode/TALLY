@@ -1,0 +1,4 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+  L2048     plain last-64 0.8062 (acc 0.9589)
+  L8192     plain last-64 0.0498 (acc 0.4313)
+  L131072   plain last-64 0.0020 (acc 0.0413)

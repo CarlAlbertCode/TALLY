@@ -1,0 +1,85 @@
+{
+  "checkpoint": "PB-a6-orbit-gdp-nh4-lr1e-3-s12314.pt",
+  "modes": "regen",
+  "plain_max_length": 131072,
+  "task": "a6",
+  "group_order": 360,
+  "seed": 12314,
+  "tau": 0.5,
+  "rank_floor": 0.05,
+  "max_codebook": 8192,
+  "codebook_examples": 1024,
+  "codebook_seed": 99991,
+  "chunk": 65536,
+  "fields": [
+    {
+      "state_eigenvalues": [
+        0.212734,
+        0.199285,
+        0.194968,
+        0.191714,
+        0.187811,
+        0.013224,
+        0.000147,
+        0.00012
+      ],
+      "subspace_rank": 6,
+      "invariance_leak_max": 0.0979122444987297,
+      "codebook_size": 360,
+      "margin_half_min_distance": 1.2230603694915771,
+      "closure_residual": 0.02238892763853073,
+      "member_residual": 0.1279185563325882,
+      "regenerated": true,
+      "diagnostic_character_norm": 1.9996248483657837,
+      "diagnostic_codebook_label_pairs": 360,
+      "diagnostic_labels_seen": 360
+    },
+    {
+      "state_eigenvalues": [
+        0.924932,
+        0.012112,
+        0.011391,
+        0.011215,
+        0.011057,
+        0.01039,
+        0.010198,
+        0.008706
+      ],
+      "subspace_rank": 1,
+      "invariance_leak_max": 0.3993293344974518,
+      "codebook_size": 1,
+      "margin_half_min_distance": Infinity,
+      "closure_residual": 0.0,
+      "member_residual": 0.08319211006164551,
+      "regenerated": true,
+      "diagnostic_character_norm": 1.0,
+      "diagnostic_codebook_label_pairs": 360,
+      "diagnostic_labels_seen": 360
+    }
+  ],
+  "lengths": {
+    "128": {
+      "regen": {
+        "hits": 2048,
+        "positions": 2048,
+        "tail64_hits": 1024,
+        "tail64_positions": 1024,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.32252572499965027
+      }
+    },
+    "131072": {
+      "regen": {
+        "hits": 524288,
+        "positions": 524288,
+        "tail64_hits": 256,
+        "tail64_positions": 256,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.6165853760003301
+      }
+    }
+  },
+  "inner_segment": 0
+}

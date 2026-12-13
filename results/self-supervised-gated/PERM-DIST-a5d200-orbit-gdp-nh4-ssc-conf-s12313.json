@@ -1,0 +1,80 @@
+{
+  "checkpoint": "DIST-a5d200-orbit-gdp-nh4-ssc-conf-s12313.pt",
+  "certificate": "CERT-DIST-a5d200-orbit-gdp-nh4-ssc-conf-s12313.json",
+  "task": "a5d200",
+  "seed": 12313,
+  "inner_segment": 131072,
+  "lengths": {
+    "128": {
+      "perm": {
+        "hits": 8192,
+        "positions": 8192,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 1.5407694609893952
+      },
+      "plain": {
+        "hits": 8192,
+        "positions": 8192,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.8476727660017787
+      }
+    },
+    "8192": {
+      "perm": {
+        "hits": 222416,
+        "positions": 262144,
+        "tail64_hits": 1003,
+        "tail64_positions": 2048,
+        "accuracy": 0.84844970703125,
+        "tail64": 0.48974609375,
+        "seconds": 0.5845072340016486
+      },
+      "plain": {
+        "hits": 221883,
+        "positions": 262144,
+        "tail64_hits": 978,
+        "tail64_positions": 2048,
+        "accuracy": 0.8464164733886719,
+        "tail64": 0.4775390625,
+        "seconds": 0.4483611220057355
+      }
+    },
+    "131072": {
+      "perm": {
+        "hits": 108854,
+        "positions": 1048576,
+        "tail64_hits": 0,
+        "tail64_positions": 512,
+        "accuracy": 0.10381126403808594,
+        "tail64": 0.0,
+        "seconds": 1.1097918220038991
+      },
+      "plain": {
+        "hits": 101083,
+        "positions": 1048576,
+        "tail64_hits": 8,
+        "tail64_positions": 512,
+        "accuracy": 0.09640026092529297,
+        "tail64": 0.015625,
+        "seconds": 1.0698006480088225
+      }
+    },
+    "1048576": {
+      "perm": {
+        "hits": 57919,
+        "positions": 2097152,
+        "tail64_hits": 0,
+        "tail64_positions": 128,
+        "accuracy": 0.027617931365966797,
+        "tail64": 0.0,
+        "seconds": 2.3166776039870456
+      }
+    }
+  }
+}

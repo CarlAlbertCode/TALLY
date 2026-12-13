@@ -1,0 +1,4 @@
+  L128      monoid execution 8192/8192 correct
+  L8192     monoid execution 262144/262144 correct
+  L131072   monoid execution 1048576/1048576 correct
+  L1048576  monoid execution 2097152/2097152 correct

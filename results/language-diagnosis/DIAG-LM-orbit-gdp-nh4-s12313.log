@@ -1,0 +1,103 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+{
+ "checkpoint": "LM-orbit-gdp-nh4-s12313.pt",
+ "layers": 4,
+ "val_bpb": 1.8328774790318914,
+ "val_bpb_transport_off": 1.8422422181350466,
+ "val_bpb_one_layer_off": [
+  1.8354848699714388,
+  1.8360151228158146,
+  1.8349323973380958,
+  1.8341062813691225
+ ],
+ "layer0_operators": {
+  "bytes_in_validation": 169,
+  "distance_from_identity_quantiles": [
+   1.4092756487903237,
+   2.1309590017345275,
+   2.346563746258321,
+   2.6287569600045817,
+   2.8284268699091593
+  ],
+  "frequency_weighted_distance": 2.6911560060089372,
+  "near_identity_under_0.1": 0,
+  "most_frequent_bytes": [
+   {
+    "byte": 32,
+    "char": " ",
+    "frequency": 0.1890770182687669,
+    "distance": 2.8217546385426884
+   },
+   {
+    "byte": 101,
+    "char": "e",
+    "frequency": 0.09023655710999713,
+    "distance": 2.7238935926790564
+   },
+   {
+    "byte": 116,
+    "char": "t",
+    "frequency": 0.06467741258887934,
+    "distance": 2.827898791905254
+   },
+   {
+    "byte": 97,
+    "char": "a",
+    "frequency": 0.06323192175122876,
+    "distance": 2.7425595273105934
+   },
+   {
+    "byte": 110,
+    "char": "n",
+    "frequency": 0.055314057791667544,
+    "distance": 2.550355294226821
+   },
+   {
+    "byte": 105,
+    "char": "i",
+    "frequency": 0.053671931259656996,
+    "distance": 2.437723120341362
+   },
+   {
+    "byte": 111,
+    "char": "o",
+    "frequency": 0.05353559717823409,
+    "distance": 2.821140058163113
+   },
+   {
+    "byte": 114,
+    "char": "r",
+    "frequency": 0.04872020750746342,
+    "distance": 2.8266414265392643
+   },
+   {
+    "byte": 115,
+    "char": "s",
+    "frequency": 0.04514231180653145,
+    "distance": 2.8014945429884426
+   },
+   {
+    "byte": 104,
+    "char": "h",
+    "frequency": 0.03516195789723906,
+    "distance": 2.742712374057185
+   },
+   {
+    "byte": 108,
+    "char": "l",
+    "frequency": 0.029654410582321315,
+    "distance": 2.512062510899492
+   },
+   {
+    "byte": 100,
+    "char": "d",
+    "frequency": 0.02953817703854409,
+    "distance": 2.67277184747733
+   }
+  ]
+ }
+}
+layer 0: read/hidden 0.059  state eigenvalues 0.129 0.127 0.127 0.125 0.124 0.124 0.122 0.122
+layer 1: read/hidden 0.039  state eigenvalues 0.128 0.127 0.126 0.125 0.125 0.124 0.122 0.122
+layer 2: read/hidden 0.028  state eigenvalues 0.128 0.127 0.127 0.125 0.125 0.124 0.123 0.121
+layer 3: read/hidden 0.028  state eigenvalues 0.132 0.127 0.126 0.125 0.124 0.124 0.121 0.121

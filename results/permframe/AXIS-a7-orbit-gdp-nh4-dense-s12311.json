@@ -1,0 +1,20 @@
+{
+  "checkpoint": "PB-a7-orbit-gdp-nh4-dense-lr1e-3-s12311.pt",
+  "task": "a7",
+  "seed": 12311,
+  "group_order": 2520,
+  "tokens": 5,
+  "subspace_rank": 5,
+  "rank_floor": 0.05,
+  "examples": 256,
+  "frame_kind": "axis",
+  "frame_search": {
+    "pool": 1110,
+    "axis_candidates": 177,
+    "distinct_fixed_subspaces": 253,
+    "reason": "no union of candidate orbits spans R^r within the cap"
+  },
+  "certified": false,
+  "reason": "no union of candidate orbits spans R^r within the cap",
+  "seconds_cpu": 5.158849848000045
+}

@@ -1,0 +1,90 @@
+{
+  "checkpoint": "PB-a5-orbit-gdp-nh4-sc-lr1e-3-s12312.pt",
+  "modes": "plain",
+  "plain_max_length": 131072,
+  "task": "a5",
+  "group_order": 60,
+  "seed": 12312,
+  "tau": 0.5,
+  "rank_floor": 0.05,
+  "max_codebook": 8192,
+  "codebook_examples": 1024,
+  "codebook_seed": 12312,
+  "chunk": 65536,
+  "fields": [
+    {
+      "state_eigenvalues": [
+        0.257944,
+        0.250425,
+        0.248265,
+        0.242794,
+        0.000295,
+        0.000282,
+        0.0,
+        0.0
+      ],
+      "subspace_rank": 4,
+      "invariance_leak_max": 0.13574127852916718,
+      "codebook_size": 60,
+      "margin_half_min_distance": 1.2243984937667847,
+      "closure_residual": 0.0029227733612060547,
+      "member_residual": 0.028628796339035034,
+      "regenerated": true,
+      "diagnostic_character_norm": 1.0003032684326172,
+      "diagnostic_codebook_label_pairs": 60,
+      "diagnostic_labels_seen": 60
+    },
+    {
+      "state_eigenvalues": [
+        0.627318,
+        0.058141,
+        0.056027,
+        0.054817,
+        0.053195,
+        0.052615,
+        0.050924,
+        0.046963
+      ],
+      "subspace_rank": 8,
+      "invariance_leak_max": 5.193192578190065e-07,
+      "codebook_size": ">8192",
+      "regenerated": false
+    }
+  ],
+  "lengths": {
+    "2048": {
+      "plain": {
+        "hits": 131072,
+        "positions": 131072,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.5760742640122771
+      }
+    },
+    "8192": {
+      "plain": {
+        "hits": 262141,
+        "positions": 262144,
+        "tail64_hits": 2048,
+        "tail64_positions": 2048,
+        "accuracy": 0.9999885559082031,
+        "tail64": 1.0,
+        "seconds": 0.3220202140073525
+      }
+    },
+    "131072": {
+      "plain": {
+        "hits": 589797,
+        "positions": 1048576,
+        "tail64_hits": 116,
+        "tail64_positions": 512,
+        "accuracy": 0.562474250793457,
+        "tail64": 0.2265625,
+        "seconds": 1.0843625020061154
+      }
+    }
+  },
+  "inner_segment": 0
+}

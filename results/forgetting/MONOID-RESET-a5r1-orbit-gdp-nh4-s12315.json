@@ -1,0 +1,69 @@
+{
+  "checkpoint": "RESET-a5r1-orbit-gdp-nh4-s12315.pt",
+  "task": "a5r1",
+  "seed": 12315,
+  "group_order": 60,
+  "tokens": 4,
+  "radius": 0.25,
+  "states": 1,
+  "gate": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "margin": 1000000000.0,
+  "epsilon": 0.03826515422148979,
+  "certified": true,
+  "constant_tokens": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "permutation_tokens": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "token_table": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "readout": [
+    0
+  ],
+  "start_state": 0,
+  "centres": [
+    [
+      -0.5426785782355499,
+      -0.14762418023523016,
+      0.15346588203691308,
+      0.18987372880209197,
+      0.5578152884265732,
+      0.08118637108009019,
+      0.3319294136609198,
+      -0.42853430306655854
+    ]
+  ],
+  "reachable_states": 1,
+  "task_states_reached": 1,
+  "bisimulation": false,
+  "conflicts": 2,
+  "one_to_one": true,
+  "readout_wrong_states": 0,
+  "transitions_checked": 4,
+  "proved": false,
+  "seconds_cpu": 2.216379348999908
+}

@@ -1,0 +1,796 @@
+{
+  "original_task_checks": {
+    "synthetic-exact": {
+      "proved": true,
+      "reachable_pairs": 420,
+      "edges": 1680,
+      "alphabet_complete": true,
+      "states": 420,
+      "distinct_task_names": 420,
+      "maximum_axis_residual": 8.332453089886547e-15,
+      "half_axis_distance": 0.2225209339563134,
+      "structure_sha256": "d2ccddcefd835a94c3bb6552ea805cda7037f7e27fa4ef250096f11f300fa488",
+      "naming": "Task specification applied after structure was frozen",
+      "corrupt_output_rejected": true,
+      "corrupt_transition_rejected": true
+    },
+    "a5xz7-12311-raw": {
+      "proved": true,
+      "reachable_pairs": 420,
+      "edges": 1680,
+      "alphabet_complete": true,
+      "states": 420,
+      "distinct_task_names": 420,
+      "maximum_axis_residual": 0.014921443327376552,
+      "half_axis_distance": 0.21695182827871498,
+      "structure_sha256": "60213bf046da7ab4df43fb4adca98aad86d803838103f5182bc2348c4a548582",
+      "naming": "Task specification applied after structure was frozen",
+      "corrupt_output_rejected": true,
+      "corrupt_transition_rejected": true
+    },
+    "a5xz7-12312-raw": {
+      "proved": true,
+      "reachable_pairs": 420,
+      "edges": 1680,
+      "alphabet_complete": true,
+      "states": 420,
+      "distinct_task_names": 420,
+      "maximum_axis_residual": 0.014311912500853478,
+      "half_axis_distance": 0.22027374581000245,
+      "structure_sha256": "257a7bec5d0505649a692808ba15355606523681b681ccc5dbb88364c3c940f2",
+      "naming": "Task specification applied after structure was frozen",
+      "corrupt_output_rejected": true,
+      "corrupt_transition_rejected": true
+    },
+    "a5xz7-12313-raw": {
+      "proved": true,
+      "reachable_pairs": 420,
+      "edges": 1680,
+      "alphabet_complete": true,
+      "states": 420,
+      "distinct_task_names": 420,
+      "maximum_axis_residual": 0.010726518774616388,
+      "half_axis_distance": 0.22251827953228834,
+      "structure_sha256": "f3801bc99508cc1b935022cd04c7720393a33efeb7b79d324946a5c5f20adead",
+      "naming": "Task specification applied after structure was frozen",
+      "corrupt_output_rejected": true,
+      "corrupt_transition_rejected": true
+    }
+  },
+  "variants": [
+    {
+      "name": "synthetic-exact-20261107151",
+      "old_frame_found": false,
+      "old_search": {
+        "pool": 584,
+        "axis_candidates": 4,
+        "distinct_fixed_subspaces": 10,
+        "invertible_tokens": 4,
+        "tokens": 4,
+        "reason": "no orbit or union of orbits spans R^r within the cap"
+      },
+      "new_frame_found": true,
+      "new_search": {
+        "pool": 584,
+        "axis_candidates": 4,
+        "distinct_fixed_subspaces": 10,
+        "invertible_tokens": 4,
+        "tokens": 4,
+        "closed_orbit_sizes": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "merged_rank_before_completion": 4,
+        "complement_seeds": 2,
+        "axes": 12,
+        "completion": "orthogonal complement"
+      },
+      "certificate": {
+        "token_residual_max": 1.37642191434666e-15,
+        "half_axis_distance": 0.22252093395631414,
+        "axes": 12,
+        "non_injective_tokens": 0,
+        "certified": true
+      },
+      "generated_map_count": 420,
+      "structure_sha256": "d4be873e7e5aaa7d1bbfb3c04d97379d9447b0f6bb5233322e5356b89ab645a7",
+      "token_order": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "input_sha256": "bc2e8eeadbe233c23ef3ef98fcc011582baf3e8bd414491c35b6f999ef4f2a84",
+      "task_check": {
+        "proved": true,
+        "reachable_pairs": 420,
+        "edges": 1680,
+        "alphabet_complete": true,
+        "states": 420,
+        "distinct_task_names": 420,
+        "maximum_axis_residual": 1.3429224847042392e-15,
+        "half_axis_distance": 0.22252093395631414,
+        "structure_sha256": "d4be873e7e5aaa7d1bbfb3c04d97379d9447b0f6bb5233322e5356b89ab645a7",
+        "naming": "Task specification applied after structure was frozen",
+        "corrupt_output_rejected": true,
+        "corrupt_transition_rejected": true
+      }
+    },
+    {
+      "name": "synthetic-exact-20261107152",
+      "old_frame_found": false,
+      "old_search": {
+        "pool": 584,
+        "axis_candidates": 4,
+        "distinct_fixed_subspaces": 10,
+        "invertible_tokens": 4,
+        "tokens": 4,
+        "reason": "no orbit or union of orbits spans R^r within the cap"
+      },
+      "new_frame_found": true,
+      "new_search": {
+        "pool": 584,
+        "axis_candidates": 4,
+        "distinct_fixed_subspaces": 10,
+        "invertible_tokens": 4,
+        "tokens": 4,
+        "closed_orbit_sizes": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "merged_rank_before_completion": 4,
+        "complement_seeds": 2,
+        "axes": 12,
+        "completion": "orthogonal complement"
+      },
+      "certificate": {
+        "token_residual_max": 1.923613579217821e-15,
+        "half_axis_distance": 0.22252093395631475,
+        "axes": 12,
+        "non_injective_tokens": 0,
+        "certified": true
+      },
+      "generated_map_count": 420,
+      "structure_sha256": "e48f3cdc3c08df7505e7bcf70676aa084ff1d4332b30cfac4552bdc95bc260c0",
+      "token_order": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "input_sha256": "3b1830cbe3c354408e602d6d3c83a3b4b78d63fbd7369afacde880cd9943f684",
+      "task_check": {
+        "proved": true,
+        "reachable_pairs": 420,
+        "edges": 1680,
+        "alphabet_complete": true,
+        "states": 420,
+        "distinct_task_names": 420,
+        "maximum_axis_residual": 1.9377412540961097e-15,
+        "half_axis_distance": 0.22252093395631475,
+        "structure_sha256": "e48f3cdc3c08df7505e7bcf70676aa084ff1d4332b30cfac4552bdc95bc260c0",
+        "naming": "Task specification applied after structure was frozen",
+        "corrupt_output_rejected": true,
+        "corrupt_transition_rejected": true
+      }
+    },
+    {
+      "name": "synthetic-exact-20261107153",
+      "old_frame_found": false,
+      "old_search": {
+        "pool": 584,
+        "axis_candidates": 4,
+        "distinct_fixed_subspaces": 10,
+        "invertible_tokens": 4,
+        "tokens": 4,
+        "reason": "no orbit or union of orbits spans R^r within the cap"
+      },
+      "new_frame_found": true,
+      "new_search": {
+        "pool": 584,
+        "axis_candidates": 4,
+        "distinct_fixed_subspaces": 10,
+        "invertible_tokens": 4,
+        "tokens": 4,
+        "closed_orbit_sizes": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "merged_rank_before_completion": 4,
+        "complement_seeds": 2,
+        "axes": 12,
+        "completion": "orthogonal complement"
+      },
+      "certificate": {
+        "token_residual_max": 3.0669302718606064e-15,
+        "half_axis_distance": 0.22252093395631464,
+        "axes": 12,
+        "non_injective_tokens": 0,
+        "certified": true
+      },
+      "generated_map_count": 420,
+      "structure_sha256": "2c13e6294525cb19ba8bf858900208c2bc1ef2f1d0eaddea6c72b49af90541f2",
+      "token_order": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "input_sha256": "a5a56ce490a46630eb1e8b0e14384e0acd0998ab44e6ddb105712683fedc6348",
+      "task_check": {
+        "proved": true,
+        "reachable_pairs": 420,
+        "edges": 1680,
+        "alphabet_complete": true,
+        "states": 420,
+        "distinct_task_names": 420,
+        "maximum_axis_residual": 3.0669302718606064e-15,
+        "half_axis_distance": 0.22252093395631464,
+        "structure_sha256": "2c13e6294525cb19ba8bf858900208c2bc1ef2f1d0eaddea6c72b49af90541f2",
+        "naming": "Task specification applied after structure was frozen",
+        "corrupt_output_rejected": true,
+        "corrupt_transition_rejected": true
+      }
+    },
+    {
+      "name": "a5xz7-12311-raw-20261107151",
+      "old_frame_found": false,
+      "old_search": {
+        "pool": 584,
+        "axis_candidates": 4,
+        "distinct_fixed_subspaces": 10,
+        "invertible_tokens": 4,
+        "tokens": 4,
+        "reason": "no orbit or union of orbits spans R^r within the cap"
+      },
+      "new_frame_found": true,
+      "new_search": {
+        "pool": 584,
+        "axis_candidates": 4,
+        "distinct_fixed_subspaces": 10,
+        "invertible_tokens": 4,
+        "tokens": 4,
+        "closed_orbit_sizes": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "merged_rank_before_completion": 5,
+        "complement_seeds": 1,
+        "axes": 12,
+        "completion": "orthogonal complement"
+      },
+      "certificate": {
+        "token_residual_max": 0.014921443327375269,
+        "half_axis_distance": 0.21695182827871537,
+        "axes": 12,
+        "non_injective_tokens": 0,
+        "certified": true
+      },
+      "generated_map_count": 420,
+      "structure_sha256": "cc34e643d6b583dfb1351eb314fff65508dec609e403f1f48a604f9b565bd1c2",
+      "token_order": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "input_sha256": "40493299e01dbab0cd81a6b4a3395cfd8cc2a955c1d83b7a069b2a0f344bbdcb",
+      "task_check": {
+        "proved": true,
+        "reachable_pairs": 420,
+        "edges": 1680,
+        "alphabet_complete": true,
+        "states": 420,
+        "distinct_task_names": 420,
+        "maximum_axis_residual": 0.014921443327375269,
+        "half_axis_distance": 0.2169518282787155,
+        "structure_sha256": "cc34e643d6b583dfb1351eb314fff65508dec609e403f1f48a604f9b565bd1c2",
+        "naming": "Task specification applied after structure was frozen",
+        "corrupt_output_rejected": true,
+        "corrupt_transition_rejected": true
+      }
+    },
+    {
+      "name": "a5xz7-12311-raw-20261107152",
+      "old_frame_found": false,
+      "old_search": {
+        "pool": 584,
+        "axis_candidates": 4,
+        "distinct_fixed_subspaces": 10,
+        "invertible_tokens": 4,
+        "tokens": 4,
+        "reason": "no orbit or union of orbits spans R^r within the cap"
+      },
+      "new_frame_found": true,
+      "new_search": {
+        "pool": 584,
+        "axis_candidates": 4,
+        "distinct_fixed_subspaces": 10,
+        "invertible_tokens": 4,
+        "tokens": 4,
+        "closed_orbit_sizes": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "merged_rank_before_completion": 5,
+        "complement_seeds": 1,
+        "axes": 12,
+        "completion": "orthogonal complement"
+      },
+      "certificate": {
+        "token_residual_max": 0.014921443327375892,
+        "half_axis_distance": 0.21695182827871423,
+        "axes": 12,
+        "non_injective_tokens": 0,
+        "certified": true
+      },
+      "generated_map_count": 420,
+      "structure_sha256": "3a397b94d7afbddafef522b69957cd47abb356b2d289fd9622da3677d90ffb80",
+      "token_order": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "input_sha256": "71fbf517b19496ccb07ca9b2d42a4a6ec6421c51bb70e57bec252cd59014d75e",
+      "task_check": {
+        "proved": true,
+        "reachable_pairs": 420,
+        "edges": 1680,
+        "alphabet_complete": true,
+        "states": 420,
+        "distinct_task_names": 420,
+        "maximum_axis_residual": 0.014921443327375892,
+        "half_axis_distance": 0.21695182827871423,
+        "structure_sha256": "3a397b94d7afbddafef522b69957cd47abb356b2d289fd9622da3677d90ffb80",
+        "naming": "Task specification applied after structure was frozen",
+        "corrupt_output_rejected": true,
+        "corrupt_transition_rejected": true
+      }
+    },
+    {
+      "name": "a5xz7-12311-raw-20261107153",
+      "old_frame_found": false,
+      "old_search": {
+        "pool": 584,
+        "axis_candidates": 4,
+        "distinct_fixed_subspaces": 10,
+        "invertible_tokens": 4,
+        "tokens": 4,
+        "reason": "no orbit or union of orbits spans R^r within the cap"
+      },
+      "new_frame_found": true,
+      "new_search": {
+        "pool": 584,
+        "axis_candidates": 4,
+        "distinct_fixed_subspaces": 10,
+        "invertible_tokens": 4,
+        "tokens": 4,
+        "closed_orbit_sizes": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "merged_rank_before_completion": 5,
+        "complement_seeds": 1,
+        "axes": 12,
+        "completion": "orthogonal complement"
+      },
+      "certificate": {
+        "token_residual_max": 0.014921431576788996,
+        "half_axis_distance": 0.2169518282934469,
+        "axes": 12,
+        "non_injective_tokens": 0,
+        "certified": true
+      },
+      "generated_map_count": 420,
+      "structure_sha256": "8e8b01d014ef22881f006eaffdf2291700099682937905537e13c8a949d163f5",
+      "token_order": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "input_sha256": "470cecb0a6d7d295ffe21370bb6d8422482599a93a6d66168fb6c6b0b37bd07e",
+      "task_check": {
+        "proved": true,
+        "reachable_pairs": 420,
+        "edges": 1680,
+        "alphabet_complete": true,
+        "states": 420,
+        "distinct_task_names": 420,
+        "maximum_axis_residual": 0.014921431576788996,
+        "half_axis_distance": 0.2169518282934469,
+        "structure_sha256": "8e8b01d014ef22881f006eaffdf2291700099682937905537e13c8a949d163f5",
+        "naming": "Task specification applied after structure was frozen",
+        "corrupt_output_rejected": true,
+        "corrupt_transition_rejected": true
+      }
+    },
+    {
+      "name": "a5xz7-12312-raw-20261107151",
+      "old_frame_found": false,
+      "old_search": {
+        "pool": 584,
+        "axis_candidates": 4,
+        "distinct_fixed_subspaces": 10,
+        "invertible_tokens": 4,
+        "tokens": 4,
+        "reason": "no orbit or union of orbits spans R^r within the cap"
+      },
+      "new_frame_found": true,
+      "new_search": {
+        "pool": 584,
+        "axis_candidates": 4,
+        "distinct_fixed_subspaces": 10,
+        "invertible_tokens": 4,
+        "tokens": 4,
+        "closed_orbit_sizes": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "merged_rank_before_completion": 5,
+        "complement_seeds": 1,
+        "axes": 12,
+        "completion": "orthogonal complement"
+      },
+      "certificate": {
+        "token_residual_max": 0.014311912500858186,
+        "half_axis_distance": 0.22027374581000295,
+        "axes": 12,
+        "non_injective_tokens": 0,
+        "certified": true
+      },
+      "generated_map_count": 420,
+      "structure_sha256": "00859103ef26a5f0b66b2e04fc6e294777d26f0f353bfbf3158b1dbe54920d80",
+      "token_order": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "input_sha256": "d3fc6ab4b1896dbffc089674aa1d6cb71736504b11b9fc6fed0d3e7a99af9a78",
+      "task_check": {
+        "proved": true,
+        "reachable_pairs": 420,
+        "edges": 1680,
+        "alphabet_complete": true,
+        "states": 420,
+        "distinct_task_names": 420,
+        "maximum_axis_residual": 0.014311912500858235,
+        "half_axis_distance": 0.22027374581000295,
+        "structure_sha256": "00859103ef26a5f0b66b2e04fc6e294777d26f0f353bfbf3158b1dbe54920d80",
+        "naming": "Task specification applied after structure was frozen",
+        "corrupt_output_rejected": true,
+        "corrupt_transition_rejected": true
+      }
+    },
+    {
+      "name": "a5xz7-12312-raw-20261107152",
+      "old_frame_found": false,
+      "old_search": {
+        "pool": 584,
+        "axis_candidates": 4,
+        "distinct_fixed_subspaces": 10,
+        "invertible_tokens": 4,
+        "tokens": 4,
+        "reason": "no orbit or union of orbits spans R^r within the cap"
+      },
+      "new_frame_found": true,
+      "new_search": {
+        "pool": 584,
+        "axis_candidates": 4,
+        "distinct_fixed_subspaces": 10,
+        "invertible_tokens": 4,
+        "tokens": 4,
+        "closed_orbit_sizes": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "merged_rank_before_completion": 5,
+        "complement_seeds": 1,
+        "axes": 12,
+        "completion": "orthogonal complement"
+      },
+      "certificate": {
+        "token_residual_max": 0.014311912500861322,
+        "half_axis_distance": 0.2202737458100037,
+        "axes": 12,
+        "non_injective_tokens": 0,
+        "certified": true
+      },
+      "generated_map_count": 420,
+      "structure_sha256": "c7a45fd09f3e1fdad1ac6493479f0fe33083fda9d3fece64b1c2edf67c0e4dff",
+      "token_order": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "input_sha256": "801cf5aa150478f7fc64a30e13f4bfc6ffe92d109b48d8fae65ae6ae0eac8f76",
+      "task_check": {
+        "proved": true,
+        "reachable_pairs": 420,
+        "edges": 1680,
+        "alphabet_complete": true,
+        "states": 420,
+        "distinct_task_names": 420,
+        "maximum_axis_residual": 0.014311912500861335,
+        "half_axis_distance": 0.2202737458100037,
+        "structure_sha256": "c7a45fd09f3e1fdad1ac6493479f0fe33083fda9d3fece64b1c2edf67c0e4dff",
+        "naming": "Task specification applied after structure was frozen",
+        "corrupt_output_rejected": true,
+        "corrupt_transition_rejected": true
+      }
+    },
+    {
+      "name": "a5xz7-12312-raw-20261107153",
+      "old_frame_found": false,
+      "old_search": {
+        "pool": 584,
+        "axis_candidates": 4,
+        "distinct_fixed_subspaces": 10,
+        "invertible_tokens": 4,
+        "tokens": 4,
+        "reason": "no orbit or union of orbits spans R^r within the cap"
+      },
+      "new_frame_found": true,
+      "new_search": {
+        "pool": 584,
+        "axis_candidates": 4,
+        "distinct_fixed_subspaces": 10,
+        "invertible_tokens": 4,
+        "tokens": 4,
+        "closed_orbit_sizes": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "merged_rank_before_completion": 5,
+        "complement_seeds": 1,
+        "axes": 12,
+        "completion": "orthogonal complement"
+      },
+      "certificate": {
+        "token_residual_max": 0.014311908734291556,
+        "half_axis_distance": 0.22027374577293507,
+        "axes": 12,
+        "non_injective_tokens": 0,
+        "certified": true
+      },
+      "generated_map_count": 420,
+      "structure_sha256": "be7f45dedf26342e0e9fbfb4db0ba10c638ac240bcaa1446e80b20d5ad401b74",
+      "token_order": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "input_sha256": "5183930725b1669661e05da5c646b86fcb56d79797938fa4b18c88eb3898b863",
+      "task_check": {
+        "proved": true,
+        "reachable_pairs": 420,
+        "edges": 1680,
+        "alphabet_complete": true,
+        "states": 420,
+        "distinct_task_names": 420,
+        "maximum_axis_residual": 0.014311908734291504,
+        "half_axis_distance": 0.22027374577293507,
+        "structure_sha256": "be7f45dedf26342e0e9fbfb4db0ba10c638ac240bcaa1446e80b20d5ad401b74",
+        "naming": "Task specification applied after structure was frozen",
+        "corrupt_output_rejected": true,
+        "corrupt_transition_rejected": true
+      }
+    },
+    {
+      "name": "a5xz7-12313-raw-20261107151",
+      "old_frame_found": false,
+      "old_search": {
+        "pool": 584,
+        "axis_candidates": 4,
+        "distinct_fixed_subspaces": 10,
+        "invertible_tokens": 4,
+        "tokens": 4,
+        "reason": "no orbit or union of orbits spans R^r within the cap"
+      },
+      "new_frame_found": true,
+      "new_search": {
+        "pool": 584,
+        "axis_candidates": 4,
+        "distinct_fixed_subspaces": 10,
+        "invertible_tokens": 4,
+        "tokens": 4,
+        "closed_orbit_sizes": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "merged_rank_before_completion": 5,
+        "complement_seeds": 1,
+        "axes": 12,
+        "completion": "orthogonal complement"
+      },
+      "certificate": {
+        "token_residual_max": 0.010726518774614358,
+        "half_axis_distance": 0.2225182795322892,
+        "axes": 12,
+        "non_injective_tokens": 0,
+        "certified": true
+      },
+      "generated_map_count": 420,
+      "structure_sha256": "2789411a37b559651680b669064b943bd3c587fa84587e501f8e4e2aaef21c5a",
+      "token_order": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "input_sha256": "cc1b34bd9b3d91fe69276eedbfcc92e8b0ccdc9cfe0539f8d041fcc858d26589",
+      "task_check": {
+        "proved": true,
+        "reachable_pairs": 420,
+        "edges": 1680,
+        "alphabet_complete": true,
+        "states": 420,
+        "distinct_task_names": 420,
+        "maximum_axis_residual": 0.010726518774614358,
+        "half_axis_distance": 0.22251827953228934,
+        "structure_sha256": "2789411a37b559651680b669064b943bd3c587fa84587e501f8e4e2aaef21c5a",
+        "naming": "Task specification applied after structure was frozen",
+        "corrupt_output_rejected": true,
+        "corrupt_transition_rejected": true
+      }
+    },
+    {
+      "name": "a5xz7-12313-raw-20261107152",
+      "old_frame_found": false,
+      "old_search": {
+        "pool": 584,
+        "axis_candidates": 4,
+        "distinct_fixed_subspaces": 10,
+        "invertible_tokens": 4,
+        "tokens": 4,
+        "reason": "no orbit or union of orbits spans R^r within the cap"
+      },
+      "new_frame_found": true,
+      "new_search": {
+        "pool": 584,
+        "axis_candidates": 4,
+        "distinct_fixed_subspaces": 10,
+        "invertible_tokens": 4,
+        "tokens": 4,
+        "closed_orbit_sizes": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "merged_rank_before_completion": 5,
+        "complement_seeds": 1,
+        "axes": 12,
+        "completion": "orthogonal complement"
+      },
+      "certificate": {
+        "token_residual_max": 0.010726518774614962,
+        "half_axis_distance": 0.22251827953228695,
+        "axes": 12,
+        "non_injective_tokens": 0,
+        "certified": true
+      },
+      "generated_map_count": 420,
+      "structure_sha256": "3f954405071f438cd054b44651f3827a6ef89b88a18bab827f149c827abc32d8",
+      "token_order": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "input_sha256": "cf36cd7a914bea49b6ac280cba2c59fe47c42eb39c5d971fb80e56c9ae7ac238",
+      "task_check": {
+        "proved": true,
+        "reachable_pairs": 420,
+        "edges": 1680,
+        "alphabet_complete": true,
+        "states": 420,
+        "distinct_task_names": 420,
+        "maximum_axis_residual": 0.010726518774614962,
+        "half_axis_distance": 0.22251827953228695,
+        "structure_sha256": "3f954405071f438cd054b44651f3827a6ef89b88a18bab827f149c827abc32d8",
+        "naming": "Task specification applied after structure was frozen",
+        "corrupt_output_rejected": true,
+        "corrupt_transition_rejected": true
+      }
+    },
+    {
+      "name": "a5xz7-12313-raw-20261107153",
+      "old_frame_found": false,
+      "old_search": {
+        "pool": 584,
+        "axis_candidates": 4,
+        "distinct_fixed_subspaces": 10,
+        "invertible_tokens": 4,
+        "tokens": 4,
+        "reason": "no orbit or union of orbits spans R^r within the cap"
+      },
+      "new_frame_found": true,
+      "new_search": {
+        "pool": 584,
+        "axis_candidates": 4,
+        "distinct_fixed_subspaces": 10,
+        "invertible_tokens": 4,
+        "tokens": 4,
+        "closed_orbit_sizes": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "merged_rank_before_completion": 5,
+        "complement_seeds": 1,
+        "axes": 12,
+        "completion": "orthogonal complement"
+      },
+      "certificate": {
+        "token_residual_max": 0.010726544611841598,
+        "half_axis_distance": 0.22251827953279002,
+        "axes": 12,
+        "non_injective_tokens": 0,
+        "certified": true
+      },
+      "generated_map_count": 420,
+      "structure_sha256": "ad5542660979d4d613fa9332c675ca61082a5c5df25056e8e43f893d5da7d7fd",
+      "token_order": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "input_sha256": "975642e3480b0bfee8243458606ad57792fc4b28d08e95ea1a8f1f7d4aa0306e",
+      "task_check": {
+        "proved": true,
+        "reachable_pairs": 420,
+        "edges": 1680,
+        "alphabet_complete": true,
+        "states": 420,
+        "distinct_task_names": 420,
+        "maximum_axis_residual": 0.010726544611841598,
+        "half_axis_distance": 0.22251827953279002,
+        "structure_sha256": "ad5542660979d4d613fa9332c675ca61082a5c5df25056e8e43f893d5da7d7fd",
+        "naming": "Task specification applied after structure was frozen",
+        "corrupt_output_rejected": true,
+        "corrupt_transition_rejected": true
+      }
+    }
+  ],
+  "exact_group_regression": {
+    "a5": {
+      "old_found": true,
+      "new_found": true,
+      "identical_frame": true
+    },
+    "s5": {
+      "old_found": true,
+      "new_found": true,
+      "identical_frame": true
+    }
+  },
+  "source_summary_sha256": "de0e409ad1595bf46609bb8ef05fb22948fb06f03a3931c2c14dcd0529693416",
+  "selection": "Exact example, three raw trained actions, and all twelve basis/token controls only"
+}

@@ -1,0 +1,13 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+<path> UserWarning: Triton is not supported on current platform, roll back to CPU.
+  _cpu_device_warning()
+Traceback (most recent call last):
+  File "<path>", line 146, in <module>
+    main()
+  File "<path>", line 74, in main
+    gate, A, b, start = token_maps(model, n_tokens)
+  File "<path>", line 31, in token_maps
+    f, ops, start = layer0_token_operators(model, n_tokens)
+  File "<path>", line 123, in layer0_token_operators
+    f = transport_fields(model)[0]
+IndexError: list index out of range

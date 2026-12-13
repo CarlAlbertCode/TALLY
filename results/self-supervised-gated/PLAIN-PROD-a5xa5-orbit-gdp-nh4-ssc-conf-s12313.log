@@ -1,0 +1,6 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+  field 0: subspace_rank=8  invariance_leak_max=4.88361251882452e-07  codebook_size=3600  margin_half_min_distance=1.2221972942352295  closure_residual=0.03018827922642231  member_residual=0.06508120149374008  regenerated=True  diagnostic_character_norm=1.9999401569366455  diagnostic_codebook_label_pairs=3600  diagnostic_labels_seen=3600
+  field 1: subspace_rank=1  invariance_leak_max=0.5021401643753052  codebook_size=1  margin_half_min_distance=inf  closure_residual=0.0  member_residual=0.13521349430084229  regenerated=True  diagnostic_character_norm=1.0  diagnostic_codebook_label_pairs=3600  diagnostic_labels_seen=3600
+  L2048     plain last-64 0.9265 (acc 0.9823)
+  L8192     plain last-64 0.8281 (acc 0.9053)
+  L131072   plain last-64 0.2578 (acc 0.5216)

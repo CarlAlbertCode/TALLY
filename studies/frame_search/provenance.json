@@ -1,0 +1,392 @@
+{
+  "packaged_utc_date": "2026-11-08",
+  "purpose": "Raw product frame search and coordinate controls; no operator repair arms",
+  "source_study": "candidate_studies/repair_comparison",
+  "files": {
+    "records/synthetic-exact.json": {
+      "sha256": "230aba6b2b2133420f0f78f30a2647127919e1131e8e159acadefb2fc1d14e80",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/synthetic-exact.json",
+      "unchanged": true
+    },
+    "records/synthetic-exact.npz": {
+      "sha256": "d2ccddcefd835a94c3bb6552ea805cda7037f7e27fa4ef250096f11f300fa488",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/synthetic-exact.npz",
+      "unchanged": true
+    },
+    "records/synthetic-exact-executor.npz": {
+      "sha256": "7a035bf273e657325f64e7337a90ebed3087954cc9f5652aec7dc11145605b5c",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/synthetic-exact-executor.npz",
+      "unchanged": true
+    },
+    "records/a5xz7-12311-raw.json": {
+      "sha256": "8e6e449b6b0c463b12eddc68204f32c98c0b42d28124ff7af1e2d793711b2ff9",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/a5xz7-12311-raw.json",
+      "unchanged": true
+    },
+    "records/a5xz7-12311-raw.npz": {
+      "sha256": "60213bf046da7ab4df43fb4adca98aad86d803838103f5182bc2348c4a548582",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/a5xz7-12311-raw.npz",
+      "unchanged": true
+    },
+    "records/a5xz7-12311-raw-executor.npz": {
+      "sha256": "7a035bf273e657325f64e7337a90ebed3087954cc9f5652aec7dc11145605b5c",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/a5xz7-12311-raw-executor.npz",
+      "unchanged": true
+    },
+    "records/a5xz7-12312-raw.json": {
+      "sha256": "9b9ff64060fef184ff3edbc05316101b8cf0727f7bf531048c0b90fbd90769b8",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/a5xz7-12312-raw.json",
+      "unchanged": true
+    },
+    "records/a5xz7-12312-raw.npz": {
+      "sha256": "257a7bec5d0505649a692808ba15355606523681b681ccc5dbb88364c3c940f2",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/a5xz7-12312-raw.npz",
+      "unchanged": true
+    },
+    "records/a5xz7-12312-raw-executor.npz": {
+      "sha256": "7a035bf273e657325f64e7337a90ebed3087954cc9f5652aec7dc11145605b5c",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/a5xz7-12312-raw-executor.npz",
+      "unchanged": true
+    },
+    "records/a5xz7-12313-raw.json": {
+      "sha256": "f96ed657b669114c81c3e6adee0bae1a250c6a9c9d5d9d40b28acdcb3b11c5bf",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/a5xz7-12313-raw.json",
+      "unchanged": true
+    },
+    "records/a5xz7-12313-raw.npz": {
+      "sha256": "f3801bc99508cc1b935022cd04c7720393a33efeb7b79d324946a5c5f20adead",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/a5xz7-12313-raw.npz",
+      "unchanged": true
+    },
+    "records/a5xz7-12313-raw-executor.npz": {
+      "sha256": "7a035bf273e657325f64e7337a90ebed3087954cc9f5652aec7dc11145605b5c",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/a5xz7-12313-raw-executor.npz",
+      "unchanged": true
+    },
+    "records/controls/synthetic-exact-20261107151.json": {
+      "sha256": "486ec6f23beacd5b0488d461080164fe06acfebebaee138f8de0f65f9b1783d5",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/synthetic-exact-20261107151.json",
+      "unchanged": true
+    },
+    "records/controls/synthetic-exact-20261107151.npz": {
+      "sha256": "d4be873e7e5aaa7d1bbfb3c04d97379d9447b0f6bb5233322e5356b89ab645a7",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/synthetic-exact-20261107151.npz",
+      "unchanged": true
+    },
+    "records/controls/synthetic-exact-20261107151-executor.npz": {
+      "sha256": "690d564136abbf153b8e0d2756b55c73e5bf927d3eb508db54ae0407fb03048d",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/synthetic-exact-20261107151-executor.npz",
+      "unchanged": true
+    },
+    "records/controls/synthetic-exact-20261107151-input.npz": {
+      "sha256": "bc2e8eeadbe233c23ef3ef98fcc011582baf3e8bd414491c35b6f999ef4f2a84",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/synthetic-exact-20261107151-input.npz",
+      "unchanged": true
+    },
+    "records/controls/synthetic-exact-20261107152.json": {
+      "sha256": "f68cc833a31f28d2be213b13de7ef37df1a27b7aa8edc08904bda6cb61fadf81",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/synthetic-exact-20261107152.json",
+      "unchanged": true
+    },
+    "records/controls/synthetic-exact-20261107152.npz": {
+      "sha256": "e48f3cdc3c08df7505e7bcf70676aa084ff1d4332b30cfac4552bdc95bc260c0",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/synthetic-exact-20261107152.npz",
+      "unchanged": true
+    },
+    "records/controls/synthetic-exact-20261107152-executor.npz": {
+      "sha256": "ee4e4c33310c84070f2049f7255dee776b89db0c61a970b05041848b2cdd6251",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/synthetic-exact-20261107152-executor.npz",
+      "unchanged": true
+    },
+    "records/controls/synthetic-exact-20261107152-input.npz": {
+      "sha256": "3b1830cbe3c354408e602d6d3c83a3b4b78d63fbd7369afacde880cd9943f684",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/synthetic-exact-20261107152-input.npz",
+      "unchanged": true
+    },
+    "records/controls/synthetic-exact-20261107153.json": {
+      "sha256": "2c0a4fd0aa378c0a234d79b22e8cfb7f8ca0982e9277c50aa74a140d9aed4d11",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/synthetic-exact-20261107153.json",
+      "unchanged": true
+    },
+    "records/controls/synthetic-exact-20261107153.npz": {
+      "sha256": "2c13e6294525cb19ba8bf858900208c2bc1ef2f1d0eaddea6c72b49af90541f2",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/synthetic-exact-20261107153.npz",
+      "unchanged": true
+    },
+    "records/controls/synthetic-exact-20261107153-executor.npz": {
+      "sha256": "53d8ca72cbe9e28f4dc9d5a2aa32b2939ff3ca65eb686e55891f27f25e60ec09",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/synthetic-exact-20261107153-executor.npz",
+      "unchanged": true
+    },
+    "records/controls/synthetic-exact-20261107153-input.npz": {
+      "sha256": "a5a56ce490a46630eb1e8b0e14384e0acd0998ab44e6ddb105712683fedc6348",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/synthetic-exact-20261107153-input.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12311-raw-20261107151.json": {
+      "sha256": "09f74428d29b5d475f15ab6970208f86ee42f444bb8ea586f77d6fa34d744ff7",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12311-raw-20261107151.json",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12311-raw-20261107151.npz": {
+      "sha256": "cc34e643d6b583dfb1351eb314fff65508dec609e403f1f48a604f9b565bd1c2",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12311-raw-20261107151.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12311-raw-20261107151-executor.npz": {
+      "sha256": "690d564136abbf153b8e0d2756b55c73e5bf927d3eb508db54ae0407fb03048d",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12311-raw-20261107151-executor.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12311-raw-20261107151-input.npz": {
+      "sha256": "40493299e01dbab0cd81a6b4a3395cfd8cc2a955c1d83b7a069b2a0f344bbdcb",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12311-raw-20261107151-input.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12311-raw-20261107152.json": {
+      "sha256": "7ba2ccf6feb9edf3c9f142e923069403997b99d90ecb483436b1b2dcebb055bb",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12311-raw-20261107152.json",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12311-raw-20261107152.npz": {
+      "sha256": "3a397b94d7afbddafef522b69957cd47abb356b2d289fd9622da3677d90ffb80",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12311-raw-20261107152.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12311-raw-20261107152-executor.npz": {
+      "sha256": "ee4e4c33310c84070f2049f7255dee776b89db0c61a970b05041848b2cdd6251",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12311-raw-20261107152-executor.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12311-raw-20261107152-input.npz": {
+      "sha256": "71fbf517b19496ccb07ca9b2d42a4a6ec6421c51bb70e57bec252cd59014d75e",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12311-raw-20261107152-input.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12311-raw-20261107153.json": {
+      "sha256": "d247608887ffef230b111487f26cc605ed39747ca4d1afcecd291c911da14646",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12311-raw-20261107153.json",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12311-raw-20261107153.npz": {
+      "sha256": "8e8b01d014ef22881f006eaffdf2291700099682937905537e13c8a949d163f5",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12311-raw-20261107153.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12311-raw-20261107153-executor.npz": {
+      "sha256": "53d8ca72cbe9e28f4dc9d5a2aa32b2939ff3ca65eb686e55891f27f25e60ec09",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12311-raw-20261107153-executor.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12311-raw-20261107153-input.npz": {
+      "sha256": "470cecb0a6d7d295ffe21370bb6d8422482599a93a6d66168fb6c6b0b37bd07e",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12311-raw-20261107153-input.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12312-raw-20261107151.json": {
+      "sha256": "d8e8f6aad9fe113779a20c3f4959b269700edb296ca1716a1626628f04441a8e",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12312-raw-20261107151.json",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12312-raw-20261107151.npz": {
+      "sha256": "00859103ef26a5f0b66b2e04fc6e294777d26f0f353bfbf3158b1dbe54920d80",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12312-raw-20261107151.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12312-raw-20261107151-executor.npz": {
+      "sha256": "690d564136abbf153b8e0d2756b55c73e5bf927d3eb508db54ae0407fb03048d",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12312-raw-20261107151-executor.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12312-raw-20261107151-input.npz": {
+      "sha256": "d3fc6ab4b1896dbffc089674aa1d6cb71736504b11b9fc6fed0d3e7a99af9a78",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12312-raw-20261107151-input.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12312-raw-20261107152.json": {
+      "sha256": "4b92800d64754a53ded32cf8b0c2c3c8733185cebe72c868b57b9e56dbf49a87",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12312-raw-20261107152.json",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12312-raw-20261107152.npz": {
+      "sha256": "c7a45fd09f3e1fdad1ac6493479f0fe33083fda9d3fece64b1c2edf67c0e4dff",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12312-raw-20261107152.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12312-raw-20261107152-executor.npz": {
+      "sha256": "ee4e4c33310c84070f2049f7255dee776b89db0c61a970b05041848b2cdd6251",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12312-raw-20261107152-executor.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12312-raw-20261107152-input.npz": {
+      "sha256": "801cf5aa150478f7fc64a30e13f4bfc6ffe92d109b48d8fae65ae6ae0eac8f76",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12312-raw-20261107152-input.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12312-raw-20261107153.json": {
+      "sha256": "3a4e4ba416fa5747789c411e41d72d0a894c729df4faedcd02e3581a9e19b5c8",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12312-raw-20261107153.json",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12312-raw-20261107153.npz": {
+      "sha256": "be7f45dedf26342e0e9fbfb4db0ba10c638ac240bcaa1446e80b20d5ad401b74",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12312-raw-20261107153.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12312-raw-20261107153-executor.npz": {
+      "sha256": "53d8ca72cbe9e28f4dc9d5a2aa32b2939ff3ca65eb686e55891f27f25e60ec09",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12312-raw-20261107153-executor.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12312-raw-20261107153-input.npz": {
+      "sha256": "5183930725b1669661e05da5c646b86fcb56d79797938fa4b18c88eb3898b863",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12312-raw-20261107153-input.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12313-raw-20261107151.json": {
+      "sha256": "a7eb3641e0641cc337794de10a4f0f401ca7587b315cc7a991c0282111460f22",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12313-raw-20261107151.json",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12313-raw-20261107151.npz": {
+      "sha256": "2789411a37b559651680b669064b943bd3c587fa84587e501f8e4e2aaef21c5a",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12313-raw-20261107151.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12313-raw-20261107151-executor.npz": {
+      "sha256": "690d564136abbf153b8e0d2756b55c73e5bf927d3eb508db54ae0407fb03048d",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12313-raw-20261107151-executor.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12313-raw-20261107151-input.npz": {
+      "sha256": "cc1b34bd9b3d91fe69276eedbfcc92e8b0ccdc9cfe0539f8d041fcc858d26589",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12313-raw-20261107151-input.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12313-raw-20261107152.json": {
+      "sha256": "e049214d8495c9a35f7cdf11b0aba31795e46b49ffc1e42aa31646922b2c3fd6",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12313-raw-20261107152.json",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12313-raw-20261107152.npz": {
+      "sha256": "3f954405071f438cd054b44651f3827a6ef89b88a18bab827f149c827abc32d8",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12313-raw-20261107152.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12313-raw-20261107152-executor.npz": {
+      "sha256": "ee4e4c33310c84070f2049f7255dee776b89db0c61a970b05041848b2cdd6251",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12313-raw-20261107152-executor.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12313-raw-20261107152-input.npz": {
+      "sha256": "cf36cd7a914bea49b6ac280cba2c59fe47c42eb39c5d971fb80e56c9ae7ac238",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12313-raw-20261107152-input.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12313-raw-20261107153.json": {
+      "sha256": "0322be9925d10c212345053dff610de0a8074fb3be5e1d7dd8c3bd168932c54c",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12313-raw-20261107153.json",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12313-raw-20261107153.npz": {
+      "sha256": "ad5542660979d4d613fa9332c675ca61082a5c5df25056e8e43f893d5da7d7fd",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12313-raw-20261107153.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12313-raw-20261107153-executor.npz": {
+      "sha256": "53d8ca72cbe9e28f4dc9d5a2aa32b2939ff3ca65eb686e55891f27f25e60ec09",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12313-raw-20261107153-executor.npz",
+      "unchanged": true
+    },
+    "records/controls/a5xz7-12313-raw-20261107153-input.npz": {
+      "sha256": "975642e3480b0bfee8243458606ad57792fc4b28d08e95ea1a8f1f7d4aa0306e",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/controls/a5xz7-12313-raw-20261107153-input.npz",
+      "unchanged": true
+    },
+    "source/augmented_search.py": {
+      "sha256": "7ce68f46ffe3a24d897faa8ac74fbdf2d873b830ed0b82241830bbe921232592",
+      "source": "candidate_studies/repair_comparison/frame-diagnostic/augmented_search.py",
+      "unchanged": true
+    },
+    "source/original_search.py": {
+      "sha256": "05de54d0618bc920446e575dc008c6a999de3b9f0696c6c28a0682d50c68d6ea",
+      "source": "tally/tools/permframe.py",
+      "source_sha256": "cbd4822691ebf2bc192735c76d897eb5822d2269ced2f70125fe53fa1f4645a8",
+      "extraction": "find_axis_frame function, copied verbatim"
+    },
+    "summary.json": {
+      "sha256": "a2bfb782bc73e5fb94e2fb0a027066854f30ec3b47a48e301d70ffbc6ef68920",
+      "derived_for_packaging": true
+    },
+    "cases.json": {
+      "sha256": "6809dd260c6f5c7ed5f85b0b257d23db4de43650f527fae08937f1eae8fca21b",
+      "derived_for_packaging": true
+    },
+    "verify.py": {
+      "sha256": "795556aa08ca63de2deecc73fa4430faec1ec051883955202c9ebd4eff2d9df4",
+      "added_for_portable_packaging": true
+    },
+    "reproduce.py": {
+      "sha256": "4c013e1f9fd802b7dadb23cefd784bb3661024fabefc80ec9510e1fa44205940",
+      "added_for_portable_packaging": true
+    },
+    "README.md": {
+      "sha256": "ea6698547712aa22681847287dda61a8a56524d100a89f32689d52dce7f89db7",
+      "added_for_portable_packaging": true
+    },
+    "report.py": {
+      "sha256": "7289e448b64907625efab2d9cba57d6848e465bcf8116463d24f6b6cd06640a1",
+      "before_table_layout_change_sha256": "820538088055a6e60e370d8376f93b8dea69e1156439e7e5e79d60b1f589c802",
+      "added_for_portable_packaging": true
+    }
+  },
+  "shared_inputs": {
+    "studies/rebuttal/results/reproductions/a5xz7-orbit-gdp-nh4-sc-12311.pt": {
+      "sha256": "f7029669a680ee3dc956b14c6e205a182b752b5ead240ad210e5bde57e9a9774",
+      "bytes": 829967
+    },
+    "studies/rebuttal/results/reproductions/a5xz7-orbit-gdp-nh4-sc-12311-diagnostic.npz": {
+      "sha256": "71ed25119e68bd907bc0b12091e0a70b58cb68c1f28df9d29ade1ebe30a3a652",
+      "bytes": 60155
+    },
+    "studies/rebuttal/results/reproductions/a5xz7-orbit-gdp-nh4-sc-12311-diagnostic.json": {
+      "sha256": "01d4e04eb3dc617a71e33e40317f3c22bf6b16930de4abc979089c3fdf86db9c",
+      "bytes": 1354
+    },
+    "studies/rebuttal/results/reproductions/a5xz7-orbit-gdp-nh4-sc-12312.pt": {
+      "sha256": "2eacde7a9db28d297ff925aac4a1cdeff0cf4eb1d42d19af70d0599b48b003a7",
+      "bytes": 829967
+    },
+    "studies/rebuttal/results/reproductions/a5xz7-orbit-gdp-nh4-sc-12312-diagnostic.npz": {
+      "sha256": "b930d0da3eab996feea01d5ae431526de2aaaf598c8053c4b08ac12ac01be6cc",
+      "bytes": 60272
+    },
+    "studies/rebuttal/results/reproductions/a5xz7-orbit-gdp-nh4-sc-12312-diagnostic.json": {
+      "sha256": "7722375ccf97453103d874781a96c1c35f88a888c597804e5652270223ac2824",
+      "bytes": 1352
+    },
+    "studies/rebuttal/results/reproductions/a5xz7-orbit-gdp-nh4-sc-12313.pt": {
+      "sha256": "5f7fb4a7653178b814f4adf059ec2748e1bf65e5c053385d49006740d21615fd",
+      "bytes": 829967
+    },
+    "studies/rebuttal/results/reproductions/a5xz7-orbit-gdp-nh4-sc-12313-diagnostic.npz": {
+      "sha256": "b3d0ec49fc1c800dadfb6420220dd8a6b87935ac89a66997b3139a61c24bc07a",
+      "bytes": 60330
+    },
+    "studies/rebuttal/results/reproductions/a5xz7-orbit-gdp-nh4-sc-12313-diagnostic.json": {
+      "sha256": "623ec2ecc1069eb245751ec99d56d8487025dc4f14c90aeee70ba61b8aa2c73e",
+      "bytes": 1350
+    }
+  },
+  "source_protocols": {
+    "FRAME_DIAGNOSTIC.md": "ec7fa845aa59009e246a2f566ea53f9de22fe7f492efebb3ecd1a7d9850e9c1b",
+    "FRAME_CONTROLS.md": "cd2f1aca6c78d7293fafa461bc5774ccb6a1a5f40ed825e38ce282c471f43ead",
+    "frame_diagnostic.py": "1ce428ad9d43a9b809f821a7ccdf9d9016b798922a49472b7663ee78227270ae",
+    "check_frames.py": "97f1925374aef02f28937a5c925d2c01883f131f19a5c154bd749bbd395cbf6c",
+    "frame-diagnostic/checked-summary.json": "de0e409ad1595bf46609bb8ef05fb22948fb06f03a3931c2c14dcd0529693416",
+    "frame-diagnostic/protocol-record.json": "ff0f428bbfa3e75c27828194fcbb02d11fa04446fc1b4c9dd6f09e9e2c97770b"
+  },
+  "diagnostic_recorded_utc": "2026-11-07T17:44:52.273776+00:00",
+  "controls_completed_utc": "2026-11-07T17:49:45.511253+00:00",
+  "packaging_changes": "Only raw/exact/control records selected. Portable runner and verifier added; original records and checkpoints unchanged."
+}

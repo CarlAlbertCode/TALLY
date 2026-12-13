@@ -1,0 +1,85 @@
+{
+  "checkpoint": "PB-a5-orbit-gdp-nh4-lr1e-3-s12315.pt",
+  "modes": "regen",
+  "plain_max_length": 131072,
+  "task": "a5",
+  "group_order": 60,
+  "seed": 12315,
+  "tau": 0.5,
+  "rank_floor": 0.05,
+  "max_codebook": 8192,
+  "codebook_examples": 1024,
+  "codebook_seed": 99991,
+  "chunk": 65536,
+  "fields": [
+    {
+      "state_eigenvalues": [
+        0.259005,
+        0.249554,
+        0.246496,
+        0.24398,
+        0.000457,
+        0.000456,
+        5.6e-05,
+        0.0
+      ],
+      "subspace_rank": 4,
+      "invariance_leak_max": 0.16048502922058105,
+      "codebook_size": 60,
+      "margin_half_min_distance": 1.2232775688171387,
+      "closure_residual": 0.022016871720552444,
+      "member_residual": 0.22826410830020905,
+      "regenerated": true,
+      "diagnostic_character_norm": 1.001432180404663,
+      "diagnostic_codebook_label_pairs": 60,
+      "diagnostic_labels_seen": 60
+    },
+    {
+      "state_eigenvalues": [
+        0.889767,
+        0.017543,
+        0.015879,
+        0.015639,
+        0.015588,
+        0.015336,
+        0.015224,
+        0.015024
+      ],
+      "subspace_rank": 1,
+      "invariance_leak_max": 0.48098814487457275,
+      "codebook_size": 1,
+      "margin_half_min_distance": Infinity,
+      "closure_residual": 0.0,
+      "member_residual": 0.12327313423156738,
+      "regenerated": true,
+      "diagnostic_character_norm": 1.0,
+      "diagnostic_codebook_label_pairs": 60,
+      "diagnostic_labels_seen": 60
+    }
+  ],
+  "lengths": {
+    "128": {
+      "regen": {
+        "hits": 2048,
+        "positions": 2048,
+        "tail64_hits": 1024,
+        "tail64_positions": 1024,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.28487881399996695
+      }
+    },
+    "131072": {
+      "regen": {
+        "hits": 524288,
+        "positions": 524288,
+        "tail64_hits": 256,
+        "tail64_positions": 256,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.47604704500008665
+      }
+    }
+  },
+  "inner_segment": 0
+}

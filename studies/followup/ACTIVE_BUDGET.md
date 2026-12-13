@@ -1,0 +1,5 @@
+# Active extraction budget extension
+
+After the three A6 cases reached the original 2,000,000 logical-position cap during their equivalence sweeps, extend the position budget to 10,000,000 on all six A6/A7 checkpoints. Keep the same algorithm, seed, 300-second wall cap, ten-round limit and 8,192-state cap. The A5 sweeps already complete and are not rerun. The original nine-case outcomes remain in results/active; the six extension cases go in results/active_extended. This is a resource amendment prompted by incomplete testing, not selection using task verification. The complete extended cohort is fixed before any extension outcome.
+
+The unchanged adapter counts speculative batched queries in the position budget. The extension runner subclasses only its default resource limit and calls the same learner and equivalence oracle. Each case writes a budget record, source hashes and this amendment hash before learning. Use the extended result for every A6/A7 case in the reported extended protocol, including unsuccessful cases. Report incomplete testing explicitly; a finite task check of a saved hypothesis is separate from equivalence to the neural teacher.

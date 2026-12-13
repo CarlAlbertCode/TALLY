@@ -1,0 +1,80 @@
+{
+  "checkpoint": "DIST-a5d200-orbit-gdp-nh4-ssc-late-s12312.pt",
+  "certificate": "CERT-DIST-a5d200-orbit-gdp-nh4-ssc-late-s12312.json",
+  "task": "a5d200",
+  "seed": 12312,
+  "inner_segment": 131072,
+  "lengths": {
+    "128": {
+      "perm": {
+        "hits": 8192,
+        "positions": 8192,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 1.475150255006156
+      },
+      "plain": {
+        "hits": 8192,
+        "positions": 8192,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.7337333169998601
+      }
+    },
+    "8192": {
+      "perm": {
+        "hits": 39724,
+        "positions": 262144,
+        "tail64_hits": 27,
+        "tail64_positions": 2048,
+        "accuracy": 0.1515350341796875,
+        "tail64": 0.01318359375,
+        "seconds": 0.49736498200218193
+      },
+      "plain": {
+        "hits": 39496,
+        "positions": 262144,
+        "tail64_hits": 31,
+        "tail64_positions": 2048,
+        "accuracy": 0.150665283203125,
+        "tail64": 0.01513671875,
+        "seconds": 0.4222128069959581
+      }
+    },
+    "131072": {
+      "perm": {
+        "hits": 26517,
+        "positions": 1048576,
+        "tail64_hits": 23,
+        "tail64_positions": 512,
+        "accuracy": 0.02528858184814453,
+        "tail64": 0.044921875,
+        "seconds": 1.1085542799992254
+      },
+      "plain": {
+        "hits": 26695,
+        "positions": 1048576,
+        "tail64_hits": 22,
+        "tail64_positions": 512,
+        "accuracy": 0.025458335876464844,
+        "tail64": 0.04296875,
+        "seconds": 1.065387231996283
+      }
+    },
+    "1048576": {
+      "perm": {
+        "hits": 36683,
+        "positions": 2097152,
+        "tail64_hits": 1,
+        "tail64_positions": 128,
+        "accuracy": 0.017491817474365234,
+        "tail64": 0.0078125,
+        "seconds": 2.315692632997525
+      }
+    }
+  }
+}

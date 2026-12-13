@@ -1,0 +1,80 @@
+{
+  "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-s12311.pt",
+  "certificate": "CERT-PROD-a5xa5-orbit-gdp-nh4-s12311.json",
+  "task": "a5xa5",
+  "seed": 12311,
+  "inner_segment": 131072,
+  "lengths": {
+    "128": {
+      "perm": {
+        "hits": 8192,
+        "positions": 8192,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 1.505277088001094
+      },
+      "plain": {
+        "hits": 8191,
+        "positions": 8192,
+        "tail64_hits": 4095,
+        "tail64_positions": 4096,
+        "accuracy": 0.9998779296875,
+        "tail64": 0.999755859375,
+        "seconds": 0.6731970710006863
+      }
+    },
+    "8192": {
+      "perm": {
+        "hits": 96991,
+        "positions": 524288,
+        "tail64_hits": 47,
+        "tail64_positions": 4096,
+        "accuracy": 0.1849956512451172,
+        "tail64": 0.011474609375,
+        "seconds": 0.934201463998761
+      },
+      "plain": {
+        "hits": 93868,
+        "positions": 524288,
+        "tail64_hits": 38,
+        "tail64_positions": 4096,
+        "accuracy": 0.17903900146484375,
+        "tail64": 0.00927734375,
+        "seconds": 0.729798339001718
+      }
+    },
+    "131072": {
+      "perm": {
+        "hits": 57435,
+        "positions": 2097152,
+        "tail64_hits": 35,
+        "tail64_positions": 1024,
+        "accuracy": 0.027387142181396484,
+        "tail64": 0.0341796875,
+        "seconds": 2.4139038279990928
+      },
+      "plain": {
+        "hits": 27066,
+        "positions": 2097152,
+        "tail64_hits": 0,
+        "tail64_positions": 1024,
+        "accuracy": 0.012906074523925781,
+        "tail64": 0.0,
+        "seconds": 2.4665038249986537
+      }
+    },
+    "1048576": {
+      "perm": {
+        "hits": 74736,
+        "positions": 4194304,
+        "tail64_hits": 20,
+        "tail64_positions": 256,
+        "accuracy": 0.017818450927734375,
+        "tail64": 0.078125,
+        "seconds": 4.976877511000566
+      }
+    }
+  }
+}

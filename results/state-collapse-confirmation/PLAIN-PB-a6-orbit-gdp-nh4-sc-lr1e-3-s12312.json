@@ -1,0 +1,90 @@
+{
+  "checkpoint": "PB-a6-orbit-gdp-nh4-sc-lr1e-3-s12312.pt",
+  "modes": "plain",
+  "plain_max_length": 131072,
+  "task": "a6",
+  "group_order": 360,
+  "seed": 12312,
+  "tau": 0.5,
+  "rank_floor": 0.05,
+  "max_codebook": 8192,
+  "codebook_examples": 1024,
+  "codebook_seed": 12312,
+  "chunk": 65536,
+  "fields": [
+    {
+      "state_eigenvalues": [
+        0.219289,
+        0.200965,
+        0.196608,
+        0.194991,
+        0.187982,
+        8.2e-05,
+        8e-05,
+        2e-06
+      ],
+      "subspace_rank": 5,
+      "invariance_leak_max": 0.07839017361402512,
+      "codebook_size": 360,
+      "margin_half_min_distance": 1.22422456741333,
+      "closure_residual": 0.006957693956792355,
+      "member_residual": 0.041329942643642426,
+      "regenerated": true,
+      "diagnostic_character_norm": 1.0000498294830322,
+      "diagnostic_codebook_label_pairs": 360,
+      "diagnostic_labels_seen": 360
+    },
+    {
+      "state_eigenvalues": [
+        0.146332,
+        0.132687,
+        0.127045,
+        0.126211,
+        0.124488,
+        0.12161,
+        0.112438,
+        0.109191
+      ],
+      "subspace_rank": 8,
+      "invariance_leak_max": 4.91849675654521e-07,
+      "codebook_size": ">8192",
+      "regenerated": false
+    }
+  ],
+  "lengths": {
+    "2048": {
+      "plain": {
+        "hits": 131072,
+        "positions": 131072,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.876356038992526
+      }
+    },
+    "8192": {
+      "plain": {
+        "hits": 262115,
+        "positions": 262144,
+        "tail64_hits": 2048,
+        "tail64_positions": 2048,
+        "accuracy": 0.9998893737792969,
+        "tail64": 1.0,
+        "seconds": 0.4529497499897843
+      }
+    },
+    "131072": {
+      "plain": {
+        "hits": 768585,
+        "positions": 1048576,
+        "tail64_hits": 151,
+        "tail64_positions": 512,
+        "accuracy": 0.7329797744750977,
+        "tail64": 0.294921875,
+        "seconds": 1.0871992809989024
+      }
+    }
+  },
+  "inner_segment": 0
+}

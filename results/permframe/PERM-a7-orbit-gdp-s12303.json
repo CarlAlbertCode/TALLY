@@ -1,0 +1,80 @@
+{
+  "checkpoint": "orbit-gdp-a7-lr3e-4-s12303.pt",
+  "certificate": "CERT-a7-orbit-gdp-s12303.json",
+  "task": "a7",
+  "seed": 12303,
+  "inner_segment": 131072,
+  "lengths": {
+    "128": {
+      "perm": {
+        "hits": 8175,
+        "positions": 8192,
+        "tail64_hits": 4085,
+        "tail64_positions": 4096,
+        "accuracy": 0.9979248046875,
+        "tail64": 0.997314453125,
+        "seconds": 1.1294221250000192
+      },
+      "plain": {
+        "hits": 8170,
+        "positions": 8192,
+        "tail64_hits": 4084,
+        "tail64_positions": 4096,
+        "accuracy": 0.997314453125,
+        "tail64": 0.9970703125,
+        "seconds": 0.5345059989999754
+      }
+    },
+    "8192": {
+      "perm": {
+        "hits": 523104,
+        "positions": 524288,
+        "tail64_hits": 4087,
+        "tail64_positions": 4096,
+        "accuracy": 0.99774169921875,
+        "tail64": 0.997802734375,
+        "seconds": 0.69487706599989
+      },
+      "plain": {
+        "hits": 239703,
+        "positions": 524288,
+        "tail64_hits": 501,
+        "tail64_positions": 4096,
+        "accuracy": 0.4571971893310547,
+        "tail64": 0.122314453125,
+        "seconds": 0.675136749000103
+      }
+    },
+    "131072": {
+      "perm": {
+        "hits": 2091127,
+        "positions": 2097152,
+        "tail64_hits": 1023,
+        "tail64_positions": 1024,
+        "accuracy": 0.9971270561218262,
+        "tail64": 0.9990234375,
+        "seconds": 1.947797731000037
+      },
+      "plain": {
+        "hits": 59456,
+        "positions": 2097152,
+        "tail64_hits": 0,
+        "tail64_positions": 1024,
+        "accuracy": 0.028350830078125,
+        "tail64": 0.0,
+        "seconds": 2.043213650000098
+      }
+    },
+    "1048576": {
+      "perm": {
+        "hits": 4181465,
+        "positions": 4194304,
+        "tail64_hits": 256,
+        "tail64_positions": 256,
+        "accuracy": 0.996938943862915,
+        "tail64": 1.0,
+        "seconds": 4.3441652080000495
+      }
+    }
+  }
+}

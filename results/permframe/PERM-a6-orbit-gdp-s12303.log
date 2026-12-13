@@ -1,0 +1,4 @@
+  L128      perm last-64 1.0000 (acc 1.0000)   plain last-64 1.0000 (acc 1.0000)
+  L8192     perm last-64 1.0000 (acc 1.0000)   plain last-64 0.8936 (acc 0.9685)
+  L131072   perm last-64 1.0000 (acc 0.9999)   plain last-64 0.0049 (acc 0.2098)
+  L1048576  perm last-64 1.0000 (acc 0.9998)

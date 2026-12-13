@@ -1,0 +1,443 @@
+{
+  "operator": {
+    "counts": {
+      "a5": {
+        "passed": 3,
+        "total": 3
+      },
+      "a6": {
+        "passed": 3,
+        "total": 3
+      },
+      "a7": {
+        "passed": 3,
+        "total": 3
+      }
+    },
+    "details": [
+      {
+        "group": "a5",
+        "seed": 12301,
+        "selected": "operator-22",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a5",
+        "seed": 12302,
+        "selected": "operator-22",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a5",
+        "seed": 12303,
+        "selected": "operator-23",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a6",
+        "seed": 12301,
+        "selected": "operator-22",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a6",
+        "seed": 12302,
+        "selected": "operator-22",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a6",
+        "seed": 12303,
+        "selected": "operator-21",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a7",
+        "seed": 12301,
+        "selected": "operator-22",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a7",
+        "seed": 12302,
+        "selected": "operator-23",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": false,
+        "errors_32768": 0
+      },
+      {
+        "group": "a7",
+        "seed": 12303,
+        "selected": "operator-23",
+        "passed": true,
+        "teacher_passed": false,
+        "strict_passed": false,
+        "errors_32768": 0
+      }
+    ]
+  },
+  "kmeans": {
+    "counts": {
+      "a5": {
+        "passed": 3,
+        "total": 3
+      },
+      "a6": {
+        "passed": 3,
+        "total": 3
+      },
+      "a7": {
+        "passed": 0,
+        "total": 3
+      }
+    },
+    "details": [
+      {
+        "group": "a5",
+        "seed": 12301,
+        "selected": "kmeans-60",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a5",
+        "seed": 12302,
+        "selected": "kmeans-60",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a5",
+        "seed": 12303,
+        "selected": "kmeans-60",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a6",
+        "seed": 12301,
+        "selected": "kmeans-360",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a6",
+        "seed": 12302,
+        "selected": "kmeans-360",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a6",
+        "seed": 12303,
+        "selected": "kmeans-360",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a7",
+        "seed": 12301,
+        "selected": "kmeans-744",
+        "passed": false,
+        "teacher_passed": false,
+        "strict_passed": false,
+        "errors_32768": 2095384
+      },
+      {
+        "group": "a7",
+        "seed": 12302,
+        "selected": "kmeans-760",
+        "passed": false,
+        "teacher_passed": false,
+        "strict_passed": false,
+        "errors_32768": 2094823
+      },
+      {
+        "group": "a7",
+        "seed": 12303,
+        "selected": "kmeans-610",
+        "passed": false,
+        "teacher_passed": false,
+        "strict_passed": false,
+        "errors_32768": 2094994
+      }
+    ]
+  },
+  "leader": {
+    "counts": {
+      "a5": {
+        "passed": 3,
+        "total": 3
+      },
+      "a6": {
+        "passed": 3,
+        "total": 3
+      },
+      "a7": {
+        "passed": 0,
+        "total": 3
+      }
+    },
+    "details": [
+      {
+        "group": "a5",
+        "seed": 12301,
+        "selected": "leader-60",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a5",
+        "seed": 12302,
+        "selected": "leader-60",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a5",
+        "seed": 12303,
+        "selected": "leader-60",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a6",
+        "seed": 12301,
+        "selected": "leader-360",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a6",
+        "seed": 12302,
+        "selected": "leader-360",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a6",
+        "seed": 12303,
+        "selected": "leader-360",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a7",
+        "seed": 12301,
+        "selected": "leader-744",
+        "passed": false,
+        "teacher_passed": false,
+        "strict_passed": false,
+        "errors_32768": 2095565
+      },
+      {
+        "group": "a7",
+        "seed": 12302,
+        "selected": "leader-760",
+        "passed": false,
+        "teacher_passed": false,
+        "strict_passed": false,
+        "errors_32768": 2095146
+      },
+      {
+        "group": "a7",
+        "seed": 12303,
+        "selected": "leader-610",
+        "passed": false,
+        "teacher_passed": false,
+        "strict_passed": false,
+        "errors_32768": 2090105
+      }
+    ]
+  },
+  "completion": {
+    "counts": {
+      "a5": {
+        "passed": 0,
+        "total": 0
+      },
+      "a6": {
+        "passed": 0,
+        "total": 0
+      },
+      "a7": {
+        "passed": 3,
+        "total": 3
+      }
+    },
+    "details": [
+      {
+        "group": "a7",
+        "seed": 12301,
+        "selected": "completion-2520",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a7",
+        "seed": 12302,
+        "selected": "completion-2520",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": false,
+        "errors_32768": 0
+      },
+      {
+        "group": "a7",
+        "seed": 12303,
+        "selected": "completion-2520",
+        "passed": true,
+        "teacher_passed": false,
+        "strict_passed": false,
+        "errors_32768": 0
+      }
+    ]
+  },
+  "blackbox": {
+    "counts": {
+      "a5": {
+        "passed": 3,
+        "total": 3
+      },
+      "a6": {
+        "passed": 3,
+        "total": 3
+      },
+      "a7": {
+        "passed": 3,
+        "total": 3
+      }
+    },
+    "details": [
+      {
+        "group": "a5",
+        "seed": 12301,
+        "selected": "blackbox-0",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a5",
+        "seed": 12302,
+        "selected": "blackbox-0",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a5",
+        "seed": 12303,
+        "selected": "blackbox-0",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a6",
+        "seed": 12301,
+        "selected": "blackbox-0",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a6",
+        "seed": 12302,
+        "selected": "blackbox-0",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a6",
+        "seed": 12303,
+        "selected": "blackbox-0",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a7",
+        "seed": 12301,
+        "selected": "blackbox-5",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": true,
+        "errors_32768": 0
+      },
+      {
+        "group": "a7",
+        "seed": 12302,
+        "selected": "blackbox-5",
+        "passed": true,
+        "teacher_passed": true,
+        "strict_passed": false,
+        "errors_32768": 0
+      },
+      {
+        "group": "a7",
+        "seed": 12303,
+        "selected": "blackbox-6",
+        "passed": true,
+        "teacher_passed": false,
+        "strict_passed": false,
+        "errors_32768": 0
+      }
+    ]
+  }
+}

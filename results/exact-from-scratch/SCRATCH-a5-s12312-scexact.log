@@ -1,0 +1,7 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+<repository>/tools/exact_finetune.py:152: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:822.)
+  losses.append(float(loss))
+  fine_tuned  L128: 0.9983  L8192: 0.0308  L131072: 0.0234  L1048576: 0.0078
+  states carried by the transport after training: 1
+  loss 9.0973 -> 4.1265; snap residual — -> 0.0380

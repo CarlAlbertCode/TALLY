@@ -1,0 +1,90 @@
+{
+  "checkpoint": "DIST-a5t256-orbit-gdp-nh4-s12311.pt",
+  "modes": "plain",
+  "plain_max_length": 131072,
+  "task": "a5t256",
+  "group_order": 60,
+  "seed": 12311,
+  "tau": 0.5,
+  "rank_floor": 0.05,
+  "max_codebook": 8192,
+  "codebook_examples": 1024,
+  "codebook_seed": 12311,
+  "chunk": 65536,
+  "fields": [
+    {
+      "state_eigenvalues": [
+        0.503208,
+        0.076782,
+        0.075656,
+        0.075354,
+        0.074043,
+        0.072785,
+        0.06554,
+        0.056632
+      ],
+      "subspace_rank": 8,
+      "invariance_leak_max": 4.797712449544633e-07,
+      "codebook_size": ">8192",
+      "regenerated": false
+    },
+    {
+      "state_eigenvalues": [
+        0.986709,
+        0.002963,
+        0.002918,
+        0.00288,
+        0.002303,
+        0.001914,
+        0.000285,
+        2.7e-05
+      ],
+      "subspace_rank": 1,
+      "invariance_leak_max": 0.24555104970932007,
+      "codebook_size": 1,
+      "margin_half_min_distance": Infinity,
+      "closure_residual": 0.0,
+      "member_residual": 0.030615627765655518,
+      "regenerated": true,
+      "diagnostic_character_norm": 1.0,
+      "diagnostic_codebook_label_pairs": 60,
+      "diagnostic_labels_seen": 60
+    }
+  ],
+  "lengths": {
+    "2048": {
+      "plain": {
+        "hits": 46856,
+        "positions": 131072,
+        "tail64_hits": 19,
+        "tail64_positions": 4096,
+        "accuracy": 0.35748291015625,
+        "tail64": 0.004638671875,
+        "seconds": 0.9389833739987807
+      }
+    },
+    "8192": {
+      "plain": {
+        "hits": 26309,
+        "positions": 262144,
+        "tail64_hits": 47,
+        "tail64_positions": 2048,
+        "accuracy": 0.10036087036132812,
+        "tail64": 0.02294921875,
+        "seconds": 0.46776812498865183
+      }
+    },
+    "131072": {
+      "plain": {
+        "hits": 23942,
+        "positions": 1048576,
+        "tail64_hits": 3,
+        "tail64_positions": 512,
+        "accuracy": 0.022832870483398438,
+        "tail64": 0.005859375,
+        "seconds": 1.1006295300030615
+      }
+    }
+  },
+  "inner_segment": 0
+}

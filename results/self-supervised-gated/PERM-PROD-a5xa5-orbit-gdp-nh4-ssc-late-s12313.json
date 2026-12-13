@@ -1,0 +1,80 @@
+{
+  "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-ssc-late-s12313.pt",
+  "certificate": "CERT-PROD-a5xa5-orbit-gdp-nh4-ssc-late-s12313.json",
+  "task": "a5xa5",
+  "seed": 12313,
+  "inner_segment": 131072,
+  "lengths": {
+    "128": {
+      "perm": {
+        "hits": 8192,
+        "positions": 8192,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 1.294042695997632
+      },
+      "plain": {
+        "hits": 8192,
+        "positions": 8192,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.5214401220000582
+      }
+    },
+    "8192": {
+      "perm": {
+        "hits": 118064,
+        "positions": 262144,
+        "tail64_hits": 670,
+        "tail64_positions": 2048,
+        "accuracy": 0.45037841796875,
+        "tail64": 0.3271484375,
+        "seconds": 0.502562455003499
+      },
+      "plain": {
+        "hits": 117722,
+        "positions": 262144,
+        "tail64_hits": 647,
+        "tail64_positions": 2048,
+        "accuracy": 0.44907379150390625,
+        "tail64": 0.31591796875,
+        "seconds": 0.37116982199950144
+      }
+    },
+    "131072": {
+      "perm": {
+        "hits": 370436,
+        "positions": 1048576,
+        "tail64_hits": 263,
+        "tail64_positions": 512,
+        "accuracy": 0.3532752990722656,
+        "tail64": 0.513671875,
+        "seconds": 1.2420143070048653
+      },
+      "plain": {
+        "hits": 216045,
+        "positions": 1048576,
+        "tail64_hits": 79,
+        "tail64_positions": 512,
+        "accuracy": 0.20603656768798828,
+        "tail64": 0.154296875,
+        "seconds": 1.2080254729953595
+      }
+    },
+    "1048576": {
+      "perm": {
+        "hits": 727730,
+        "positions": 2097152,
+        "tail64_hits": 58,
+        "tail64_positions": 128,
+        "accuracy": 0.34700870513916016,
+        "tail64": 0.453125,
+        "seconds": 2.554409197997302
+      }
+    }
+  }
+}

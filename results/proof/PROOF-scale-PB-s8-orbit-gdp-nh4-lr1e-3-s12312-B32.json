@@ -1,0 +1,19 @@
+{
+  "checkpoint": "PB-s8-orbit-gdp-nh4-lr1e-3-s12312-B32.pt",
+  "certificate": "CERT-axis-s8-orbit-gdp-nh4-s12312.json",
+  "task": "s8",
+  "seed": 12312,
+  "proved": true,
+  "reachable_states": 40320,
+  "task_states_reached": 40320,
+  "tokens": 7,
+  "transitions_checked": 282240,
+  "bisimulation": true,
+  "conflicts": 0,
+  "one_to_one": true,
+  "readout_wrong_states": 0,
+  "prototypes": 40320,
+  "smallest_readout_margin": 0.1967153870832902,
+  "largest_distance_to_own_prototype": 2.5809568279517847e-08,
+  "seconds_cpu": 14.344374262000201
+}

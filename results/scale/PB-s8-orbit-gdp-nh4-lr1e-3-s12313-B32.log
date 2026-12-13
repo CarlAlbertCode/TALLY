@@ -1,0 +1,32 @@
+No logger specified, skipping...
+data=DataConfig(train_configs=[WordProblemConfig(vocab_size=65536, num_examples=20000, input_seq_len=128, name='word_problem', group='s8')], validation_configs=[WordProblemConfig(vocab_size=65536, num_examples=1000, input_seq_len=128, name='word_problem', group='s8')], test_configs=[], batch_size=(32, 64, 32), seed=12313, cache_dir=None, force_cache=False, num_passes=1) model=ModelConfig(sequence_mixer=ModuleConfig(name='zoology.mixers.tally_orbit.OrbitField', kwargs={'inner': {'name': 'zoology.mixers.delta_upgrades.GatedDeltaProduct', 'kwargs': {'expand_v': 1.0, 'num_heads': 4, 'num_v_heads': None, 'num_householder': 4, 'allow_neg_eigval': True, 'use_forget_gate': True, 'use_short_conv': True, 'conv_size': 4, 'pin_beta': None, 'reachable_beta': None, 'learn_init_state': False, 'init_state_mode': 'zero', 'init_state_sigma': 1.0}}, 'dim': 8, 'operator': 'householder2', 'beta': 2.0}), state_mixer=ModuleConfig(name='zoology.mixers.mlp.MLP', kwargs={'hidden_mult': 4}), d_model=64, n_layers=2, multiplier=1, max_position_embeddings=0, learnable_word_embeddings=True, embedding_init_type='default', vocab_size=65536, resid_dropout=0.0, embed_dropout=0.1, drop_path=0.0, layer_norm_epsilon=1e-05, pad_vocab_size_multiple=1, block_type='TransformerBlock', name='orbit-gdp-nh4') logger=LoggerConfig(project_name=None, entity=None) max_epochs=12 loss_type='ce' input_type='discrete' early_stopping_metric=None early_stopping_threshold=0.99 selection_metric='validation/loss' selection_mode='min' slice_keys=[] learning_rate=0.001 weight_decay=0.1 seed=12313 launch_id=None sweep_id=None run_id='PB-s8-orbit-gdp-nh4-lr1e-3-s12313-B32'
+Generating dataset...
+Generating dataset...
+Train Epoch 0/12: 100%|██████████| 625/625 [00:50<00:00, 12.42it/s, loss=9.74]
+Validation Epoch 0/12: 100%|██████████| 16/16 [00:01<00:00, 15.98it/s, validation/loss=9.86, validation/accuracy=0.0187]
+Train Epoch 1/12: 100%|██████████| 625/625 [00:50<00:00, 12.50it/s, loss=9.24]
+Validation Epoch 1/12: 100%|██████████| 16/16 [00:00<00:00, 19.20it/s, validation/loss=9.4, validation/accuracy=0.0307]
+Train Epoch 2/12: 100%|██████████| 625/625 [00:50<00:00, 12.46it/s, loss=7.59]
+Validation Epoch 2/12: 100%|██████████| 16/16 [00:00<00:00, 17.60it/s, validation/loss=7.99, validation/accuracy=0.0685]
+Train Epoch 3/12: 100%|██████████| 625/625 [00:49<00:00, 12.56it/s, loss=6.05]
+Validation Epoch 3/12: 100%|██████████| 16/16 [00:00<00:00, 17.54it/s, validation/loss=6.51, validation/accuracy=0.127]
+Train Epoch 4/12: 100%|██████████| 625/625 [00:48<00:00, 12.98it/s, loss=5.24]
+Validation Epoch 4/12: 100%|██████████| 16/16 [00:00<00:00, 18.53it/s, validation/loss=5.85, validation/accuracy=0.185]
+Train Epoch 5/12: 100%|██████████| 625/625 [00:49<00:00, 12.68it/s, loss=4.41]
+Validation Epoch 5/12: 100%|██████████| 16/16 [00:00<00:00, 17.66it/s, validation/loss=5.18, validation/accuracy=0.238]
+Train Epoch 6/12: 100%|██████████| 625/625 [00:49<00:00, 12.61it/s, loss=3.68]
+Validation Epoch 6/12: 100%|██████████| 16/16 [00:00<00:00, 18.59it/s, validation/loss=4.36, validation/accuracy=0.3]
+Train Epoch 7/12: 100%|██████████| 625/625 [00:50<00:00, 12.29it/s, loss=2.76]
+Validation Epoch 7/12: 100%|██████████| 16/16 [00:00<00:00, 18.17it/s, validation/loss=3.19, validation/accuracy=0.382]
+Train Epoch 8/12: 100%|██████████| 625/625 [00:49<00:00, 12.74it/s, loss=2.31]
+Validation Epoch 8/12: 100%|██████████| 16/16 [00:00<00:00, 18.83it/s, validation/loss=2.71, validation/accuracy=0.442]
+Train Epoch 9/12: 100%|██████████| 625/625 [00:47<00:00, 13.06it/s, loss=2.07]
+Validation Epoch 9/12: 100%|██████████| 16/16 [00:00<00:00, 18.79it/s, validation/loss=2.45, validation/accuracy=0.483]
+Train Epoch 10/12: 100%|██████████| 625/625 [00:50<00:00, 12.44it/s, loss=1.99]
+Validation Epoch 10/12: 100%|██████████| 16/16 [00:00<00:00, 17.81it/s, validation/loss=2.31, validation/accuracy=0.511]
+Train Epoch 11/12: 100%|██████████| 625/625 [00:49<00:00, 12.69it/s, loss=1.95]
+Validation Epoch 11/12: 100%|██████████| 16/16 [00:00<00:00, 17.35it/s, validation/loss=2.26, validation/accuracy=0.523]
+
+### orbit-gdp-nh4  group s8 (order 40320)  seed 12313  trained@[128]  chance 0.0000
+  L128   acc 0.5393   last-64 0.3118   vs chance 21744.8x
+  L2048  acc 0.0420   last-64 0.0000   vs chance 1694.4x

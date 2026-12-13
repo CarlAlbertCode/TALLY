@@ -1,0 +1,70 @@
+{
+  "task": "a5",
+  "seed": 12314,
+  "steps": 4000,
+  "lr": 0.001,
+  "batch": 32,
+  "frame_weight": 1.0,
+  "from_scratch": true,
+  "collapse_weight": 0.0,
+  "collapse_tau": 0.1,
+  "collapse_state": "continuous",
+  "frame_axes": 5,
+  "checkpoint": "(random initialisation)",
+  "fine_tune_seconds": 136.05236934899585,
+  "loss_first_last": [
+    4.146457958221435,
+    0.00018729979929048567
+  ],
+  "fine_tuned": {
+    "128": {
+      "hits": 8192,
+      "positions": 8192,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "8192": {
+      "hits": 50737,
+      "positions": 262144,
+      "tail64": 0.01220703125,
+      "accuracy": 0.19354629516601562
+    },
+    "131072": {
+      "hits": 30557,
+      "positions": 1048576,
+      "tail64": 0.013671875,
+      "accuracy": 0.02914142608642578
+    },
+    "1048576": {
+      "hits": 39435,
+      "positions": 2097152,
+      "tail64": 0.0234375,
+      "accuracy": 0.018804073333740234
+    }
+  },
+  "snap_residual_fine_tuned": 0.0037909684908501006,
+  "certified_states_after": 2,
+  "token_maps_after": [
+    [
+      1,
+      0,
+      2,
+      3,
+      4
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  ]
+}

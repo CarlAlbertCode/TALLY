@@ -1,0 +1,39 @@
+{
+  "task": "z6b",
+  "dim": 8,
+  "states": 12,
+  "tokens": 3,
+  "images_per_token": [
+    12,
+    12,
+    6
+  ],
+  "separation": 0.5,
+  "steps": 4000,
+  "restarts": {
+    "axis gates": {
+      "worst_error_best_restart": 0.18626902997493744,
+      "point_gap": 0.38688305020332336,
+      "all_errors": [
+        0.1875,
+        0.1868,
+        0.1863,
+        0.2061,
+        0.2446,
+        0.1874
+      ]
+    },
+    "one gate": {
+      "worst_error_best_restart": 0.13095682859420776,
+      "point_gap": 0.2719935476779938,
+      "all_errors": [
+        0.1836,
+        0.1833,
+        0.1853,
+        0.131,
+        0.1853,
+        0.1857
+      ]
+    }
+  }
+}

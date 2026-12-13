@@ -1,0 +1,84 @@
+{
+  "checkpoint": "PB-a7-orbit-gdp-nh4-lr1e-3-s12311.pt",
+  "modes": "regen",
+  "plain_max_length": 131072,
+  "task": "a7",
+  "group_order": 2520,
+  "seed": 12311,
+  "tau": 0.5,
+  "rank_floor": 0.05,
+  "max_codebook": 8192,
+  "codebook_examples": 64,
+  "chunk": 65536,
+  "fields": [
+    {
+      "state_eigenvalues": [
+        0.203841,
+        0.167389,
+        0.16135,
+        0.15997,
+        0.157284,
+        0.149792,
+        0.0002,
+        0.000178
+      ],
+      "subspace_rank": 6,
+      "invariance_leak_max": 0.09465955197811127,
+      "codebook_size": 2178,
+      "margin_half_min_distance": 1.21163809299469,
+      "closure_residual": 2.445988893508911,
+      "member_residual": 0.06845779716968536,
+      "regenerated": false,
+      "diagnostic_character_norm": 1.0096919536590576,
+      "diagnostic_codebook_label_pairs": 2178,
+      "diagnostic_labels_seen": 2178
+    },
+    {
+      "state_eigenvalues": [
+        0.843915,
+        0.031488,
+        0.023045,
+        0.022409,
+        0.021744,
+        0.021127,
+        0.020486,
+        0.015787
+      ],
+      "subspace_rank": 1,
+      "invariance_leak_max": 0.5522620677947998,
+      "codebook_size": 1,
+      "margin_half_min_distance": Infinity,
+      "closure_residual": 0.0,
+      "member_residual": 0.1663297414779663,
+      "regenerated": true,
+      "diagnostic_character_norm": 1.0,
+      "diagnostic_codebook_label_pairs": 2178,
+      "diagnostic_labels_seen": 2178
+    }
+  ],
+  "lengths": {
+    "128": {
+      "regen": {
+        "hits": 2048,
+        "positions": 2048,
+        "tail64_hits": 1024,
+        "tail64_positions": 1024,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.17704875399977027
+      }
+    },
+    "131072": {
+      "regen": {
+        "hits": 83583,
+        "positions": 524288,
+        "tail64_hits": 0,
+        "tail64_positions": 256,
+        "accuracy": 0.1594219207763672,
+        "tail64": 0.0,
+        "seconds": 0.5185127919994557
+      }
+    }
+  },
+  "inner_segment": 0
+}

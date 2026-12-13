@@ -1,0 +1,55 @@
+{
+  "checkpoint": "PB-a7-orbit-gdp-nh4-lr1e-3-s12312.pt",
+  "task": "a7",
+  "seed": 12312,
+  "period": 64,
+  "inner_segment": 131072,
+  "transport_layers": 2,
+  "classes_in_codebook": 2520,
+  "margins_half_min_centre_distance": [
+    0.17880159616470337,
+    0.0011320335324853659
+  ],
+  "lengths": {
+    "8192": {
+      "restored": {
+        "hits": 524288,
+        "positions": 524288,
+        "tail64_hits": 4096,
+        "tail64_positions": 4096,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 13.990035685999828
+      },
+      "unrestored": {
+        "hits": 441220,
+        "positions": 524288,
+        "tail64_hits": 2372,
+        "tail64_positions": 4096,
+        "accuracy": 0.8415603637695312,
+        "tail64": 0.5791015625,
+        "seconds": 10.118590916999892
+      }
+    },
+    "131072": {
+      "restored": {
+        "hits": 2097152,
+        "positions": 2097152,
+        "tail64_hits": 1024,
+        "tail64_positions": 1024,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 106.39701186099956
+      },
+      "unrestored": {
+        "hits": 221788,
+        "positions": 2097152,
+        "tail64_hits": 0,
+        "tail64_positions": 1024,
+        "accuracy": 0.10575675964355469,
+        "tail64": 0.0,
+        "seconds": 56.94269790399994
+      }
+    }
+  }
+}

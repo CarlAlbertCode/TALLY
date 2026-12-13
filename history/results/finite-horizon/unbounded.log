@@ -1,0 +1,50 @@
+=== UNB a5 orbit-gdp s12301 ===
+### orbit-gdp  group a5 (order 60)  seed 12301  trained@128  chance 0.0167
+  L128      (    1x)  acc 1.0000   last-64 1.0000 +-0.0000   n=4096   vs chance    60.0x
+  L512      (    4x)  acc 1.0000   last-64 1.0000 +-0.0000   n=4096   vs chance    60.0x
+  L2048     (   16x)  acc 1.0000   last-64 1.0000 +-0.0000   n=4096   vs chance    60.0x
+  L8192     (   64x)  acc 0.9768   last-64 0.9248 +-0.0081   n=4096   vs chance    58.6x
+  L32768    (  256x)  acc 0.6921   last-64 0.2800 +-0.0138   n=4096   vs chance    41.5x
+  L131072   ( 1024x)  acc 0.3139   last-64 0.0010 +-0.0019   n=1024   vs chance    18.8x
+  L524288   ( 4096x)  acc 0.0839   last-64 0.0000 +-0.0000   n=512   vs chance     5.0x
+  L1048576  ( 8192x)  acc 0.0386   last-64 0.0000 +-0.0000   n=512   vs chance     2.3x
+=== UNB a5 orbit-gdp s12302 ===
+### orbit-gdp  group a5 (order 60)  seed 12302  trained@128  chance 0.0167
+  L128      (    1x)  acc 1.0000   last-64 1.0000 +-0.0000   n=4096   vs chance    60.0x
+  L512      (    4x)  acc 1.0000   last-64 1.0000 +-0.0000   n=4096   vs chance    60.0x
+  L2048     (   16x)  acc 0.9852   last-64 0.9282 +-0.0079   n=4096   vs chance    59.1x
+  L8192     (   64x)  acc 0.7683   last-64 0.4524 +-0.0152   n=4096   vs chance    46.1x
+  L32768    (  256x)  acc 0.3438   last-64 0.0754 +-0.0081   n=4096   vs chance    20.6x
+  L131072   ( 1024x)  acc 0.1464   last-64 0.0625 +-0.0148   n=1024   vs chance     8.8x
+  L524288   ( 4096x)  acc 0.0390   last-64 0.0020 +-0.0038   n=512   vs chance     2.3x
+  L1048576  ( 8192x)  acc 0.0224   last-64 0.0098 +-0.0085   n=512   vs chance     1.3x
+=== UNB a5 orbit-gdp s12303 ===
+### orbit-gdp  group a5 (order 60)  seed 12303  trained@128  chance 0.0167
+  L128      (    1x)  acc 1.0000   last-64 1.0000 +-0.0000   n=4096   vs chance    60.0x
+  L512      (    4x)  acc 1.0000   last-64 1.0000 +-0.0000   n=4096   vs chance    60.0x
+  L2048     (   16x)  acc 0.9968   last-64 0.9851 +-0.0037   n=4096   vs chance    59.8x
+  L8192     (   64x)  acc 0.9220   last-64 0.6958 +-0.0141   n=4096   vs chance    55.3x
+  L32768    (  256x)  acc 0.4858   last-64 0.1782 +-0.0117   n=4096   vs chance    29.1x
+  L131072   ( 1024x)  acc 0.1594   last-64 0.0127 +-0.0069   n=1024   vs chance     9.6x
+  L524288   ( 4096x)  acc 0.0339   last-64 0.0000 +-0.0000   n=512   vs chance     2.0x
+  L1048576  ( 8192x)  acc 0.0343   last-64 0.0059 +-0.0066   n=512   vs chance     2.1x
+=== UNB a5 gated-deltaproduct-nh2-ev1-h4 s12301 ===
+### gated-deltaproduct-nh2-ev1-h4  group a5 (order 60)  seed 12301  trained@128  chance 0.0167
+  L128      (    1x)  acc 0.9895   last-64 0.9790 +-0.0044   n=4096   vs chance    59.4x
+  L512      (    4x)  acc 0.5589   last-64 0.1233 +-0.0101   n=4096   vs chance    33.5x
+  L2048     (   16x)  acc 0.1581   last-64 0.0220 +-0.0045   n=4096   vs chance     9.5x
+  L8192     (   64x)  acc 0.0532   last-64 0.0083 +-0.0028   n=4096   vs chance     3.2x
+  L32768    (  256x)  acc 0.0260   last-64 0.0137 +-0.0036   n=4096   vs chance     1.6x
+  L131072   ( 1024x)  acc 0.0188   last-64 0.0127 +-0.0069   n=1024   vs chance     1.1x
+  L524288   ( 4096x)  acc 0.0162   last-64 0.0039 +-0.0054   n=512   vs chance     1.0x
+  L1048576  ( 8192x)  acc 0.0171   last-64 0.0098 +-0.0085   n=512   vs chance     1.0x
+=== UNB a5 gated-deltaproduct-nh2-ev1-h4 s12302 ===
+### gated-deltaproduct-nh2-ev1-h4  group a5 (order 60)  seed 12302  trained@128  chance 0.0167
+  L128      (    1x)  acc 1.0000   last-64 1.0000 +-0.0000   n=4096   vs chance    60.0x
+  L512      (    4x)  acc 0.6716   last-64 0.1531 +-0.0110   n=4096   vs chance    40.3x
+  L2048     (   16x)  acc 0.1918   last-64 0.0247 +-0.0047   n=4096   vs chance    11.5x
+  L8192     (   64x)  acc 0.0595   last-64 0.0183 +-0.0041   n=4096   vs chance     3.6x
+  L32768    (  256x)  acc 0.0270   last-64 0.0171 +-0.0040   n=4096   vs chance     1.6x
+  L131072   ( 1024x)  acc 0.0187   last-64 0.0039 +-0.0038   n=1024   vs chance     1.1x
+  L524288   ( 4096x)  acc 0.0174   last-64 0.0098 +-0.0085   n=512   vs chance     1.0x
+  L1048576  ( 8192x)  acc 0.0167   last-64 0.0195 +-0.0120   n=512   vs chance     1.0x

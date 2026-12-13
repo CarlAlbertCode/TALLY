@@ -1,0 +1,19 @@
+{
+  "checkpoint": "PB-a6-orbit-gdp-nh4-lr1e-3-s12315.pt",
+  "certificate": "AXIS-a6-orbit-gdp-nh4-s12315.json",
+  "task": "a6",
+  "seed": 12315,
+  "proved": true,
+  "reachable_states": 360,
+  "task_states_reached": 360,
+  "tokens": 4,
+  "transitions_checked": 1440,
+  "bisimulation": true,
+  "conflicts": 0,
+  "one_to_one": true,
+  "readout_wrong_states": 0,
+  "prototypes": 360,
+  "smallest_readout_margin": 0.4559730006751156,
+  "largest_distance_to_own_prototype": 2.1073424255447017e-08,
+  "seconds_cpu": 2.4234732259938028
+}

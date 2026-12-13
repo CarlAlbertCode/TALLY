@@ -1,0 +1,80 @@
+{
+  "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-ssc-s12313.pt",
+  "certificate": "CERT-PROD-a5xa5-orbit-gdp-nh4-ssc-s12313.json",
+  "task": "a5xa5",
+  "seed": 12313,
+  "inner_segment": 131072,
+  "lengths": {
+    "128": {
+      "perm": {
+        "hits": 8189,
+        "positions": 8192,
+        "tail64_hits": 4093,
+        "tail64_positions": 4096,
+        "accuracy": 0.9996337890625,
+        "tail64": 0.999267578125,
+        "seconds": 1.5777794969908427
+      },
+      "plain": {
+        "hits": 8189,
+        "positions": 8192,
+        "tail64_hits": 4093,
+        "tail64_positions": 4096,
+        "accuracy": 0.9996337890625,
+        "tail64": 0.999267578125,
+        "seconds": 0.5747832750057569
+      }
+    },
+    "8192": {
+      "perm": {
+        "hits": 19424,
+        "positions": 262144,
+        "tail64_hits": 1,
+        "tail64_positions": 2048,
+        "accuracy": 0.0740966796875,
+        "tail64": 0.00048828125,
+        "seconds": 0.5635916860046564
+      },
+      "plain": {
+        "hits": 18948,
+        "positions": 262144,
+        "tail64_hits": 0,
+        "tail64_positions": 2048,
+        "accuracy": 0.0722808837890625,
+        "tail64": 0.0,
+        "seconds": 0.38919769899803214
+      }
+    },
+    "131072": {
+      "perm": {
+        "hits": 5881,
+        "positions": 1048576,
+        "tail64_hits": 0,
+        "tail64_positions": 512,
+        "accuracy": 0.005608558654785156,
+        "tail64": 0.0,
+        "seconds": 1.3026872080081375
+      },
+      "plain": {
+        "hits": 5271,
+        "positions": 1048576,
+        "tail64_hits": 0,
+        "tail64_positions": 512,
+        "accuracy": 0.005026817321777344,
+        "tail64": 0.0,
+        "seconds": 1.2513276539975777
+      }
+    },
+    "1048576": {
+      "perm": {
+        "hits": 3295,
+        "positions": 2097152,
+        "tail64_hits": 0,
+        "tail64_positions": 128,
+        "accuracy": 0.0015711784362792969,
+        "tail64": 0.0,
+        "seconds": 2.69584478699835
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "checkpoint": "DFA-dfa12-orbit-gdp-nh4-axis4-sc4-s12311.pt",
+  "task": "dfa12",
+  "seed": 12311,
+  "group_order": 12,
+  "tokens": 3,
+  "radius": 0.25,
+  "states": 215,
+  "gate": [
+    0.9985,
+    0.9998,
+    0.0002
+  ],
+  "margin": 0.13267113674498193,
+  "epsilon": 0.35987390299062555,
+  "certified": false,
+  "cluster_cap": 512,
+  "constant_tokens": [],
+  "permutation_tokens": [],
+  "reason": "epsilon 0.3599 is not below margin/2 0.0663",
+  "seconds_cpu": 2.3707186789999923
+}

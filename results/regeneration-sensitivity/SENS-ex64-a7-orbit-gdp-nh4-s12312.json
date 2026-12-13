@@ -1,0 +1,84 @@
+{
+  "checkpoint": "PB-a7-orbit-gdp-nh4-lr1e-3-s12312.pt",
+  "modes": "regen",
+  "plain_max_length": 131072,
+  "task": "a7",
+  "group_order": 2520,
+  "seed": 12312,
+  "tau": 0.5,
+  "rank_floor": 0.05,
+  "max_codebook": 8192,
+  "codebook_examples": 64,
+  "chunk": 65536,
+  "fields": [
+    {
+      "state_eigenvalues": [
+        0.193553,
+        0.1714,
+        0.165385,
+        0.16001,
+        0.156847,
+        0.152079,
+        0.000689,
+        4e-05
+      ],
+      "subspace_rank": 6,
+      "invariance_leak_max": 0.03732544556260109,
+      "codebook_size": 2246,
+      "margin_half_min_distance": 1.199218511581421,
+      "closure_residual": 2.443979263305664,
+      "member_residual": 0.11288099735975266,
+      "regenerated": false,
+      "diagnostic_character_norm": 1.0278884172439575,
+      "diagnostic_codebook_label_pairs": 2246,
+      "diagnostic_labels_seen": 2246
+    },
+    {
+      "state_eigenvalues": [
+        0.978489,
+        0.0041,
+        0.003531,
+        0.003289,
+        0.003205,
+        0.003011,
+        0.002702,
+        0.001674
+      ],
+      "subspace_rank": 1,
+      "invariance_leak_max": 0.4390595555305481,
+      "codebook_size": 1,
+      "margin_half_min_distance": Infinity,
+      "closure_residual": 0.0,
+      "member_residual": 0.10154163837432861,
+      "regenerated": true,
+      "diagnostic_character_norm": 1.0,
+      "diagnostic_codebook_label_pairs": 2246,
+      "diagnostic_labels_seen": 2246
+    }
+  ],
+  "lengths": {
+    "128": {
+      "regen": {
+        "hits": 2048,
+        "positions": 2048,
+        "tail64_hits": 1024,
+        "tail64_positions": 1024,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.2501390249999531
+      }
+    },
+    "131072": {
+      "regen": {
+        "hits": 50908,
+        "positions": 524288,
+        "tail64_hits": 0,
+        "tail64_positions": 256,
+        "accuracy": 0.09709930419921875,
+        "tail64": 0.0,
+        "seconds": 0.5775234900002033
+      }
+    }
+  },
+  "inner_segment": 0
+}

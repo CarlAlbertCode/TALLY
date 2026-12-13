@@ -1,0 +1,9 @@
+{
+  "logical_positions": 10000000,
+  "wall_seconds": 300,
+  "learning_rounds": 10,
+  "hypothesis_states": 8192,
+  "source_sha256": "d3dbcc996df5ad0bf2884ffdc2280d8056d6716e468fe67fbfd06e93b3704e20",
+  "adapter_sha256": "d8d0800c7cbd7c03f32bd0459cdafff07efcbf2bab3f6241dd5f564c37cb2d33",
+  "amendment_sha256": "d77809a76d5214393fde3abd3c08c60e6148b7ee79db28b4fbf0a3b2e9c9cf39"
+}

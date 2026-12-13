@@ -1,0 +1,120 @@
+{
+  "task": "a5",
+  "seed": 12311,
+  "steps": 400,
+  "lr": 0.0001,
+  "batch": 32,
+  "frame_weight": 1.0,
+  "from_scratch": false,
+  "checkpoint": "PB-a5-orbit-gdp-nh4-sc-lr1e-3-s12311.pt",
+  "frame_axes": 5,
+  "original": {
+    "128": {
+      "hits": 8192,
+      "positions": 8192,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "8192": {
+      "hits": 245979,
+      "positions": 262144,
+      "tail64": 0.796875,
+      "accuracy": 0.9383354187011719
+    },
+    "131072": {
+      "hits": 197903,
+      "positions": 1048576,
+      "tail64": 0.1015625,
+      "accuracy": 0.1887350082397461
+    },
+    "1048576": {
+      "hits": 147580,
+      "positions": 2097152,
+      "tail64": 0.0,
+      "accuracy": 0.07037162780761719
+    }
+  },
+  "installed": {
+    "128": {
+      "hits": 8192,
+      "positions": 8192,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "8192": {
+      "hits": 262144,
+      "positions": 262144,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "131072": {
+      "hits": 1048576,
+      "positions": 1048576,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "1048576": {
+      "hits": 2097152,
+      "positions": 2097152,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    }
+  },
+  "snap_residual_installed": 0.014281514998232185,
+  "fine_tune_seconds": 11.881481108008302,
+  "loss_first_last": [
+    0.0015181060880422592,
+    0.0002810396224958822
+  ],
+  "fine_tuned": {
+    "128": {
+      "hits": 8192,
+      "positions": 8192,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "8192": {
+      "hits": 262144,
+      "positions": 262144,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "131072": {
+      "hits": 1048576,
+      "positions": 1048576,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    },
+    "1048576": {
+      "hits": 2097152,
+      "positions": 2097152,
+      "tail64": 1.0,
+      "accuracy": 1.0
+    }
+  },
+  "snap_residual_fine_tuned": 0.01558207633138041,
+  "certified_states_after": 60,
+  "token_maps_after": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      0,
+      2,
+      4,
+      3,
+      1
+    ],
+    [
+      1,
+      3,
+      2,
+      0,
+      4
+    ]
+  ]
+}

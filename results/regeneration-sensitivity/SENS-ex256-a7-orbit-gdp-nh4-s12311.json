@@ -1,0 +1,84 @@
+{
+  "checkpoint": "PB-a7-orbit-gdp-nh4-lr1e-3-s12311.pt",
+  "modes": "regen",
+  "plain_max_length": 131072,
+  "task": "a7",
+  "group_order": 2520,
+  "seed": 12311,
+  "tau": 0.5,
+  "rank_floor": 0.05,
+  "max_codebook": 8192,
+  "codebook_examples": 256,
+  "chunk": 65536,
+  "fields": [
+    {
+      "state_eigenvalues": [
+        0.198222,
+        0.165185,
+        0.162471,
+        0.160945,
+        0.158409,
+        0.154423,
+        0.000181,
+        0.000167
+      ],
+      "subspace_rank": 6,
+      "invariance_leak_max": 0.10028140246868134,
+      "codebook_size": 2519,
+      "margin_half_min_distance": 1.2157130241394043,
+      "closure_residual": 2.4438626766204834,
+      "member_residual": 0.06530769169330597,
+      "regenerated": false,
+      "diagnostic_character_norm": 1.0002959966659546,
+      "diagnostic_codebook_label_pairs": 2519,
+      "diagnostic_labels_seen": 2519
+    },
+    {
+      "state_eigenvalues": [
+        0.84427,
+        0.029832,
+        0.023378,
+        0.023149,
+        0.022763,
+        0.020835,
+        0.019012,
+        0.016762
+      ],
+      "subspace_rank": 1,
+      "invariance_leak_max": 0.5557339191436768,
+      "codebook_size": 1,
+      "margin_half_min_distance": Infinity,
+      "closure_residual": 0.0,
+      "member_residual": 0.16863977909088135,
+      "regenerated": true,
+      "diagnostic_character_norm": 1.0,
+      "diagnostic_codebook_label_pairs": 2519,
+      "diagnostic_labels_seen": 2519
+    }
+  ],
+  "lengths": {
+    "128": {
+      "regen": {
+        "hits": 2048,
+        "positions": 2048,
+        "tail64_hits": 1024,
+        "tail64_positions": 1024,
+        "accuracy": 1.0,
+        "tail64": 1.0,
+        "seconds": 0.17381914499947015
+      }
+    },
+    "131072": {
+      "regen": {
+        "hits": 83576,
+        "positions": 524288,
+        "tail64_hits": 0,
+        "tail64_positions": 256,
+        "accuracy": 0.1594085693359375,
+        "tail64": 0.0,
+        "seconds": 0.5164150830005383
+      }
+    }
+  },
+  "inner_segment": 0
+}

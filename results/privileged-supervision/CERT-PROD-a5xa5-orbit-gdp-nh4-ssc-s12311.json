@@ -1,0 +1,29 @@
+{
+  "checkpoint": "PROD-a5xa5-orbit-gdp-nh4-ssc-s12311.pt",
+  "task": "a5xa5",
+  "seed": 12311,
+  "group_order": 3600,
+  "tokens": 5,
+  "subspace_rank": 7,
+  "rank_floor": 0.05,
+  "examples": 256,
+  "frame_kind": "axis",
+  "frame_search": {
+    "pool": 1110,
+    "axis_candidates": 7,
+    "distinct_fixed_subspaces": 26,
+    "invertible_tokens": 5,
+    "tokens": 5,
+    "axes": 26,
+    "orbits": 3
+  },
+  "certificate": {
+    "token_residual_max": 0.26964048222977516,
+    "half_axis_distance": 0.20929335788579093,
+    "axes": 26,
+    "non_injective_tokens": 0,
+    "certified": false
+  },
+  "certified": false,
+  "seconds_cpu": 2.5313547819969244
+}

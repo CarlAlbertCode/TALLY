@@ -1,0 +1,35 @@
+{
+  "task": "dfa6",
+  "dim": 8,
+  "states": 6,
+  "tokens": 3,
+  "images_per_token": [
+    6,
+    5,
+    4
+  ],
+  "separation": 0.5,
+  "steps": 4000,
+  "restarts": {
+    "axis gates": {
+      "worst_error_best_restart": 0.1849963366985321,
+      "point_gap": 0.39060989022254944,
+      "all_errors": [
+        0.1861,
+        0.2204,
+        0.2216,
+        0.185
+      ]
+    },
+    "one gate": {
+      "worst_error_best_restart": 0.24005094170570374,
+      "point_gap": 0.2618124783039093,
+      "all_errors": [
+        0.2767,
+        0.276,
+        0.2401,
+        0.2764
+      ]
+    }
+  }
+}

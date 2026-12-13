@@ -1,0 +1,1225 @@
+{
+  "group": "a5",
+  "seed": 12301,
+  "checkpoint_sha256": "ae149017b5baf01e1a9fb34cc3684dfaf6bbdbe5abf6b780c47d1a9ba881dd83",
+  "protocol_sha256": "df78a36158c2144856934df8b630233736c991258d16fc2ba4f7ebd1da6a323d",
+  "source_sha256": "a745a05897828f59146be44d7885e508f01f91cdd50141b94aa69d85d4150669",
+  "seeds": {
+    "structure": 2026110601,
+    "naming": 2026110602,
+    "selection": 2026110603,
+    "test": 2026110604
+  },
+  "methods": {
+    "operator": [
+      {
+        "id": "operator-22",
+        "K": 60,
+        "missing": 0,
+        "tolerance": 0.03562247890262444,
+        "residual": 0.029825885973133445,
+        "separation": 0.6279679697422066,
+        "equivalent_tolerances": [
+          0.05736152510448681,
+          0.09236708571873865,
+          0.14873521072935117,
+          0.2395026619987486,
+          0.38566204211634725,
+          0.6210169418915616
+        ],
+        "teacher_naming": {
+          "named_states": 60,
+          "states": 60,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "selection_agreement": 1.0,
+        "structure_file": "operator-22.npz",
+        "structure_sha256": "affe56049b69a7c18ee79d1cb0f6e34f626f64c41c8765dfb82f3fb0ce2cac5f",
+        "task_naming": {
+          "named_states": 60,
+          "states": 60,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "task_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180,
+          "reachable_extracted_states": 60,
+          "reachable_task_states": 60
+        },
+        "teacher_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180,
+          "reachable_extracted_states": 60,
+          "reachable_task_states": 60
+        },
+        "tests": {
+          "128": {
+            "positions": 8192,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "2048": {
+            "positions": 131072,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "32768": {
+            "positions": 2097152,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          }
+        }
+      },
+      {
+        "id": "operator-29",
+        "K": 1,
+        "missing": 0,
+        "tolerance": 1.0,
+        "residual": 0.8142233543149436,
+        "separation": Infinity,
+        "equivalent_tolerances": [],
+        "teacher_naming": {
+          "named_states": 1,
+          "states": 1,
+          "training_label_agreement": 0.025234222412109375,
+          "naming_positions": 262144
+        },
+        "selection_agreement": 0.026947021484375,
+        "structure_file": "operator-29.npz",
+        "structure_sha256": "ae384f05b3ee297899dc8f58f51d2941bb35c7acef1ee729d694403d7ea82a49",
+        "task_naming": {
+          "named_states": 1,
+          "states": 1,
+          "training_label_agreement": 0.025234222412109375,
+          "naming_positions": 262144
+        },
+        "task_verification": {
+          "passed": false,
+          "reason": "output counterexample",
+          "word": [],
+          "predicted": 15,
+          "expected": 0,
+          "reachable_pairs_checked": 1
+        },
+        "teacher_verification": {
+          "passed": false,
+          "reason": "output counterexample",
+          "word": [],
+          "predicted": 15,
+          "expected": 0,
+          "reachable_pairs_checked": 1
+        },
+        "tests": {
+          "128": {
+            "positions": 8192,
+            "task_readout_errors": 7992,
+            "teacher_readout_errors": 7992
+          },
+          "2048": {
+            "positions": 131072,
+            "task_readout_errors": 128797,
+            "teacher_readout_errors": 128797
+          },
+          "32768": {
+            "positions": 2097152,
+            "task_readout_errors": 2062220,
+            "teacher_readout_errors": 2062220
+          }
+        }
+      }
+    ],
+    "kmeans": [
+      {
+        "id": "kmeans-1246",
+        "K": 1246,
+        "missing": 1,
+        "transition_consistency": 0.5220108032226562,
+        "inertia": 27.047183990478516,
+        "iterations": 35,
+        "teacher_naming": {
+          "named_states": 1156,
+          "states": 1246,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "selection_agreement": 0.99993896484375,
+        "structure_file": "kmeans-1246.npz",
+        "structure_sha256": "9d77ff09961c3e28100bf6d78f87767f30e1a231f1a509bec8f54bafef88100e",
+        "task_naming": {
+          "named_states": 1156,
+          "states": 1246,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "task_verification": {
+          "passed": false,
+          "reason": "output counterexample",
+          "word": [
+            2,
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            0,
+            1,
+            2,
+            2,
+            1,
+            1
+          ],
+          "predicted": -1,
+          "expected": 42,
+          "reachable_pairs_checked": 1148,
+          "missing_transition_count": 1
+        },
+        "teacher_verification": {
+          "passed": false,
+          "reason": "output counterexample",
+          "word": [
+            2,
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            0,
+            1,
+            2,
+            2,
+            1,
+            1
+          ],
+          "predicted": -1,
+          "expected": 42,
+          "reachable_pairs_checked": 1148
+        },
+        "tests": {
+          "128": {
+            "positions": 8192,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "2048": {
+            "positions": 131072,
+            "task_readout_errors": 1,
+            "teacher_readout_errors": 1
+          },
+          "32768": {
+            "positions": 2097152,
+            "task_readout_errors": 36,
+            "teacher_readout_errors": 36
+          }
+        }
+      },
+      {
+        "id": "kmeans-153",
+        "K": 153,
+        "missing": 0,
+        "transition_consistency": 0.7165374755859375,
+        "inertia": 61.93523025512695,
+        "iterations": 13,
+        "teacher_naming": {
+          "named_states": 144,
+          "states": 153,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "selection_agreement": 1.0,
+        "structure_file": "kmeans-153.npz",
+        "structure_sha256": "b3eb72c54972b3218b38e0827786a168577b11419903df1e5658b02956706342",
+        "task_naming": {
+          "named_states": 144,
+          "states": 153,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "task_verification": {
+          "passed": true,
+          "reachable_pairs": 144,
+          "transitions_checked": 432,
+          "reachable_extracted_states": 144,
+          "reachable_task_states": 60
+        },
+        "teacher_verification": {
+          "passed": true,
+          "reachable_pairs": 144,
+          "transitions_checked": 432,
+          "reachable_extracted_states": 144,
+          "reachable_task_states": 60
+        },
+        "tests": {
+          "128": {
+            "positions": 8192,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "2048": {
+            "positions": 131072,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "32768": {
+            "positions": 2097152,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          }
+        }
+      },
+      {
+        "id": "kmeans-60",
+        "K": 60,
+        "missing": 0,
+        "transition_consistency": 1.0,
+        "inertia": 83.942626953125,
+        "iterations": 2,
+        "teacher_naming": {
+          "named_states": 60,
+          "states": 60,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "selection_agreement": 1.0,
+        "structure_file": "kmeans-60.npz",
+        "structure_sha256": "3fe25e3a4d11a5b241ff28ff8129bae6fdc52636872448592c6165b72fb04654",
+        "task_naming": {
+          "named_states": 60,
+          "states": 60,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "task_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180,
+          "reachable_extracted_states": 60,
+          "reachable_task_states": 60
+        },
+        "teacher_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180,
+          "reachable_extracted_states": 60,
+          "reachable_task_states": 60
+        },
+        "tests": {
+          "128": {
+            "positions": 8192,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "2048": {
+            "positions": 131072,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "32768": {
+            "positions": 2097152,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          }
+        }
+      },
+      {
+        "id": "kmeans-17",
+        "K": 17,
+        "missing": 0,
+        "transition_consistency": 0.70904541015625,
+        "inertia": 13674.107421875,
+        "iterations": 6,
+        "teacher_naming": {
+          "named_states": 17,
+          "states": 17,
+          "training_label_agreement": 0.05808258056640625,
+          "naming_positions": 262144
+        },
+        "selection_agreement": 0.063629150390625,
+        "structure_file": "kmeans-17.npz",
+        "structure_sha256": "88a515f04e3913368b2429dec03d9e8b0f49be80b277e94b02e251f5b8834932",
+        "task_naming": {
+          "named_states": 17,
+          "states": 17,
+          "training_label_agreement": 0.05808258056640625,
+          "naming_positions": 262144
+        },
+        "task_verification": {
+          "passed": false,
+          "reason": "output counterexample",
+          "word": [],
+          "predicted": 15,
+          "expected": 0,
+          "reachable_pairs_checked": 1
+        },
+        "teacher_verification": {
+          "passed": false,
+          "reason": "output counterexample",
+          "word": [],
+          "predicted": 15,
+          "expected": 0,
+          "reachable_pairs_checked": 1
+        },
+        "tests": {
+          "128": {
+            "positions": 8192,
+            "task_readout_errors": 7679,
+            "teacher_readout_errors": 7679
+          },
+          "2048": {
+            "positions": 131072,
+            "task_readout_errors": 128409,
+            "teacher_readout_errors": 128409
+          },
+          "32768": {
+            "positions": 2097152,
+            "task_readout_errors": 2061829,
+            "teacher_readout_errors": 2061829
+          }
+        }
+      }
+    ],
+    "leader": [
+      {
+        "id": "leader-1246",
+        "K": 1246,
+        "missing": 116,
+        "transition_consistency": 0.524444580078125,
+        "inertia": 27.579404830932617,
+        "iterations": 39,
+        "teacher_naming": {
+          "named_states": 1062,
+          "states": 1246,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "selection_agreement": 1.0,
+        "structure_file": "leader-1246.npz",
+        "structure_sha256": "53a5dd1db928378cf836c78d403f829b8370372f2c610d7dad927a4780265240",
+        "task_naming": {
+          "named_states": 1062,
+          "states": 1246,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "task_verification": {
+          "passed": false,
+          "reason": "output counterexample",
+          "word": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            2,
+            0,
+            2,
+            0,
+            2,
+            1,
+            2,
+            0,
+            2
+          ],
+          "predicted": -1,
+          "expected": 55,
+          "reachable_pairs_checked": 1043,
+          "missing_transition_count": 116
+        },
+        "teacher_verification": {
+          "passed": false,
+          "reason": "output counterexample",
+          "word": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            2,
+            0,
+            2,
+            0,
+            2,
+            1,
+            2,
+            0,
+            2
+          ],
+          "predicted": -1,
+          "expected": 55,
+          "reachable_pairs_checked": 1043
+        },
+        "tests": {
+          "128": {
+            "positions": 8192,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "2048": {
+            "positions": 131072,
+            "task_readout_errors": 7,
+            "teacher_readout_errors": 7
+          },
+          "32768": {
+            "positions": 2097152,
+            "task_readout_errors": 104,
+            "teacher_readout_errors": 104
+          }
+        }
+      },
+      {
+        "id": "leader-153",
+        "K": 153,
+        "missing": 0,
+        "transition_consistency": 0.7020187377929688,
+        "inertia": 61.49376678466797,
+        "iterations": 19,
+        "teacher_naming": {
+          "named_states": 147,
+          "states": 153,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "selection_agreement": 1.0,
+        "structure_file": "leader-153.npz",
+        "structure_sha256": "e5d14498931d5a0c2e2ee41ff3c4856047b694237fe3465ff85a78f4a1eef818",
+        "task_naming": {
+          "named_states": 147,
+          "states": 153,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "task_verification": {
+          "passed": true,
+          "reachable_pairs": 147,
+          "transitions_checked": 441,
+          "reachable_extracted_states": 147,
+          "reachable_task_states": 60
+        },
+        "teacher_verification": {
+          "passed": true,
+          "reachable_pairs": 147,
+          "transitions_checked": 441,
+          "reachable_extracted_states": 147,
+          "reachable_task_states": 60
+        },
+        "tests": {
+          "128": {
+            "positions": 8192,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "2048": {
+            "positions": 131072,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "32768": {
+            "positions": 2097152,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          }
+        }
+      },
+      {
+        "id": "leader-60",
+        "K": 60,
+        "missing": 0,
+        "transition_consistency": 1.0,
+        "inertia": 83.942626953125,
+        "iterations": 2,
+        "teacher_naming": {
+          "named_states": 60,
+          "states": 60,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "selection_agreement": 1.0,
+        "structure_file": "leader-60.npz",
+        "structure_sha256": "6157a6a8b375da84970ddbc22e6b0d79a6ac8f2f19d9a9f118e27aa437e4e371",
+        "task_naming": {
+          "named_states": 60,
+          "states": 60,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "task_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180,
+          "reachable_extracted_states": 60,
+          "reachable_task_states": 60
+        },
+        "teacher_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180,
+          "reachable_extracted_states": 60,
+          "reachable_task_states": 60
+        },
+        "tests": {
+          "128": {
+            "positions": 8192,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "2048": {
+            "positions": 131072,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "32768": {
+            "positions": 2097152,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          }
+        }
+      },
+      {
+        "id": "leader-17",
+        "K": 17,
+        "missing": 0,
+        "transition_consistency": 0.712982177734375,
+        "inertia": 13928.810546875,
+        "iterations": 5,
+        "teacher_naming": {
+          "named_states": 17,
+          "states": 17,
+          "training_label_agreement": 0.06379318237304688,
+          "naming_positions": 262144
+        },
+        "selection_agreement": 0.0628662109375,
+        "structure_file": "leader-17.npz",
+        "structure_sha256": "64af4f551bae4bc359218a038e80c1ac15ab93ce42686124bd1d35f9f73e53c0",
+        "task_naming": {
+          "named_states": 17,
+          "states": 17,
+          "training_label_agreement": 0.06379318237304688,
+          "naming_positions": 262144
+        },
+        "task_verification": {
+          "passed": false,
+          "reason": "output counterexample",
+          "word": [
+            1,
+            1
+          ],
+          "predicted": 0,
+          "expected": 24,
+          "reachable_pairs_checked": 7
+        },
+        "teacher_verification": {
+          "passed": false,
+          "reason": "output counterexample",
+          "word": [
+            1,
+            1
+          ],
+          "predicted": 0,
+          "expected": 24,
+          "reachable_pairs_checked": 7
+        },
+        "tests": {
+          "128": {
+            "positions": 8192,
+            "task_readout_errors": 7668,
+            "teacher_readout_errors": 7668
+          },
+          "2048": {
+            "positions": 131072,
+            "task_readout_errors": 128439,
+            "teacher_readout_errors": 128439
+          },
+          "32768": {
+            "positions": 2097152,
+            "task_readout_errors": 2060890,
+            "teacher_readout_errors": 2060890
+          }
+        }
+      }
+    ],
+    "blackbox": [
+      {
+        "id": "blackbox-0",
+        "K": 60,
+        "missing": 0,
+        "rho": 0.02,
+        "transition_consistency": 1.0,
+        "teacher_naming": {
+          "named_states": 60,
+          "states": 60,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "selection_agreement": 1.0,
+        "structure_file": "blackbox-0.npz",
+        "structure_sha256": "7ce838dc23c9fe870b66867111d30779c763a063292f705e4c9df3e7a88c093b",
+        "task_naming": {
+          "named_states": 60,
+          "states": 60,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "task_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180,
+          "reachable_extracted_states": 60,
+          "reachable_task_states": 60
+        },
+        "teacher_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180,
+          "reachable_extracted_states": 60,
+          "reachable_task_states": 60
+        },
+        "tests": {
+          "128": {
+            "positions": 8192,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "2048": {
+            "positions": 131072,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "32768": {
+            "positions": 2097152,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          }
+        }
+      },
+      {
+        "id": "blackbox-1",
+        "K": 60,
+        "missing": 0,
+        "rho": 0.05,
+        "transition_consistency": 1.0,
+        "teacher_naming": {
+          "named_states": 60,
+          "states": 60,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "selection_agreement": 1.0,
+        "structure_file": "blackbox-1.npz",
+        "structure_sha256": "7ce838dc23c9fe870b66867111d30779c763a063292f705e4c9df3e7a88c093b",
+        "task_naming": {
+          "named_states": 60,
+          "states": 60,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "task_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180,
+          "reachable_extracted_states": 60,
+          "reachable_task_states": 60
+        },
+        "teacher_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180,
+          "reachable_extracted_states": 60,
+          "reachable_task_states": 60
+        },
+        "tests": {
+          "128": {
+            "positions": 8192,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "2048": {
+            "positions": 131072,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "32768": {
+            "positions": 2097152,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          }
+        }
+      },
+      {
+        "id": "blackbox-2",
+        "K": 60,
+        "missing": 0,
+        "rho": 0.1,
+        "transition_consistency": 1.0,
+        "teacher_naming": {
+          "named_states": 60,
+          "states": 60,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "selection_agreement": 1.0,
+        "structure_file": "blackbox-2.npz",
+        "structure_sha256": "7ce838dc23c9fe870b66867111d30779c763a063292f705e4c9df3e7a88c093b",
+        "task_naming": {
+          "named_states": 60,
+          "states": 60,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "task_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180,
+          "reachable_extracted_states": 60,
+          "reachable_task_states": 60
+        },
+        "teacher_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180,
+          "reachable_extracted_states": 60,
+          "reachable_task_states": 60
+        },
+        "tests": {
+          "128": {
+            "positions": 8192,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "2048": {
+            "positions": 131072,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "32768": {
+            "positions": 2097152,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          }
+        }
+      },
+      {
+        "id": "blackbox-3",
+        "K": 60,
+        "missing": 0,
+        "rho": 0.2,
+        "transition_consistency": 1.0,
+        "teacher_naming": {
+          "named_states": 60,
+          "states": 60,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "selection_agreement": 1.0,
+        "structure_file": "blackbox-3.npz",
+        "structure_sha256": "7ce838dc23c9fe870b66867111d30779c763a063292f705e4c9df3e7a88c093b",
+        "task_naming": {
+          "named_states": 60,
+          "states": 60,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "task_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180,
+          "reachable_extracted_states": 60,
+          "reachable_task_states": 60
+        },
+        "teacher_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180,
+          "reachable_extracted_states": 60,
+          "reachable_task_states": 60
+        },
+        "tests": {
+          "128": {
+            "positions": 8192,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "2048": {
+            "positions": 131072,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "32768": {
+            "positions": 2097152,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          }
+        }
+      },
+      {
+        "id": "blackbox-4",
+        "K": 60,
+        "missing": 0,
+        "rho": 0.3,
+        "transition_consistency": 1.0,
+        "teacher_naming": {
+          "named_states": 60,
+          "states": 60,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "selection_agreement": 1.0,
+        "structure_file": "blackbox-4.npz",
+        "structure_sha256": "7ce838dc23c9fe870b66867111d30779c763a063292f705e4c9df3e7a88c093b",
+        "task_naming": {
+          "named_states": 60,
+          "states": 60,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "task_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180,
+          "reachable_extracted_states": 60,
+          "reachable_task_states": 60
+        },
+        "teacher_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180,
+          "reachable_extracted_states": 60,
+          "reachable_task_states": 60
+        },
+        "tests": {
+          "128": {
+            "positions": 8192,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "2048": {
+            "positions": 131072,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "32768": {
+            "positions": 2097152,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          }
+        }
+      },
+      {
+        "id": "blackbox-5",
+        "K": 60,
+        "missing": 0,
+        "rho": 0.4,
+        "transition_consistency": 1.0,
+        "teacher_naming": {
+          "named_states": 60,
+          "states": 60,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "selection_agreement": 1.0,
+        "structure_file": "blackbox-5.npz",
+        "structure_sha256": "7ce838dc23c9fe870b66867111d30779c763a063292f705e4c9df3e7a88c093b",
+        "task_naming": {
+          "named_states": 60,
+          "states": 60,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "task_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180,
+          "reachable_extracted_states": 60,
+          "reachable_task_states": 60
+        },
+        "teacher_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180,
+          "reachable_extracted_states": 60,
+          "reachable_task_states": 60
+        },
+        "tests": {
+          "128": {
+            "positions": 8192,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "2048": {
+            "positions": 131072,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "32768": {
+            "positions": 2097152,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          }
+        }
+      },
+      {
+        "id": "blackbox-6",
+        "K": 60,
+        "missing": 0,
+        "rho": 0.5,
+        "transition_consistency": 1.0,
+        "teacher_naming": {
+          "named_states": 60,
+          "states": 60,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "selection_agreement": 1.0,
+        "structure_file": "blackbox-6.npz",
+        "structure_sha256": "7ce838dc23c9fe870b66867111d30779c763a063292f705e4c9df3e7a88c093b",
+        "task_naming": {
+          "named_states": 60,
+          "states": 60,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "task_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180,
+          "reachable_extracted_states": 60,
+          "reachable_task_states": 60
+        },
+        "teacher_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180,
+          "reachable_extracted_states": 60,
+          "reachable_task_states": 60
+        },
+        "tests": {
+          "128": {
+            "positions": 8192,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "2048": {
+            "positions": 131072,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "32768": {
+            "positions": 2097152,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          }
+        }
+      },
+      {
+        "id": "blackbox-7",
+        "K": 60,
+        "missing": 0,
+        "rho": 0.6,
+        "transition_consistency": 1.0,
+        "teacher_naming": {
+          "named_states": 60,
+          "states": 60,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "selection_agreement": 1.0,
+        "structure_file": "blackbox-7.npz",
+        "structure_sha256": "7ce838dc23c9fe870b66867111d30779c763a063292f705e4c9df3e7a88c093b",
+        "task_naming": {
+          "named_states": 60,
+          "states": 60,
+          "training_label_agreement": 1.0,
+          "naming_positions": 262144
+        },
+        "task_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180,
+          "reachable_extracted_states": 60,
+          "reachable_task_states": 60
+        },
+        "teacher_verification": {
+          "passed": true,
+          "reachable_pairs": 60,
+          "transitions_checked": 180,
+          "reachable_extracted_states": 60,
+          "reachable_task_states": 60
+        },
+        "tests": {
+          "128": {
+            "positions": 8192,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "2048": {
+            "positions": 131072,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          },
+          "32768": {
+            "positions": 2097152,
+            "task_readout_errors": 0,
+            "teacher_readout_errors": 0
+          }
+        }
+      }
+    ]
+  },
+  "selection": {
+    "operator": {
+      "relative": "operator-22",
+      "strict": "operator-22"
+    },
+    "kmeans": {
+      "relative": "kmeans-60",
+      "strict": "kmeans-60"
+    },
+    "leader": {
+      "relative": "leader-60",
+      "strict": "leader-60"
+    },
+    "blackbox": {
+      "relative": "blackbox-0",
+      "strict": "blackbox-0"
+    }
+  },
+  "input_tokens": 3,
+  "vocab": 64,
+  "operator_search": {
+    "failed_candidates": [
+      {
+        "tolerance": 1e-06,
+        "reason": "state cap"
+      },
+      {
+        "tolerance": 1.6102620275609392e-06,
+        "reason": "state cap"
+      },
+      {
+        "tolerance": 2.592943797404667e-06,
+        "reason": "state cap"
+      },
+      {
+        "tolerance": 4.1753189365604e-06,
+        "reason": "state cap"
+      },
+      {
+        "tolerance": 6.723357536499335e-06,
+        "reason": "state cap"
+      },
+      {
+        "tolerance": 1.082636733874054e-05,
+        "reason": "state cap"
+      },
+      {
+        "tolerance": 1.7433288221999873e-05,
+        "reason": "state cap"
+      },
+      {
+        "tolerance": 2.8072162039411757e-05,
+        "reason": "state cap"
+      },
+      {
+        "tolerance": 4.520353656360241e-05,
+        "reason": "state cap"
+      },
+      {
+        "tolerance": 7.278953843983146e-05,
+        "reason": "state cap"
+      },
+      {
+        "tolerance": 0.00011721022975334806,
+        "reason": "state cap"
+      },
+      {
+        "tolerance": 0.00018873918221350977,
+        "reason": "state cap"
+      },
+      {
+        "tolerance": 0.0003039195382313198,
+        "reason": "state cap"
+      },
+      {
+        "tolerance": 0.0004893900918477494,
+        "reason": "state cap"
+      },
+      {
+        "tolerance": 0.0007880462815669912,
+        "reason": "state cap"
+      },
+      {
+        "tolerance": 0.0012689610031679222,
+        "reason": "state cap"
+      },
+      {
+        "tolerance": 0.0020433597178569417,
+        "reason": "state cap"
+      },
+      {
+        "tolerance": 0.0032903445623126675,
+        "reason": "state cap"
+      },
+      {
+        "tolerance": 0.005298316906283708,
+        "reason": "state cap"
+      },
+      {
+        "tolerance": 0.008531678524172805,
+        "reason": "state cap"
+      },
+      {
+        "tolerance": 0.013738237958832637,
+        "reason": "state cap"
+      },
+      {
+        "tolerance": 0.022122162910704502,
+        "reason": "state cap"
+      }
+    ],
+    "seconds": 11.501133918762207,
+    "token_constancy_error": 0.0
+  },
+  "state_search": {
+    "radii": [
+      {
+        "radius": 0.025,
+        "K": null
+      },
+      {
+        "radius": 0.05,
+        "K": 1246
+      },
+      {
+        "radius": 0.1,
+        "K": 153
+      },
+      {
+        "radius": 0.2,
+        "K": 60
+      },
+      {
+        "radius": 0.4,
+        "K": 60
+      },
+      {
+        "radius": 0.8,
+        "K": 17
+      }
+    ],
+    "seconds": 21.489468336105347,
+    "observed_positions": 131072,
+    "fitted_positions": 65536
+  },
+  "blackbox_search": {
+    "tokens": 20735987,
+    "rows": 25975,
+    "seconds": 466.09458073099995,
+    "omits_equivalence_queries": true
+  },
+  "frozen_selection_sha256": "9d47449cf1103e21258d929519d3d38e5797669a2ec8b742c7519a8903a1fcbe",
+  "seconds": 564.8051571846008
+}

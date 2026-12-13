@@ -1,0 +1,301 @@
+{
+  "checkpoint": "checkpoints/orbit-gdp-s7-lr1e-3-s12305.pt",
+  "group": "s7",
+  "seed": 12305,
+  "kmax": 8192,
+  "O128": [
+    1.0,
+    1.0,
+    64,
+    64
+  ],
+  "O131072": [
+    0.3402419090270996,
+    0.0859375,
+    0,
+    16
+  ],
+  "extraction_log": [
+    {
+      "tol": 1e-06,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 1.6102620275609392e-06,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 2.592943797404667e-06,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 4.1753189365604e-06,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 6.723357536499335e-06,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 1.082636733874054e-05,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 1.7433288221999873e-05,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 2.8072162039411757e-05,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 4.520353656360241e-05,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 7.278953843983146e-05,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.00011721022975334806,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.00018873918221350977,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.0003039195382313198,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.0004893900918477494,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.0007880462815669912,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.0012689610031679222,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.0020433597178569417,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.0032903445623126675,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.005298316906283708,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.008531678524172805,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.013738237958832637,
+      "K": null,
+      "status": "over budget"
+    },
+    {
+      "tol": 0.022122162910704502,
+      "K": 5040,
+      "status": "ok",
+      "agree": 1.0
+    },
+    {
+      "tol": 0.03562247890262444,
+      "K": 5040,
+      "status": "ok",
+      "agree": 1.0
+    },
+    {
+      "tol": 0.05736152510448681,
+      "K": 5040,
+      "status": "ok",
+      "agree": 1.0
+    },
+    {
+      "tol": 0.09236708571873865,
+      "K": 5040,
+      "status": "ok",
+      "agree": 1.0
+    },
+    {
+      "tol": 0.14873521072935117,
+      "K": 5040,
+      "status": "ok",
+      "agree": 1.0
+    },
+    {
+      "tol": 0.2395026619987486,
+      "K": 5040,
+      "status": "inconsistent"
+    },
+    {
+      "tol": 0.38566204211634725,
+      "K": 900,
+      "status": "inconsistent"
+    },
+    {
+      "tol": 0.6210169418915616,
+      "K": 1,
+      "status": "ok",
+      "agree": 0.004302978515625
+    },
+    {
+      "tol": 1.0,
+      "K": 1,
+      "status": "ok",
+      "agree": 0.004302978515625
+    }
+  ],
+  "tol": 0.022122162910704502,
+  "K": 5040,
+  "verification": {
+    "K": 5040,
+    "tokens_are_permutations": true,
+    "identity_tokens": [
+      0
+    ],
+    "group_order": 5040,
+    "regular": true,
+    "transitive": true,
+    "latin_square": true,
+    "identity_is_start": true
+  },
+  "r": 7,
+  "hom_defect_learned": 0.31650912620765026,
+  "hom_defect_exact": 3.685773862297471e-15,
+  "iterations": 3,
+  "token_elements": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "A128": [
+    1.0,
+    1.0,
+    64,
+    64
+  ],
+  "A2048": [
+    1.0,
+    1.0,
+    64,
+    64
+  ],
+  "A131072": [
+    1.0,
+    1.0,
+    16,
+    16
+  ],
+  "blackbox": "over budget",
+  "stages": {
+    "eval_O_L128": {
+      "wall_s": 0.822853342993767,
+      "rss_start_mb": 934.55859375,
+      "peak_rss_mb": 1453.79296875,
+      "hwm_reset": true,
+      "peak_cuda_mb": 66.841796875
+    },
+    "eval_O_L131072": {
+      "wall_s": 3.963224712992087,
+      "rss_start_mb": 1453.79296875,
+      "peak_rss_mb": 1492.296875,
+      "hwm_reset": true,
+      "peak_cuda_mb": 867.5546875
+    },
+    "operators": {
+      "wall_s": 0.0888324109982932,
+      "rss_start_mb": 1476.33984375,
+      "peak_rss_mb": 1561.93359375,
+      "hwm_reset": true,
+      "peak_cuda_mb": 164.794921875
+    },
+    "control_extraction": {
+      "wall_s": 24.27659575700818,
+      "rss_start_mb": 1562.27734375,
+      "peak_rss_mb": 1803.60546875,
+      "hwm_reset": true,
+      "peak_cuda_mb": 512.607421875
+    },
+    "verification": {
+      "wall_s": 0.5871796290011844,
+      "rss_start_mb": 1614.21875,
+      "peak_rss_mb": 1744.328125,
+      "hwm_reset": true,
+      "peak_cuda_mb": 35.388671875
+    },
+    "table_construction": {
+      "wall_s": 2.3481970540015027,
+      "rss_start_mb": 1603.44921875,
+      "peak_rss_mb": 2015.2265625,
+      "hwm_reset": true,
+      "peak_cuda_mb": 35.388671875
+    },
+    "repair": {
+      "wall_s": 327.8279110170115,
+      "rss_start_mb": 1821.296875,
+      "peak_rss_mb": 2254.22265625,
+      "hwm_reset": true,
+      "peak_cuda_mb": 35.388671875
+    },
+    "eval_repair_L128": {
+      "wall_s": 0.2234570519940462,
+      "rss_start_mb": 1630.3515625,
+      "peak_rss_mb": 1630.3515625,
+      "hwm_reset": true,
+      "peak_cuda_mb": 66.935546875
+    },
+    "eval_repair_L2048": {
+      "wall_s": 0.568158857000526,
+      "rss_start_mb": 1630.3515625,
+      "peak_rss_mb": 1630.5234375,
+      "hwm_reset": true,
+      "peak_cuda_mb": 551.388671875
+    },
+    "eval_repair_L131072": {
+      "wall_s": 3.7825270550092682,
+      "rss_start_mb": 1630.5234375,
+      "peak_rss_mb": 1648.8671875,
+      "hwm_reset": true,
+      "peak_cuda_mb": 863.6796875
+    },
+    "blackbox_extraction": {
+      "wall_s": 37.4400092309952,
+      "rss_start_mb": 1648.8671875,
+      "peak_rss_mb": 1819.21875,
+      "hwm_reset": true,
+      "peak_cuda_mb": 74.13671875
+    }
+  }
+}
